@@ -1,0 +1,47 @@
+# Entornos y cachés locales
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Datos privados, resultados y artefactos pesados
+input_faces_gabbie/
+inputs/
+resultados/
+outputs/
+runpod/logs/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.flac
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+*.npy
+*.tar
+*.tar.gz
+*.zip
+
+# Credenciales y configuración local
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+known_hosts

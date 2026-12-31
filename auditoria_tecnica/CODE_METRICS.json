@@ -1,0 +1,7231 @@
+{
+  "schema": 1,
+  "summary": {
+    "modules": 78,
+    "lines": 16290,
+    "classes": 57,
+    "functions": 555,
+    "cc_gt_10": 67,
+    "duplicates": 54,
+    "members": 137,
+    "tested_scope": 356,
+    "observed": 74,
+    "test_cases": 77
+  },
+  "methods": "AST: CC base 1 + if/ternaria/bucle/except/operador booleano/comprensión y filtros/casos no comodín; excluye scopes anidados y asserts. Grupos idénticos por AST con nombre, ≥6 líneas; excluye resultados. observed_in_pytest: entrada en función durante pruebas por ruta, línea inicial y nombre; null fuera de alcance.",
+  "modules": {
+    "dataset_tools/aligned_augmenter.py": {
+      "lines": 166,
+      "sha256": "33e104582b94d189e67c0d87aa1f63db2555db161b810bc9f981e42fc55c1244",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "simple_augment_aligned",
+          "line": 15,
+          "end": 62,
+          "cc": 6,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "augment_person_aligned",
+          "line": 64,
+          "end": 105,
+          "cc": 9,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "remove_bg_aligned",
+          "line": 107,
+          "end": 139,
+          "cc": 7,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "generate_review_json",
+          "line": 141,
+          "end": 159,
+          "cc": 3,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "dataset_tools/augmenter.py": {
+      "lines": 114,
+      "sha256": "bad02c8488f79503a78ab7b77912081be03cda1a149a1862a670795c28ba9479",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "simple_augment_cv2",
+          "line": 31,
+          "end": 47,
+          "cc": 3,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "augment_person",
+          "line": 50,
+          "end": 80,
+          "cc": 7,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "remove_bg_all",
+          "line": 82,
+          "end": 107,
+          "cc": 7,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "dataset_tools/organizer.py": {
+      "lines": 250,
+      "sha256": "9059df4d598dcf7480acec6b4fb167f839c624b01aa2c169e9f4176cc7b02aff",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "get_template",
+          "line": 38,
+          "end": 41,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "estimate_similarity_transform",
+          "line": 43,
+          "end": 57,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "umeyama",
+          "line": 59,
+          "end": 81,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "align_face",
+          "line": 83,
+          "end": 94,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "draw_landmarks",
+          "line": 96,
+          "end": 103,
+          "cc": 3,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "phash_dedup",
+          "line": 105,
+          "end": 121,
+          "cc": 6,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "scan_people",
+          "line": 123,
+          "end": 130,
+          "cc": 5,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "detect_and_crop",
+          "line": 132,
+          "end": 243,
+          "cc": 13,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "e4/architecture22.py": {
+      "lines": 244,
+      "sha256": "43499425386216226b18ad88b3ec28981a0c4d681ebf471dc96cb74adadb432b",
+      "role": "base compartida",
+      "test": false,
+      "classes": [
+        {
+          "name": "ConvAct",
+          "line": 19,
+          "end": 25,
+          "bases": [
+            "nn.Sequential"
+          ]
+        },
+        {
+          "name": "IdentityEncoder",
+          "line": 28,
+          "end": 53,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "FiLMBlock",
+          "line": 56,
+          "end": 73,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "SpatialIdentityAttention",
+          "line": 76,
+          "end": 101,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "Generator",
+          "line": 104,
+          "end": 155,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "PatchDiscriminator",
+          "line": 158,
+          "end": 179,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "MultiScaleDiscriminator",
+          "line": 182,
+          "end": 194,
+          "bases": [
+            "nn.Module"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "group_norm",
+          "line": 15,
+          "end": 16,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "stft_ssim",
+          "line": 197,
+          "end": 198,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "local_variance",
+          "line": 201,
+          "end": 202,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "stft_ssim_map",
+          "line": 205,
+          "end": 220,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "hinge_discriminator_loss",
+          "line": 223,
+          "end": 230,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "hinge_generator_loss",
+          "line": 233,
+          "end": 234,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "feature_matching_loss",
+          "line": 237,
+          "end": 244,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "ConvAct.__init__",
+          "line": 20,
+          "end": 25,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.__init__",
+          "line": 31,
+          "end": 43,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.encode",
+          "line": 45,
+          "end": 46,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.classify",
+          "line": 48,
+          "end": 49,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.forward",
+          "line": 51,
+          "end": 53,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FiLMBlock.__init__",
+          "line": 59,
+          "end": 67,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FiLMBlock.forward",
+          "line": 69,
+          "end": 73,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "SpatialIdentityAttention.__init__",
+          "line": 79,
+          "end": 91,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "SpatialIdentityAttention.forward",
+          "line": 93,
+          "end": 101,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "Generator.__init__",
+          "line": 107,
+          "end": 139,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "Generator.forward",
+          "line": 141,
+          "end": 155,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "PatchDiscriminator.__init__",
+          "line": 159,
+          "end": 167,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "PatchDiscriminator.forward",
+          "line": 169,
+          "end": 179,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "MultiScaleDiscriminator.__init__",
+          "line": 183,
+          "end": 186,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "MultiScaleDiscriminator.forward",
+          "line": 188,
+          "end": 194,
+          "cc": 1,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e4/benchmark22.py": {
+      "lines": 79,
+      "sha256": "5a8b16890484f444c7ab92afe7ef7f6170ca5d5a5e8ada5b268351a2ff1dd80d",
+      "role": "base compartida",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "measure",
+          "line": 17,
+          "end": 59,
+          "cc": 8,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 62,
+          "end": 75,
+          "cc": 3,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e4/c2_experiment.py": {
+      "lines": 387,
+      "sha256": "33989dce59bffcd7b308ec12157704e109dbbedbc183504fc48fbed5c8708ba6",
+      "role": "base compartida",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "semantic_mask_mode",
+          "line": 39,
+          "end": 49,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "compose_lab_mode",
+          "line": 52,
+          "end": 89,
+          "cc": 5,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "mouth_ratio",
+          "line": 92,
+          "end": 101,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "stats_for_variant",
+          "line": 104,
+          "end": 119,
+          "cc": 9,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 123,
+          "end": 383,
+          "cc": 38,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main.panel",
+          "line": 285,
+          "end": 287,
+          "cc": 1,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e4/evaluate.py": {
+      "lines": 181,
+      "sha256": "3fbd0d8691064900d59f424bfb0d1d65ab8d77c86e2dc23e10e9004848665e3d",
+      "role": "base compartida",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "temporal",
+          "line": 25,
+          "end": 36,
+          "cc": 3,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "media",
+          "line": 39,
+          "end": 50,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "check_inputs",
+          "line": 53,
+          "end": 72,
+          "cc": 16,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "summarize",
+          "line": 75,
+          "end": 98,
+          "cc": 5,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "evaluate",
+          "line": 101,
+          "end": 177,
+          "cc": 35,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e4/expressions.py": {
+      "lines": 104,
+      "sha256": "c228cd24cfdf93d08a21401f938cde658171cb64334e1b301fce1c588dbfd9eb",
+      "role": "base compartida",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "detector",
+          "line": 15,
+          "end": 19,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "points",
+          "line": 22,
+          "end": 27,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "ratios",
+          "line": 30,
+          "end": 41,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "regions",
+          "line": 44,
+          "end": 53,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "audit",
+          "line": 56,
+          "end": 100,
+          "cc": 21,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "ratios.d",
+          "line": 31,
+          "end": 32,
+          "cc": 1,
+          "observed_in_pytest": true
+        }
+      ]
+    },
+    "e4/test_scale.py": {
+      "lines": 23,
+      "sha256": "d250af65031f4086f76320f6c40b4fdbd701d34a57dd0d700b67ded9534356de",
+      "role": "base compartida",
+      "test": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_attention_has_single_residual",
+          "line": 4,
+          "end": 16,
+          "cc": 3,
+          "observed_in_pytest": true,
+          "assertions": [
+            16
+          ]
+        },
+        {
+          "name": "test_nonnegative_variance",
+          "line": 19,
+          "end": 23,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            22,
+            23
+          ]
+        }
+      ]
+    },
+    "e4/test_unseen.py": {
+      "lines": 19,
+      "sha256": "99848d43924a66242252b44ab88c8fc7421670170e6542d1e339ca0e2b28b8c7",
+      "role": "base compartida",
+      "test": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_reject_duplicate_or_invalid_duration",
+          "line": 4,
+          "end": 11,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            8
+          ]
+        },
+        {
+          "name": "test_incomplete_coverage_cannot_pass",
+          "line": 14,
+          "end": 19,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            17,
+            18,
+            19
+          ]
+        }
+      ]
+    },
+    "e4/test_version.py": {
+      "lines": 60,
+      "sha256": "52cee1db0004cb597ab736f88221a987082aafa5a15162b67955f3fe8abd74b7",
+      "role": "base compartida",
+      "test": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_closed_eye_and_mouth",
+          "line": 4,
+          "end": 13,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            11,
+            13
+          ]
+        },
+        {
+          "name": "test_tight_local",
+          "line": 16,
+          "end": 27,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            21,
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "name": "test_discriminator_boundary",
+          "line": 30,
+          "end": 34,
+          "cc": 3,
+          "observed_in_pytest": true,
+          "assertions": [
+            33,
+            34
+          ]
+        },
+        {
+          "name": "test_local_expression_gradient",
+          "line": 37,
+          "end": 52,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            47,
+            49,
+            50,
+            51,
+            52
+          ]
+        },
+        {
+          "name": "test_temporal_compensation",
+          "line": 55,
+          "end": 60,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            60
+          ]
+        }
+      ]
+    },
+    "e4/tight.py": {
+      "lines": 121,
+      "sha256": "20c71fde1bd8fc90be907a1b5b44a6e5362d812bc32049516a14c152cf1fb303",
+      "role": "base compartida",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "attenuate",
+          "line": 18,
+          "end": 20,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "segment",
+          "line": 23,
+          "end": 34,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "render",
+          "line": 38,
+          "end": 115,
+          "cc": 25,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e4/train_e4.py": {
+      "lines": 775,
+      "sha256": "af4af302b14f3f191d5bf53095afbad6401a5cea8a9c6ce43dfa4ac936eeb60f",
+      "role": "base compartida",
+      "test": false,
+      "classes": [
+        {
+          "name": "AdaFaceTeacher",
+          "line": 52,
+          "end": 102,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "DinoTeacher",
+          "line": 105,
+          "end": 138,
+          "bases": [
+            "nn.Module"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "seed_all",
+          "line": 45,
+          "end": 49,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "gram_loss",
+          "line": 141,
+          "end": 145,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "load_folder",
+          "line": 148,
+          "end": 159,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "split_tensors",
+          "line": 162,
+          "end": 167,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "critic_loss",
+          "line": 170,
+          "end": 173,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "is_better",
+          "line": 176,
+          "end": 177,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "embed",
+          "line": 180,
+          "end": 181,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "chroma",
+          "line": 184,
+          "end": 185,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "identity_view",
+          "line": 188,
+          "end": 196,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "batch_indices",
+          "line": 199,
+          "end": 201,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "to_uint8",
+          "line": 204,
+          "end": 212,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "save_grid",
+          "line": 215,
+          "end": 226,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "partition",
+          "line": 229,
+          "end": 234,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "metadata",
+          "line": 237,
+          "end": 244,
+          "cc": 6,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "batches",
+          "line": 247,
+          "end": 253,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "canonical",
+          "line": 256,
+          "end": 257,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "translate",
+          "line": 260,
+          "end": 263,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "identity_embedding",
+          "line": 266,
+          "end": 280,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "augment",
+          "line": 283,
+          "end": 288,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "masked_mean",
+          "line": 291,
+          "end": 296,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "ramp",
+          "line": 299,
+          "end": 300,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "train_d",
+          "line": 303,
+          "end": 304,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "expression_loss",
+          "line": 307,
+          "end": 312,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "expression_weight",
+          "line": 315,
+          "end": 320,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "update_ema",
+          "line": 324,
+          "end": 329,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "diagnose",
+          "line": 332,
+          "end": 344,
+          "cc": 8,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "averages",
+          "line": 347,
+          "end": 348,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "arc_features",
+          "line": 351,
+          "end": 356,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "validate",
+          "line": 360,
+          "end": 398,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 401,
+          "end": 771,
+          "cc": 48,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "AdaFaceTeacher.__init__",
+          "line": 55,
+          "end": 85,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "AdaFaceTeacher.forward",
+          "line": 87,
+          "end": 102,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "DinoTeacher.__init__",
+          "line": 109,
+          "end": 125,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "DinoTeacher.forward",
+          "line": 127,
+          "end": 138,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "validate.predict",
+          "line": 373,
+          "end": 374,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main.load",
+          "line": 445,
+          "end": 446,
+          "cc": 1,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e4/unseen.py": {
+      "lines": 112,
+      "sha256": "6eb11f95446b844f1aca1f9efc8330ca4801e864541ea29d847167051b3ce271",
+      "role": "base compartida",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "check_clip",
+          "line": 21,
+          "end": 23,
+          "cc": 5,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "verdict",
+          "line": 26,
+          "end": 27,
+          "cc": 3,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "main",
+          "line": 31,
+          "end": 108,
+          "cc": 18,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e5/evaluate_final.py": {
+      "lines": 532,
+      "sha256": "653b79e53cbaf00ae51e379e602c0829a78a7d1878c38f11211ebb758b8afa12",
+      "role": "referencia activa",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "media",
+          "line": 37,
+          "end": 55,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "check_selection",
+          "line": 58,
+          "end": 62,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "verify_manifest",
+          "line": 65,
+          "end": 84,
+          "cc": 12,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "temporal",
+          "line": 87,
+          "end": 101,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "arc_embedding",
+          "line": 104,
+          "end": 108,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "closure",
+          "line": 111,
+          "end": 136,
+          "cc": 14,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "evaluate_song",
+          "line": 140,
+          "end": 303,
+          "cc": 37,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "evaluate_reverse",
+          "line": 307,
+          "end": 518,
+          "cc": 49,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 521,
+          "end": 528,
+          "cc": 2,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e5/prepare_all.py": {
+      "lines": 165,
+      "sha256": "661266f87961f5c2888688d5e16d08cfb29865998f7c6f2a324f84bd3ea3ea4a",
+      "role": "referencia activa",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "gain",
+          "line": 28,
+          "end": 29,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "load_crops",
+          "line": 32,
+          "end": 40,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "canvases",
+          "line": 43,
+          "end": 48,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "labels_for",
+          "line": 52,
+          "end": 58,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "landmarks",
+          "line": 61,
+          "end": 68,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "summarize",
+          "line": 71,
+          "end": 86,
+          "cc": 6,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 89,
+          "end": 161,
+          "cc": 15,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e5/render_final.py": {
+      "lines": 314,
+      "sha256": "e12bfd926cb8827125f5b4067950f68618660cd32fd2d5a86ce3ec9b3feeb4e8",
+      "role": "referencia activa",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "attenuate",
+          "line": 43,
+          "end": 45,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "load_generator",
+          "line": 48,
+          "end": 59,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "video_start",
+          "line": 62,
+          "end": 67,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "encoder_command",
+          "line": 70,
+          "end": 81,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "detail_luma",
+          "line": 85,
+          "end": 90,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "render_song",
+          "line": 94,
+          "end": 167,
+          "cc": 19,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "render_reverse",
+          "line": 171,
+          "end": 291,
+          "cc": 24,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 294,
+          "end": 310,
+          "cc": 8,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e5/review_sheet.py": {
+      "lines": 50,
+      "sha256": "73f45e3a4b677eb84c26fc63812a2344fa7535af6bc56c2f73c6e9923034a5f5",
+      "role": "referencia activa",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "main",
+          "line": 15,
+          "end": 46,
+          "cc": 12,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e5/test_detail.py": {
+      "lines": 19,
+      "sha256": "729a16b792c91706df3d083103069a8c5e7121ac557adf348011259abe368d7e",
+      "role": "referencia activa",
+      "test": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_detail_boundaries",
+          "line": 7,
+          "end": 19,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            12,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        }
+      ]
+    },
+    "e5/test_joint.py": {
+      "lines": 80,
+      "sha256": "7c696a8803ea727f488ff55b1eed995d6cb87f3dc4fbdc77323c5d29f353e0ea",
+      "role": "referencia activa",
+      "test": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_probe_indices_are_unique_and_cover_ends",
+          "line": 6,
+          "end": 11,
+          "cc": 3,
+          "observed_in_pytest": true,
+          "assertions": [
+            10,
+            11
+          ]
+        },
+        {
+          "name": "test_expression_calibration_ratio",
+          "line": 14,
+          "end": 25,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            25
+          ]
+        },
+        {
+          "name": "test_flip_keeps_all_arrays_aligned",
+          "line": 28,
+          "end": 40,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            40
+          ]
+        },
+        {
+          "name": "test_early_stop_requires_min_epochs_and_patience",
+          "line": 43,
+          "end": 48,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            46,
+            47,
+            48
+          ]
+        },
+        {
+          "name": "test_attenuate_only_reduces_oral_area",
+          "line": 51,
+          "end": 62,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            59,
+            60,
+            61,
+            62
+          ]
+        },
+        {
+          "name": "test_encoder_keeps_audio_and_sets_size",
+          "line": 65,
+          "end": 80,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            71,
+            72,
+            74,
+            75,
+            76,
+            80
+          ]
+        }
+      ]
+    },
+    "e5/train_joint.py": {
+      "lines": 646,
+      "sha256": "b2f1f595530654ae8e98bda99ecea7afca11f9b132fa3119120d65002b58243b",
+      "role": "referencia activa",
+      "test": false,
+      "classes": [
+        {
+          "name": "Stream",
+          "line": 71,
+          "end": 84,
+          "bases": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "calibrate_expression",
+          "line": 61,
+          "end": 68,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "probe_indices",
+          "line": 87,
+          "end": 90,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "should_stop",
+          "line": 93,
+          "end": 94,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "make_flip",
+          "line": 97,
+          "end": 114,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "predict",
+          "line": 117,
+          "end": 118,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "monitor",
+          "line": 122,
+          "end": 175,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "load_arrays",
+          "line": 178,
+          "end": 206,
+          "cc": 8,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "weights_for_run",
+          "line": 209,
+          "end": 214,
+          "cc": 5,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 217,
+          "end": 642,
+          "cc": 36,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "Stream.__init__",
+          "line": 74,
+          "end": 77,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "Stream.next",
+          "line": 79,
+          "end": 84,
+          "cc": 2,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e6/evaluate_refine.py": {
+      "lines": 526,
+      "sha256": "dec33c42d59b1f41960ab0d7c51ab2b20c884933cf41169904338928114c88b4",
+      "role": "experimento cerrado",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "media",
+          "line": 37,
+          "end": 55,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "check_selection",
+          "line": 58,
+          "end": 62,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "verify_manifest",
+          "line": 65,
+          "end": 84,
+          "cc": 12,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "temporal",
+          "line": 87,
+          "end": 101,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "arc_embedding",
+          "line": 104,
+          "end": 108,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "closure",
+          "line": 111,
+          "end": 136,
+          "cc": 14,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "evaluate_song",
+          "line": 140,
+          "end": 303,
+          "cc": 37,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "evaluate_reverse",
+          "line": 307,
+          "end": 512,
+          "cc": 49,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 515,
+          "end": 522,
+          "cc": 2,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e6/render_refine.py": {
+      "lines": 289,
+      "sha256": "497d0d647743584f6690c1c248bc9bfcc78175aab4c8de64b413abda53a71b6b",
+      "role": "experimento cerrado",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "attenuate",
+          "line": 43,
+          "end": 45,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "load_generator",
+          "line": 48,
+          "end": 59,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "video_start",
+          "line": 62,
+          "end": 67,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "encoder_command",
+          "line": 70,
+          "end": 81,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "render_song",
+          "line": 85,
+          "end": 148,
+          "cc": 17,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "render_reverse",
+          "line": 152,
+          "end": 272,
+          "cc": 24,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 275,
+          "end": 285,
+          "cc": 4,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e6/review_refine.py": {
+      "lines": 50,
+      "sha256": "65c44ea12335d60fd248cda1cbb6cc826549e0a5e7858b0e36eff9ae36a60e99",
+      "role": "experimento cerrado",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "main",
+          "line": 15,
+          "end": 46,
+          "cc": 12,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e6/test_refine.py": {
+      "lines": 55,
+      "sha256": "6858eb3e7d9916a6f4933090bf4543e877dadba487eba0de75b7e8053217e834",
+      "role": "experimento cerrado",
+      "test": true,
+      "classes": [
+        {
+          "name": "Tiny",
+          "line": 34,
+          "end": 37,
+          "bases": [
+            "torch.nn.Module"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "test_regional_loss_requires_edges_and_grad",
+          "line": 6,
+          "end": 19,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            15,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "name": "test_cosine_schedule_starts_high_and_decays",
+          "line": 22,
+          "end": 28,
+          "cc": 3,
+          "observed_in_pytest": true,
+          "assertions": [
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "name": "test_ema_continues_from_trained_base",
+          "line": 31,
+          "end": 46,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            43,
+            46
+          ]
+        },
+        {
+          "name": "test_refine_weights_increase_identity_and_detail",
+          "line": 49,
+          "end": 55,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            53,
+            54,
+            55
+          ]
+        },
+        {
+          "name": "test_ema_continues_from_trained_base.Tiny.__init__",
+          "line": 35,
+          "end": 37,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": []
+        }
+      ]
+    },
+    "e6/train_refine.py": {
+      "lines": 543,
+      "sha256": "81f46dea31bd99c8c8e05da76bcdd56d8f6b191ee1044b2baa19e90c98d02f6e",
+      "role": "experimento cerrado",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "regional_loss",
+          "line": 70,
+          "end": 77,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "lr_factor",
+          "line": 80,
+          "end": 82,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "should_stop",
+          "line": 85,
+          "end": 86,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "ema_step",
+          "line": 89,
+          "end": 96,
+          "cc": 3,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "weights_for_refine",
+          "line": 99,
+          "end": 107,
+          "cc": 5,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "main",
+          "line": 110,
+          "end": 539,
+          "cc": 38,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e7/evaluate_fidelity.py": {
+      "lines": 526,
+      "sha256": "6ab914356998a91fc1b8815f141e145ddb9bcf2e456228d4a580429a5808d797",
+      "role": "experimento cerrado",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "media",
+          "line": 37,
+          "end": 55,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "check_selection",
+          "line": 58,
+          "end": 62,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "verify_manifest",
+          "line": 65,
+          "end": 84,
+          "cc": 12,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "temporal",
+          "line": 87,
+          "end": 101,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "arc_embedding",
+          "line": 104,
+          "end": 108,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "closure",
+          "line": 111,
+          "end": 136,
+          "cc": 14,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "evaluate_song",
+          "line": 140,
+          "end": 303,
+          "cc": 37,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "evaluate_reverse",
+          "line": 307,
+          "end": 512,
+          "cc": 49,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 515,
+          "end": 522,
+          "cc": 2,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e7/render_fidelity.py": {
+      "lines": 289,
+      "sha256": "91ab141d2c49376577d2f9a0494f98ccd29babead8ba976c28fa2903eb6e70b6",
+      "role": "experimento cerrado",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "attenuate",
+          "line": 43,
+          "end": 45,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "load_generator",
+          "line": 48,
+          "end": 59,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "video_start",
+          "line": 62,
+          "end": 67,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "encoder_command",
+          "line": 70,
+          "end": 81,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "render_song",
+          "line": 85,
+          "end": 148,
+          "cc": 17,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "render_reverse",
+          "line": 152,
+          "end": 272,
+          "cc": 24,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 275,
+          "end": 285,
+          "cc": 4,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e7/review_fidelity.py": {
+      "lines": 50,
+      "sha256": "8277ab97bb525180aef4481b13440f1f47b8ddc0ac7abd903c0a8f8da33273c7",
+      "role": "experimento cerrado",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "main",
+          "line": 15,
+          "end": 46,
+          "cc": 12,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e7/test_fidelity.py": {
+      "lines": 49,
+      "sha256": "eb5e4d528a80d6accae90e4fe861942fff166819b18ee7c317969438fe442df3",
+      "role": "experimento cerrado",
+      "test": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_combined_score_prioritizes_forward",
+          "line": 6,
+          "end": 22,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            21,
+            22
+          ]
+        },
+        {
+          "name": "test_fidelity_weights_and_lr",
+          "line": 25,
+          "end": 34,
+          "cc": 3,
+          "observed_in_pytest": true,
+          "assertions": [
+            29,
+            30,
+            32,
+            33,
+            34
+          ]
+        },
+        {
+          "name": "test_vertical_expression_gradient_unchanged",
+          "line": 37,
+          "end": 49,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            46,
+            48,
+            49
+          ]
+        }
+      ]
+    },
+    "e7/train_fidelity.py": {
+      "lines": 552,
+      "sha256": "f565f55a2ebd492fff7790c568969e1c4e068beaf8c00570a645d78071e168d8",
+      "role": "experimento cerrado",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "combined_score",
+          "line": 72,
+          "end": 79,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "lr_factor",
+          "line": 82,
+          "end": 84,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "should_stop",
+          "line": 87,
+          "end": 88,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "ema_step",
+          "line": 91,
+          "end": 97,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "weights_for_fidelity",
+          "line": 100,
+          "end": 108,
+          "cc": 5,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "main",
+          "line": 111,
+          "end": 548,
+          "cc": 39,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e8/evaluate_forward.py": {
+      "lines": 526,
+      "sha256": "aa528427a7064427f3c3976eaff6f23d8c5f199352cd028c9d01d2bb2f4c6152",
+      "role": "especialista experimental",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "media",
+          "line": 37,
+          "end": 55,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "check_selection",
+          "line": 58,
+          "end": 62,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "verify_manifest",
+          "line": 65,
+          "end": 84,
+          "cc": 12,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "temporal",
+          "line": 87,
+          "end": 101,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "arc_embedding",
+          "line": 104,
+          "end": 108,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "closure",
+          "line": 111,
+          "end": 136,
+          "cc": 14,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "evaluate_song",
+          "line": 140,
+          "end": 303,
+          "cc": 37,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "evaluate_reverse",
+          "line": 307,
+          "end": 512,
+          "cc": 49,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 515,
+          "end": 522,
+          "cc": 2,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e8/render_forward.py": {
+      "lines": 289,
+      "sha256": "cb244bfdcce9492fcdf328e12bd7ca4c42c26316d750691a20391d8b1eda9a61",
+      "role": "especialista experimental",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "attenuate",
+          "line": 43,
+          "end": 45,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "load_generator",
+          "line": 48,
+          "end": 59,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "video_start",
+          "line": 62,
+          "end": 67,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "encoder_command",
+          "line": 70,
+          "end": 81,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "render_song",
+          "line": 85,
+          "end": 148,
+          "cc": 17,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "render_reverse",
+          "line": 152,
+          "end": 272,
+          "cc": 24,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 275,
+          "end": 285,
+          "cc": 4,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e8/review_forward.py": {
+      "lines": 50,
+      "sha256": "6ddb3f11b1cb8aaa7d93fa668d742fae0dddb9d28a4de51f055985e90190ad56",
+      "role": "especialista experimental",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "main",
+          "line": 15,
+          "end": 46,
+          "cc": 12,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "e8/test_forward.py": {
+      "lines": 36,
+      "sha256": "4d12b29bbe3a49b262fcbaec7ca674ff608f7e2e947862a5bb548064da9401b3",
+      "role": "especialista experimental",
+      "test": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_forward_score_formula",
+          "line": 4,
+          "end": 13,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            13
+          ]
+        },
+        {
+          "name": "test_forward_weights_keep_e5_recipe",
+          "line": 16,
+          "end": 22,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "name": "test_expression_gradient_forward",
+          "line": 25,
+          "end": 36,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            34,
+            36
+          ]
+        }
+      ]
+    },
+    "e8/train_forward.py": {
+      "lines": 461,
+      "sha256": "dd41acf43aa0e3374ba10d19c50d908c315baf919ffe1e86c1279759d25e00ec",
+      "role": "especialista experimental",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "forward_score",
+          "line": 67,
+          "end": 70,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "should_stop",
+          "line": 73,
+          "end": 74,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "weights_for_forward",
+          "line": 77,
+          "end": 82,
+          "cc": 5,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "main",
+          "line": 85,
+          "end": 457,
+          "cc": 33,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model/apply_hybrid_swap.py": {
+      "lines": 198,
+      "sha256": "dbb5fe04e6658fd9bb1d29121639fe5524358386fe6b5c81f89e232d23edc1a2",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "parse_args",
+          "line": 20,
+          "end": 32,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "to_tensor",
+          "line": 35,
+          "end": 37,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "to_bgr",
+          "line": 40,
+          "end": 42,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "semantic_mask",
+          "line": 45,
+          "end": 56,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "compose",
+          "line": 59,
+          "end": 79,
+          "cc": 4,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "prepare",
+          "line": 82,
+          "end": 137,
+          "cc": 10,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 141,
+          "end": 194,
+          "cc": 16,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model/compare_checkpoints.py": {
+      "lines": 57,
+      "sha256": "fd0f08cc1ddfb348df92d7f5eea96deb0bf5a480a73e293833552813dfaa4a4b",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "evaluate",
+          "line": 14,
+          "end": 51,
+          "cc": 5,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model/extract_swap_faces.py": {
+      "lines": 123,
+      "sha256": "8a911c842712bcaeebd5f10d353893c0a6af7c7c17937000d3cc37a36adc2fb4",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "parse_args",
+          "line": 21,
+          "end": 29,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "reference_embeddings",
+          "line": 32,
+          "end": 46,
+          "cc": 7,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 49,
+          "end": 119,
+          "cc": 19,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model/faceswap_torch.py": {
+      "lines": 173,
+      "sha256": "f3ab451f97d43bbe4727ec9d8d0ea836b60c8f0febd9ed79b13c62c95183d255",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [
+        {
+          "name": "ResBlock",
+          "line": 23,
+          "end": 34,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "Encoder",
+          "line": 36,
+          "end": 50,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "IDInjection",
+          "line": 52,
+          "end": 69,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "Decoder",
+          "line": 71,
+          "end": 83,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "SimSwapAE",
+          "line": 85,
+          "end": 98,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "InsightFaceSwap",
+          "line": 107,
+          "end": 165,
+          "bases": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "id_loss_fn",
+          "line": 101,
+          "end": 103,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "get_model",
+          "line": 168,
+          "end": 173,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "ResBlock.__init__",
+          "line": 24,
+          "end": 29,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "ResBlock.forward",
+          "line": 30,
+          "end": 34,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "Encoder.__init__",
+          "line": 37,
+          "end": 44,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "Encoder.forward",
+          "line": 45,
+          "end": 50,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IDInjection.__init__",
+          "line": 54,
+          "end": 58,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IDInjection.forward",
+          "line": 59,
+          "end": 69,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "Decoder.__init__",
+          "line": 72,
+          "end": 77,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "Decoder.forward",
+          "line": 78,
+          "end": 83,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "SimSwapAE.__init__",
+          "line": 87,
+          "end": 91,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "SimSwapAE.forward",
+          "line": 92,
+          "end": 98,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "InsightFaceSwap.__init__",
+          "line": 112,
+          "end": 137,
+          "cc": 7,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "InsightFaceSwap.get_faces",
+          "line": 139,
+          "end": 140,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "InsightFaceSwap.swap",
+          "line": 142,
+          "end": 153,
+          "cc": 5,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "InsightFaceSwap.blend_seamless",
+          "line": 156,
+          "end": 165,
+          "cc": 2,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model/hybrid_faceswap.py": {
+      "lines": 224,
+      "sha256": "1a6ca60cac72d0c360553c0cea888fdc6c847f9633f71cb77ad596cc69f7a212",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [
+        {
+          "name": "ConvAct",
+          "line": 19,
+          "end": 25,
+          "bases": [
+            "nn.Sequential"
+          ]
+        },
+        {
+          "name": "IdentityEncoder",
+          "line": 28,
+          "end": 53,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "FiLMBlock",
+          "line": 56,
+          "end": 73,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "SpatialIdentityAttention",
+          "line": 76,
+          "end": 99,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "Generator",
+          "line": 102,
+          "end": 151,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "PatchDiscriminator",
+          "line": 154,
+          "end": 175,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "MultiScaleDiscriminator",
+          "line": 178,
+          "end": 188,
+          "bases": [
+            "nn.Module"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "group_norm",
+          "line": 15,
+          "end": 16,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "stft_ssim",
+          "line": 191,
+          "end": 206,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "hinge_discriminator_loss",
+          "line": 209,
+          "end": 212,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "hinge_generator_loss",
+          "line": 215,
+          "end": 216,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "feature_matching_loss",
+          "line": 219,
+          "end": 224,
+          "cc": 4,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "ConvAct.__init__",
+          "line": 20,
+          "end": 25,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.__init__",
+          "line": 31,
+          "end": 43,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.encode",
+          "line": 45,
+          "end": 46,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.classify",
+          "line": 48,
+          "end": 49,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.forward",
+          "line": 51,
+          "end": 53,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FiLMBlock.__init__",
+          "line": 59,
+          "end": 67,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FiLMBlock.forward",
+          "line": 69,
+          "end": 73,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "SpatialIdentityAttention.__init__",
+          "line": 79,
+          "end": 89,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "SpatialIdentityAttention.forward",
+          "line": 91,
+          "end": 99,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "Generator.__init__",
+          "line": 105,
+          "end": 137,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "Generator.forward",
+          "line": 139,
+          "end": 151,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "PatchDiscriminator.__init__",
+          "line": 155,
+          "end": 163,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "PatchDiscriminator.forward",
+          "line": 165,
+          "end": 175,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "MultiScaleDiscriminator.__init__",
+          "line": 179,
+          "end": 182,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "MultiScaleDiscriminator.forward",
+          "line": 184,
+          "end": 188,
+          "cc": 1,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model/review_video.py": {
+      "lines": 132,
+      "sha256": "2eba0d739ce36ca88de7469be85ddde3d561af5a89a18c5288452bdf93b31875",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "normalize",
+          "line": 16,
+          "end": 17,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "prototype",
+          "line": 20,
+          "end": 21,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "chroma_error",
+          "line": 24,
+          "end": 26,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "frozen",
+          "line": 29,
+          "end": 30,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "reference",
+          "line": 33,
+          "end": 44,
+          "cc": 6,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "mouth",
+          "line": 47,
+          "end": 53,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "evaluate",
+          "line": 56,
+          "end": 119,
+          "cc": 33,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model/test_hybrid.py": {
+      "lines": 73,
+      "sha256": "9c03009f3c55abb1dd1418ee285f1b5ec1d0f69ac38eb47de9b0bfd60ae5eddc",
+      "role": "histórico o auxiliar",
+      "test": true,
+      "classes": [
+        {
+          "name": "HybridTests",
+          "line": 11,
+          "end": 69,
+          "bases": [
+            "unittest.TestCase"
+          ]
+        },
+        {
+          "name": "Critic",
+          "line": 24,
+          "end": 30,
+          "bases": [
+            "torch.nn.Module"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "HybridTests.test_features_backpropagate_only_to_generated_image",
+          "line": 12,
+          "end": 21,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            16,
+            18,
+            21
+          ]
+        },
+        {
+          "name": "HybridTests.test_discriminator_learns_from_fake_without_training_generator",
+          "line": 23,
+          "end": 39,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            34,
+            38,
+            39
+          ]
+        },
+        {
+          "name": "HybridTests.test_temporal_gap",
+          "line": 41,
+          "end": 44,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            43,
+            44
+          ]
+        },
+        {
+          "name": "HybridTests.test_maximize_validation",
+          "line": 46,
+          "end": 49,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            47,
+            48,
+            49
+          ]
+        },
+        {
+          "name": "HybridTests.test_ssim_identical_flat_face",
+          "line": 51,
+          "end": 53,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            53
+          ]
+        },
+        {
+          "name": "HybridTests.test_no_face_keeps_current_frame",
+          "line": 55,
+          "end": 58,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            56,
+            58
+          ]
+        },
+        {
+          "name": "HybridTests.test_mask_respects_occlusion_and_frame_edges",
+          "line": 60,
+          "end": 69,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            61,
+            66,
+            67,
+            68,
+            69
+          ]
+        },
+        {
+          "name": "HybridTests.test_discriminator_learns_from_fake_without_training_generator.Critic.__init__",
+          "line": 25,
+          "end": 27,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": []
+        },
+        {
+          "name": "HybridTests.test_discriminator_learns_from_fake_without_training_generator.Critic.forward",
+          "line": 29,
+          "end": 30,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": []
+        }
+      ]
+    },
+    "model/test_review.py": {
+      "lines": 29,
+      "sha256": "9b5a6a4ee1619686432a9631d9886c1496650e702fe262607c8f478dc5c97255",
+      "role": "histórico o auxiliar",
+      "test": true,
+      "classes": [
+        {
+          "name": "ReviewTests",
+          "line": 6,
+          "end": 29,
+          "bases": [
+            "unittest.TestCase"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "ReviewTests.test_identity_reference_prevents_weighting_by_norm",
+          "line": 7,
+          "end": 11,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            11
+          ]
+        },
+        {
+          "name": "ReviewTests.test_color_rejects_green_despite_equal_brightness",
+          "line": 13,
+          "end": 20,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            19,
+            20
+          ]
+        },
+        {
+          "name": "ReviewTests.test_motion_detects_freeze_with_moving_target",
+          "line": 22,
+          "end": 29,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            27,
+            28,
+            29
+          ]
+        }
+      ]
+    },
+    "model/train.py": {
+      "lines": 106,
+      "sha256": "ff1c896c3d1bd16e8cf5975148074975eb87258300c2c0cd54546d45e66f7189",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [
+        {
+          "name": "FaceDataset",
+          "line": 23,
+          "end": 41,
+          "bases": [
+            "Dataset"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "train",
+          "line": 43,
+          "end": 103,
+          "cc": 8,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FaceDataset.__init__",
+          "line": 24,
+          "end": 35,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FaceDataset.__len__",
+          "line": 36,
+          "end": 36,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FaceDataset.__getitem__",
+          "line": 37,
+          "end": 41,
+          "cc": 1,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model/train_hybrid.py": {
+      "lines": 331,
+      "sha256": "31a9b55e02db9fbf75d2d70c7922271d6c4e9978e64af811058a0b24137d9401",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [
+        {
+          "name": "AdaFaceTeacher",
+          "line": 46,
+          "end": 73,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "DinoTeacher",
+          "line": 76,
+          "end": 99,
+          "bases": [
+            "nn.Module"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "seed_all",
+          "line": 39,
+          "end": 43,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "gram_loss",
+          "line": 102,
+          "end": 104,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "load_folder",
+          "line": 107,
+          "end": 118,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "split_tensors",
+          "line": 121,
+          "end": 126,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "critic_loss",
+          "line": 129,
+          "end": 132,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "is_better",
+          "line": 135,
+          "end": 136,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "embed",
+          "line": 139,
+          "end": 140,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "chroma",
+          "line": 143,
+          "end": 144,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "identity_view",
+          "line": 147,
+          "end": 155,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "batch_indices",
+          "line": 158,
+          "end": 160,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "to_uint8",
+          "line": 163,
+          "end": 165,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "save_grid",
+          "line": 168,
+          "end": 177,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 180,
+          "end": 327,
+          "cc": 19,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "AdaFaceTeacher.__init__",
+          "line": 49,
+          "end": 68,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "AdaFaceTeacher.forward",
+          "line": 70,
+          "end": 73,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "DinoTeacher.__init__",
+          "line": 80,
+          "end": 88,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "DinoTeacher.forward",
+          "line": 90,
+          "end": 99,
+          "cc": 2,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model/train_with_video.py": {
+      "lines": 280,
+      "sha256": "39abcdd489bb1fc0e9ecccfeb62b8424c59eeab9115b226587e3c0b7077ef2c1",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [
+        {
+          "name": "FaceDataset128",
+          "line": 25,
+          "end": 47,
+          "bases": [
+            "Dataset"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "load_cfg",
+          "line": 20,
+          "end": 22,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "denorm",
+          "line": 49,
+          "end": 56,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "make_grid",
+          "line": 58,
+          "end": 69,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "train_with_video",
+          "line": 71,
+          "end": 277,
+          "cc": 30,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FaceDataset128.__init__",
+          "line": 26,
+          "end": 39,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FaceDataset128.__len__",
+          "line": 40,
+          "end": 40,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FaceDataset128.__getitem__",
+          "line": 41,
+          "end": 47,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "train_with_video.samples_to_tensor",
+          "line": 134,
+          "end": 140,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "train_with_video.frames_to_video",
+          "line": 232,
+          "end": 245,
+          "cc": 4,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model3/apply_hybrid_swap.py": {
+      "lines": 389,
+      "sha256": "d6eea50d29056e46b9ee34ff42d3c9fe85400478b8f55f4299825a9ffaa3498f",
+      "role": "control y utilidades compartidas",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "parse_args",
+          "line": 22,
+          "end": 36,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "to_tensor",
+          "line": 39,
+          "end": 43,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "to_bgr",
+          "line": 46,
+          "end": 54,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "semantic_mask",
+          "line": 57,
+          "end": 68,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "compose",
+          "line": 71,
+          "end": 93,
+          "cc": 4,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "compose_lab",
+          "line": 96,
+          "end": 128,
+          "cc": 7,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "track",
+          "line": 131,
+          "end": 143,
+          "cc": 5,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "gain",
+          "line": 146,
+          "end": 147,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "prepare",
+          "line": 150,
+          "end": 250,
+          "cc": 15,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 254,
+          "end": 385,
+          "cc": 21,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model3/hybrid_faceswap.py": {
+      "lines": 240,
+      "sha256": "0deb402b6833094f9aa9552e3eebb413691ade1aa9f792898e9c453c6949a5e3",
+      "role": "control y utilidades compartidas",
+      "test": false,
+      "classes": [
+        {
+          "name": "ConvAct",
+          "line": 19,
+          "end": 25,
+          "bases": [
+            "nn.Sequential"
+          ]
+        },
+        {
+          "name": "IdentityEncoder",
+          "line": 28,
+          "end": 53,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "FiLMBlock",
+          "line": 56,
+          "end": 73,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "SpatialIdentityAttention",
+          "line": 76,
+          "end": 101,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "Generator",
+          "line": 104,
+          "end": 155,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "PatchDiscriminator",
+          "line": 158,
+          "end": 179,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "MultiScaleDiscriminator",
+          "line": 182,
+          "end": 194,
+          "bases": [
+            "nn.Module"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "group_norm",
+          "line": 15,
+          "end": 16,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "stft_ssim",
+          "line": 197,
+          "end": 198,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "stft_ssim_map",
+          "line": 201,
+          "end": 216,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "hinge_discriminator_loss",
+          "line": 219,
+          "end": 226,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "hinge_generator_loss",
+          "line": 229,
+          "end": 230,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "feature_matching_loss",
+          "line": 233,
+          "end": 240,
+          "cc": 4,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "ConvAct.__init__",
+          "line": 20,
+          "end": 25,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.__init__",
+          "line": 31,
+          "end": 43,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.encode",
+          "line": 45,
+          "end": 46,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.classify",
+          "line": 48,
+          "end": 49,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "IdentityEncoder.forward",
+          "line": 51,
+          "end": 53,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FiLMBlock.__init__",
+          "line": 59,
+          "end": 67,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "FiLMBlock.forward",
+          "line": 69,
+          "end": 73,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "SpatialIdentityAttention.__init__",
+          "line": 79,
+          "end": 91,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "SpatialIdentityAttention.forward",
+          "line": 93,
+          "end": 101,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "Generator.__init__",
+          "line": 107,
+          "end": 139,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "Generator.forward",
+          "line": 141,
+          "end": 155,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "PatchDiscriminator.__init__",
+          "line": 159,
+          "end": 167,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "PatchDiscriminator.forward",
+          "line": 169,
+          "end": 179,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "MultiScaleDiscriminator.__init__",
+          "line": 183,
+          "end": 186,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "MultiScaleDiscriminator.forward",
+          "line": 188,
+          "end": 194,
+          "cc": 1,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model3/prepare_control.py": {
+      "lines": 89,
+      "sha256": "84fc1a7019800fe7b9ac52117ef7551f3f83bac34aa4d41b69a3d5b4f3c65779",
+      "role": "control y utilidades compartidas",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "main",
+          "line": 14,
+          "end": 85,
+          "cc": 16,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model3/review_video.py": {
+      "lines": 476,
+      "sha256": "7db366285f9d2fbe79da7df93118443c5694f7641fe823f6cab5c0c3c31a2607",
+      "role": "control y utilidades compartidas",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "window",
+          "line": 22,
+          "end": 23,
+          "cc": 3,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "counts",
+          "line": 26,
+          "end": 30,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "normalize",
+          "line": 33,
+          "end": 34,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "prototype",
+          "line": 37,
+          "end": 38,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "chroma_error",
+          "line": 41,
+          "end": 43,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "frozen",
+          "line": 46,
+          "end": 47,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "timeline",
+          "line": 50,
+          "end": 56,
+          "cc": 4,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "verify_manifest",
+          "line": 59,
+          "end": 83,
+          "cc": 5,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "candidate",
+          "line": 86,
+          "end": 107,
+          "cc": 14,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "balance",
+          "line": 110,
+          "end": 117,
+          "cc": 3,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "diagnostics",
+          "line": 120,
+          "end": 125,
+          "cc": 9,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "digest",
+          "line": 128,
+          "end": 130,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "select",
+          "line": 133,
+          "end": 171,
+          "cc": 9,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "perturb",
+          "line": 174,
+          "end": 181,
+          "cc": 3,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "judge_model",
+          "line": 184,
+          "end": 197,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "face_features",
+          "line": 201,
+          "end": 209,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "index",
+          "line": 212,
+          "end": 218,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "references",
+          "line": 221,
+          "end": 235,
+          "cc": 7,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "segment_stats",
+          "line": 238,
+          "end": 264,
+          "cc": 13,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "mouth",
+          "line": 267,
+          "end": 276,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "evaluate",
+          "line": 279,
+          "end": 453,
+          "cc": 57,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model3/test_controlled.py": {
+      "lines": 235,
+      "sha256": "732d23100955c2c1346a6a77ea57de2bd5df6d69183f836630cb9e8fa9216427",
+      "role": "control y utilidades compartidas",
+      "test": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "test_split_gaps_and_full_batches",
+          "line": 13,
+          "end": 24,
+          "cc": 3,
+          "observed_in_pytest": true,
+          "assertions": [
+            14,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24
+          ]
+        },
+        {
+          "name": "test_canonical_geometry_and_translation",
+          "line": 27,
+          "end": 37,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            28,
+            33,
+            36,
+            37
+          ]
+        },
+        {
+          "name": "test_area_and_empty_mask",
+          "line": 40,
+          "end": 48,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            41,
+            46,
+            47,
+            48
+          ]
+        },
+        {
+          "name": "test_background_gradient_after_flip",
+          "line": 51,
+          "end": 61,
+          "cc": 3,
+          "observed_in_pytest": true,
+          "assertions": [
+            52,
+            56,
+            58,
+            60,
+            61
+          ]
+        },
+        {
+          "name": "test_grad_diagnostics_preserve_backward_and_active_mean",
+          "line": 64,
+          "end": 75,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            65,
+            71,
+            72,
+            74,
+            75
+          ]
+        },
+        {
+          "name": "test_ema_and_ramp",
+          "line": 78,
+          "end": 87,
+          "cc": 3,
+          "observed_in_pytest": true,
+          "assertions": [
+            79,
+            86,
+            87
+          ]
+        },
+        {
+          "name": "test_lab_feather_preserves_skin_and_exterior",
+          "line": 90,
+          "end": 103,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            91,
+            98,
+            99,
+            103
+          ]
+        },
+        {
+          "name": "test_track_distractor_and_soft_gain",
+          "line": 106,
+          "end": 113,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            107,
+            110,
+            111,
+            112,
+            113
+          ]
+        },
+        {
+          "name": "test_windows_include_skips_and_gaps",
+          "line": 116,
+          "end": 126,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            117,
+            119,
+            126
+          ]
+        },
+        {
+          "name": "test_selection_uses_validation_only_and_requires_completion",
+          "line": 129,
+          "end": 148,
+          "cc": 4,
+          "observed_in_pytest": true,
+          "assertions": [
+            130,
+            143,
+            144,
+            147
+          ]
+        },
+        {
+          "name": "test_balance_bounded_and_no_adversarial_change",
+          "line": 151,
+          "end": 157,
+          "cc": 4,
+          "observed_in_pytest": true,
+          "assertions": [
+            152,
+            156,
+            157
+          ]
+        },
+        {
+          "name": "test_robustness_perturbations_leave_input_intact",
+          "line": 160,
+          "end": 166,
+          "cc": 3,
+          "observed_in_pytest": true,
+          "assertions": [
+            161,
+            165,
+            166
+          ]
+        },
+        {
+          "name": "test_summary_never_mixes_windows",
+          "line": 169,
+          "end": 181,
+          "cc": 4,
+          "observed_in_pytest": true,
+          "assertions": [
+            170,
+            176,
+            181
+          ]
+        },
+        {
+          "name": "test_lab_ignores_light_outside_mask",
+          "line": 184,
+          "end": 191,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            191
+          ]
+        },
+        {
+          "name": "test_selection_rejects_empty_epoch",
+          "line": 194,
+          "end": 206,
+          "cc": 3,
+          "observed_in_pytest": true,
+          "assertions": [
+            205
+          ]
+        },
+        {
+          "name": "test_windows_real_frame_rate",
+          "line": 209,
+          "end": 213,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            210,
+            211,
+            212
+          ]
+        },
+        {
+          "name": "test_render_binding_and_coverage",
+          "line": 216,
+          "end": 235,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            217,
+            228,
+            232
+          ]
+        }
+      ]
+    },
+    "model3/test_hybrid.py": {
+      "lines": 75,
+      "sha256": "acede01173ce364b2ecd96429957f81c60cccdac56646ecd270eec75bdf46a39",
+      "role": "control y utilidades compartidas",
+      "test": true,
+      "classes": [
+        {
+          "name": "HybridTests",
+          "line": 13,
+          "end": 71,
+          "bases": [
+            "unittest.TestCase"
+          ]
+        },
+        {
+          "name": "Critic",
+          "line": 26,
+          "end": 32,
+          "bases": [
+            "torch.nn.Module"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "HybridTests.test_features_backpropagate_only_to_generated_image",
+          "line": 14,
+          "end": 23,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            18,
+            20,
+            23
+          ]
+        },
+        {
+          "name": "HybridTests.test_discriminator_learns_from_fake_without_training_generator",
+          "line": 25,
+          "end": 41,
+          "cc": 2,
+          "observed_in_pytest": true,
+          "assertions": [
+            36,
+            40,
+            41
+          ]
+        },
+        {
+          "name": "HybridTests.test_temporal_gap",
+          "line": 43,
+          "end": 46,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            45,
+            46
+          ]
+        },
+        {
+          "name": "HybridTests.test_maximize_validation",
+          "line": 48,
+          "end": 51,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "name": "HybridTests.test_ssim_identical_flat_face",
+          "line": 53,
+          "end": 55,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            55
+          ]
+        },
+        {
+          "name": "HybridTests.test_no_face_keeps_current_frame",
+          "line": 57,
+          "end": 60,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            58,
+            60
+          ]
+        },
+        {
+          "name": "HybridTests.test_mask_respects_occlusion_and_frame_edges",
+          "line": 62,
+          "end": 71,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            63,
+            68,
+            69,
+            70,
+            71
+          ]
+        },
+        {
+          "name": "HybridTests.test_discriminator_learns_from_fake_without_training_generator.Critic.__init__",
+          "line": 27,
+          "end": 29,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": []
+        },
+        {
+          "name": "HybridTests.test_discriminator_learns_from_fake_without_training_generator.Critic.forward",
+          "line": 31,
+          "end": 32,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": []
+        }
+      ]
+    },
+    "model3/test_review.py": {
+      "lines": 29,
+      "sha256": "9b5a6a4ee1619686432a9631d9886c1496650e702fe262607c8f478dc5c97255",
+      "role": "control y utilidades compartidas",
+      "test": true,
+      "classes": [
+        {
+          "name": "ReviewTests",
+          "line": 6,
+          "end": 29,
+          "bases": [
+            "unittest.TestCase"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "ReviewTests.test_identity_reference_prevents_weighting_by_norm",
+          "line": 7,
+          "end": 11,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            11
+          ]
+        },
+        {
+          "name": "ReviewTests.test_color_rejects_green_despite_equal_brightness",
+          "line": 13,
+          "end": 20,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            19,
+            20
+          ]
+        },
+        {
+          "name": "ReviewTests.test_motion_detects_freeze_with_moving_target",
+          "line": 22,
+          "end": 29,
+          "cc": 1,
+          "observed_in_pytest": true,
+          "assertions": [
+            27,
+            28,
+            29
+          ]
+        }
+      ]
+    },
+    "model3/train_hybrid.py": {
+      "lines": 716,
+      "sha256": "2ba874cfdea7f06993011af71bb2f2c7d9f0bbf60aabb61e63f0cbe5f1ede196",
+      "role": "control y utilidades compartidas",
+      "test": false,
+      "classes": [
+        {
+          "name": "AdaFaceTeacher",
+          "line": 53,
+          "end": 103,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "DinoTeacher",
+          "line": 106,
+          "end": 139,
+          "bases": [
+            "nn.Module"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "seed_all",
+          "line": 46,
+          "end": 50,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "gram_loss",
+          "line": 142,
+          "end": 146,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "load_folder",
+          "line": 149,
+          "end": 160,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "split_tensors",
+          "line": 163,
+          "end": 168,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "critic_loss",
+          "line": 171,
+          "end": 174,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "is_better",
+          "line": 177,
+          "end": 178,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "embed",
+          "line": 181,
+          "end": 182,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "chroma",
+          "line": 185,
+          "end": 186,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "identity_view",
+          "line": 189,
+          "end": 197,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "batch_indices",
+          "line": 200,
+          "end": 202,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "to_uint8",
+          "line": 205,
+          "end": 213,
+          "cc": 1,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "save_grid",
+          "line": 216,
+          "end": 227,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "partition",
+          "line": 230,
+          "end": 235,
+          "cc": 3,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "metadata",
+          "line": 238,
+          "end": 245,
+          "cc": 6,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "batches",
+          "line": 248,
+          "end": 254,
+          "cc": 3,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "canonical",
+          "line": 257,
+          "end": 258,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "translate",
+          "line": 261,
+          "end": 264,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "identity_embedding",
+          "line": 267,
+          "end": 281,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "augment",
+          "line": 284,
+          "end": 289,
+          "cc": 2,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "masked_mean",
+          "line": 292,
+          "end": 297,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "ramp",
+          "line": 300,
+          "end": 301,
+          "cc": 1,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "update_ema",
+          "line": 305,
+          "end": 310,
+          "cc": 3,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "diagnose",
+          "line": 313,
+          "end": 325,
+          "cc": 8,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "averages",
+          "line": 328,
+          "end": 329,
+          "cc": 3,
+          "observed_in_pytest": true
+        },
+        {
+          "name": "arc_features",
+          "line": 332,
+          "end": 337,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "validate",
+          "line": 341,
+          "end": 379,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main",
+          "line": 382,
+          "end": 712,
+          "cc": 38,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "AdaFaceTeacher.__init__",
+          "line": 56,
+          "end": 86,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "AdaFaceTeacher.forward",
+          "line": 88,
+          "end": 103,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "DinoTeacher.__init__",
+          "line": 110,
+          "end": 126,
+          "cc": 4,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "DinoTeacher.forward",
+          "line": 128,
+          "end": 139,
+          "cc": 3,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "validate.predict",
+          "line": 354,
+          "end": 355,
+          "cc": 2,
+          "observed_in_pytest": false
+        },
+        {
+          "name": "main.load",
+          "line": 426,
+          "end": 427,
+          "cc": 1,
+          "observed_in_pytest": false
+        }
+      ]
+    },
+    "model4/c2_experiment.py": {
+      "lines": 387,
+      "sha256": "33989dce59bffcd7b308ec12157704e109dbbedbc183504fc48fbed5c8708ba6",
+      "role": "experimento C2",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "semantic_mask_mode",
+          "line": 39,
+          "end": 49,
+          "cc": 3,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "compose_lab_mode",
+          "line": 52,
+          "end": 89,
+          "cc": 5,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "mouth_ratio",
+          "line": 92,
+          "end": 101,
+          "cc": 3,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "stats_for_variant",
+          "line": 104,
+          "end": 119,
+          "cc": 9,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "main",
+          "line": 123,
+          "end": 383,
+          "cc": 38,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "main.panel",
+          "line": 285,
+          "end": 287,
+          "cc": 1,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "model4/test_c2.py": {
+      "lines": 32,
+      "sha256": "f93aecebd5a859f339b3179ec6d0ded297c5859f905bc3f794279e361d0f9c24",
+      "role": "experimento C2",
+      "test": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "results",
+          "line": 8,
+          "end": 10,
+          "cc": 1,
+          "observed_in_pytest": null,
+          "assertions": []
+        },
+        {
+          "name": "test_no_oral_pixels_leave_mask_unchanged",
+          "line": 13,
+          "end": 17,
+          "cc": 4,
+          "observed_in_pytest": null,
+          "assertions": [
+            15,
+            17
+          ]
+        },
+        {
+          "name": "test_same_pairs_including_luminance_reference",
+          "line": 20,
+          "end": 32,
+          "cc": 7,
+          "observed_in_pytest": null,
+          "assertions": [
+            23,
+            24,
+            30,
+            32
+          ]
+        }
+      ]
+    },
+    "resultados/rwyek7agno1aai/c2/c2_experiment.py": {
+      "lines": 364,
+      "sha256": "7ad9d8646fc66549e02de7b20e451e88b4449bdd9d18861cc93554289eb5ece3",
+      "role": "archivo",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "semantic_mask_mode",
+          "line": 39,
+          "end": 49,
+          "cc": 3,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "compose_lab_mode",
+          "line": 52,
+          "end": 88,
+          "cc": 5,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "mouth_ratio",
+          "line": 91,
+          "end": 100,
+          "cc": 3,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "stats_for_variant",
+          "line": 103,
+          "end": 118,
+          "cc": 9,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "main",
+          "line": 122,
+          "end": 360,
+          "cc": 32,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "main.panel",
+          "line": 264,
+          "end": 266,
+          "cc": 1,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "resultados/rwyek7agno1aai/c2_pareado/c2_experiment.py": {
+      "lines": 387,
+      "sha256": "8a1870f551c70e2760c134d8e25ca83ea795b4efa2ccfe916e2618d8e39b8621",
+      "role": "archivo",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "semantic_mask_mode",
+          "line": 39,
+          "end": 49,
+          "cc": 3,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "compose_lab_mode",
+          "line": 52,
+          "end": 89,
+          "cc": 5,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "mouth_ratio",
+          "line": 92,
+          "end": 101,
+          "cc": 3,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "stats_for_variant",
+          "line": 104,
+          "end": 119,
+          "cc": 9,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "main",
+          "line": 123,
+          "end": 383,
+          "cc": 38,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "main.panel",
+          "line": 285,
+          "end": 287,
+          "cc": 1,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "resultados/rwyek7agno1aai/c2_pareado/test_c2.py": {
+      "lines": 32,
+      "sha256": "f93aecebd5a859f339b3179ec6d0ded297c5859f905bc3f794279e361d0f9c24",
+      "role": "archivo",
+      "test": true,
+      "classes": [],
+      "functions": [
+        {
+          "name": "results",
+          "line": 8,
+          "end": 10,
+          "cc": 1,
+          "observed_in_pytest": null,
+          "assertions": []
+        },
+        {
+          "name": "test_no_oral_pixels_leave_mask_unchanged",
+          "line": 13,
+          "end": 17,
+          "cc": 4,
+          "observed_in_pytest": null,
+          "assertions": [
+            15,
+            17
+          ]
+        },
+        {
+          "name": "test_same_pairs_including_luminance_reference",
+          "line": 20,
+          "end": 32,
+          "cc": 7,
+          "observed_in_pytest": null,
+          "assertions": [
+            23,
+            24,
+            30,
+            32
+          ]
+        }
+      ]
+    },
+    "resultados/rwyek7agno1aai/v1/apply_hybrid_swap.py": {
+      "lines": 103,
+      "sha256": "856573ac26ae56b6b6cb0d2d7d89e93e0166203e4163ed31e6aa22c82f620a7e",
+      "role": "archivo",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "parse_args",
+          "line": 21,
+          "end": 29,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "to_tensor",
+          "line": 32,
+          "end": 34,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "to_bgr",
+          "line": 37,
+          "end": 39,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "face_mask",
+          "line": 42,
+          "end": 45,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "main",
+          "line": 48,
+          "end": 99,
+          "cc": 8,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "resultados/rwyek7agno1aai/v1/hybrid_faceswap.py": {
+      "lines": 224,
+      "sha256": "4f7b7a3c4fd9da867a9681b7d1e787ee424cc842517d81b11d343954749c8a16",
+      "role": "archivo",
+      "test": false,
+      "classes": [
+        {
+          "name": "ConvAct",
+          "line": 19,
+          "end": 25,
+          "bases": [
+            "nn.Sequential"
+          ]
+        },
+        {
+          "name": "IdentityEncoder",
+          "line": 28,
+          "end": 53,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "FiLMBlock",
+          "line": 56,
+          "end": 73,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "SpatialIdentityAttention",
+          "line": 76,
+          "end": 99,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "Generator",
+          "line": 102,
+          "end": 151,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "PatchDiscriminator",
+          "line": 154,
+          "end": 175,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "MultiScaleDiscriminator",
+          "line": 178,
+          "end": 188,
+          "bases": [
+            "nn.Module"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "group_norm",
+          "line": 15,
+          "end": 16,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "stft_ssim",
+          "line": 191,
+          "end": 206,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "hinge_discriminator_loss",
+          "line": 209,
+          "end": 212,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "hinge_generator_loss",
+          "line": 215,
+          "end": 216,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "feature_matching_loss",
+          "line": 219,
+          "end": 224,
+          "cc": 4,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "ConvAct.__init__",
+          "line": 20,
+          "end": 25,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "IdentityEncoder.__init__",
+          "line": 31,
+          "end": 43,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "IdentityEncoder.encode",
+          "line": 45,
+          "end": 46,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "IdentityEncoder.classify",
+          "line": 48,
+          "end": 49,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "IdentityEncoder.forward",
+          "line": 51,
+          "end": 53,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "FiLMBlock.__init__",
+          "line": 59,
+          "end": 67,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "FiLMBlock.forward",
+          "line": 69,
+          "end": 73,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "SpatialIdentityAttention.__init__",
+          "line": 79,
+          "end": 89,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "SpatialIdentityAttention.forward",
+          "line": 91,
+          "end": 99,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "Generator.__init__",
+          "line": 105,
+          "end": 137,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "Generator.forward",
+          "line": 139,
+          "end": 151,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "PatchDiscriminator.__init__",
+          "line": 155,
+          "end": 163,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "PatchDiscriminator.forward",
+          "line": 165,
+          "end": 175,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "MultiScaleDiscriminator.__init__",
+          "line": 179,
+          "end": 182,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "MultiScaleDiscriminator.forward",
+          "line": 184,
+          "end": 188,
+          "cc": 1,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "resultados/rwyek7agno1aai/v1/train_hybrid.py": {
+      "lines": 289,
+      "sha256": "f919fe770cd97baec4a5f5df9ca81f70c6ed9f34b95c3766a64ec40918a8989e",
+      "role": "archivo",
+      "test": false,
+      "classes": [
+        {
+          "name": "AdaFaceTeacher",
+          "line": 48,
+          "end": 73,
+          "bases": [
+            "nn.Module"
+          ]
+        },
+        {
+          "name": "DinoTeacher",
+          "line": 76,
+          "end": 96,
+          "bases": [
+            "nn.Module"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "seed_all",
+          "line": 41,
+          "end": 45,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "gram_loss",
+          "line": 99,
+          "end": 101,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "load_folder",
+          "line": 104,
+          "end": 115,
+          "cc": 3,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "split_tensors",
+          "line": 118,
+          "end": 120,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "batch_indices",
+          "line": 123,
+          "end": 125,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "to_uint8",
+          "line": 128,
+          "end": 130,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "save_grid",
+          "line": 133,
+          "end": 142,
+          "cc": 4,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "tensor_batch",
+          "line": 145,
+          "end": 146,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "main",
+          "line": 149,
+          "end": 285,
+          "cc": 16,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "AdaFaceTeacher.__init__",
+          "line": 49,
+          "end": 68,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "AdaFaceTeacher.forward",
+          "line": 70,
+          "end": 73,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "DinoTeacher.__init__",
+          "line": 77,
+          "end": 85,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "DinoTeacher.forward",
+          "line": 87,
+          "end": 96,
+          "cc": 2,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "runpod/cost_estimator.py": {
+      "lines": 28,
+      "sha256": "5a934e5ce0d799e054c55efd404de1008f059bc5e3e330bd10a79dc28f5e8c78",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": []
+    },
+    "runpod/handler.py": {
+      "lines": 89,
+      "sha256": "c49eb4094c5cf884bc750acd068afac5b5e8af0878685c482687adc728bd1ab6",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "load_cfg",
+          "line": 20,
+          "end": 22,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "estimator",
+          "line": 24,
+          "end": 29,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "handler",
+          "line": 31,
+          "end": 86,
+          "cc": 14,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "runpod/handler_full.py": {
+      "lines": 127,
+      "sha256": "5f89e239121106f787020d3d2c1376b4fbef1e2546d4efc19f1e1c2a740888c6",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "load_cfg",
+          "line": 34,
+          "end": 36,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "ensure_volume",
+          "line": 38,
+          "end": 42,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "handler",
+          "line": 44,
+          "end": 125,
+          "cc": 28,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "handler.estimate",
+          "line": 62,
+          "end": 63,
+          "cc": 1,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "runpod/runpod_faceswap.py": {
+      "lines": 357,
+      "sha256": "4618017c526ee214f6919627a3ca4f836a96acc430fa11540b7ca74d0068580c",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "gql",
+          "line": 42,
+          "end": 43,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "terminate",
+          "line": 45,
+          "end": 46,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "create_pod",
+          "line": 48,
+          "end": 88,
+          "cc": 6,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "watchdog",
+          "line": 90,
+          "end": 99,
+          "cc": 3,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "wait_ssh",
+          "line": 101,
+          "end": 140,
+          "cc": 17,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "ssh",
+          "line": 142,
+          "end": 145,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "ssh_proxy",
+          "line": 147,
+          "end": 148,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "sh",
+          "line": 150,
+          "end": 151,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "sh_proxy",
+          "line": 153,
+          "end": 154,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "pipe_tar",
+          "line": 156,
+          "end": 160,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "prepare_local_upload",
+          "line": 162,
+          "end": 187,
+          "cc": 4,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "main",
+          "line": 189,
+          "end": 354,
+          "cc": 29,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "runpod/safe_io.py": {
+      "lines": 137,
+      "sha256": "0a77a19bfcb345625f974ada0f48ab2617f8762777766ba31bfc2223267b0899",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "_public_address",
+          "line": 17,
+          "end": 39,
+          "cc": 12,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "validate_public_url",
+          "line": 42,
+          "end": 52,
+          "cc": 8,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "download_limited",
+          "line": 55,
+          "end": 59,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "safe_extract_zip",
+          "line": 62,
+          "end": 81,
+          "cc": 5,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "_extract",
+          "line": 84,
+          "end": 137,
+          "cc": 22,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "runpod/test_safe_io.py": {
+      "lines": 103,
+      "sha256": "4d5e9eb077a0830d1c810815d3ea322cda6eecde1266f0ac8cf5921ca6ef7704",
+      "role": "histórico o auxiliar",
+      "test": true,
+      "classes": [
+        {
+          "name": "SafeUrlTests",
+          "line": 20,
+          "end": 50,
+          "bases": [
+            "unittest.TestCase"
+          ]
+        },
+        {
+          "name": "SafeZipTests",
+          "line": 53,
+          "end": 99,
+          "bases": [
+            "unittest.TestCase"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_fake_dns",
+          "line": 16,
+          "end": 17,
+          "cc": 1,
+          "observed_in_pytest": null,
+          "assertions": []
+        },
+        {
+          "name": "SafeUrlTests.test_download_disabled_before_dns",
+          "line": 21,
+          "end": 25,
+          "cc": 1,
+          "observed_in_pytest": null,
+          "assertions": [
+            23,
+            25
+          ]
+        },
+        {
+          "name": "SafeUrlTests.test_rejects_scheme_credentials_and_ports",
+          "line": 27,
+          "end": 35,
+          "cc": 2,
+          "observed_in_pytest": null,
+          "assertions": [
+            34
+          ]
+        },
+        {
+          "name": "SafeUrlTests.test_rejects_private_and_loopback",
+          "line": 37,
+          "end": 43,
+          "cc": 2,
+          "observed_in_pytest": null,
+          "assertions": [
+            41
+          ]
+        },
+        {
+          "name": "SafeUrlTests.test_accepts_public_address",
+          "line": 45,
+          "end": 50,
+          "cc": 1,
+          "observed_in_pytest": null,
+          "assertions": [
+            47
+          ]
+        },
+        {
+          "name": "SafeZipTests.test_exact_limit_and_relative_path",
+          "line": 54,
+          "end": 61,
+          "cc": 1,
+          "observed_in_pytest": null,
+          "assertions": [
+            60,
+            61
+          ]
+        },
+        {
+          "name": "SafeZipTests.test_late_failure_keeps_destination_absent",
+          "line": 63,
+          "end": 71,
+          "cc": 1,
+          "observed_in_pytest": null,
+          "assertions": [
+            69,
+            71
+          ]
+        },
+        {
+          "name": "SafeZipTests.test_rejects_traversal_and_symlink",
+          "line": 73,
+          "end": 88,
+          "cc": 1,
+          "observed_in_pytest": null,
+          "assertions": [
+            79,
+            81,
+            87
+          ]
+        },
+        {
+          "name": "SafeZipTests.test_rejects_oversize_and_extracts_safe",
+          "line": 90,
+          "end": 99,
+          "cc": 1,
+          "observed_in_pytest": null,
+          "assertions": [
+            96,
+            99
+          ]
+        }
+      ]
+    },
+    "runpod/test_suspension.py": {
+      "lines": 29,
+      "sha256": "867eb2f87e08ab43efdd65057117cb2d27b022d285324d8bbda18ea707b806d4",
+      "role": "histórico o auxiliar",
+      "test": true,
+      "classes": [
+        {
+          "name": "SuspensionTests",
+          "line": 10,
+          "end": 29,
+          "bases": [
+            "unittest.TestCase"
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "SuspensionTests.test_launcher_cannot_erase_state_or_contact_provider",
+          "line": 11,
+          "end": 16,
+          "cc": 4,
+          "observed_in_pytest": null,
+          "assertions": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "name": "SuspensionTests.test_handlers_reject_remote_requests_before_loading_config",
+          "line": 18,
+          "end": 29,
+          "cc": 4,
+          "observed_in_pytest": null,
+          "assertions": [
+            27
+          ]
+        }
+      ]
+    },
+    "scripts/generate_dummy_training_videos.py": {
+      "lines": 94,
+      "sha256": "e73b47ce56578a3eea86495dc574e28f5ac5dd813e194a3e49cc9a0b4397bd3c",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "load_random_face",
+          "line": 24,
+          "end": 30,
+          "cc": 2,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "frames_to_video",
+          "line": 68,
+          "end": 76,
+          "cc": 3,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "scripts/prepare_dataset.py": {
+      "lines": 32,
+      "sha256": "dacf90a16f8f152fc7b9322672840750cfba7e7e45e4693af17dfab2595a3a3f",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": []
+    },
+    "scripts/process_video.py": {
+      "lines": 9,
+      "sha256": "da31f0237fe097309bcf332f8279b5ea10f452f20e5f30d74c7e486f2d1991f5",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": []
+    },
+    "scripts/review_video.py": {
+      "lines": 89,
+      "sha256": "dbcd925b6d0b52112f5b476a93aca9eff37228b12bd01c8f5a03bbe501cc5b0c",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "review",
+          "line": 14,
+          "end": 85,
+          "cc": 16,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "scripts/runpod_process_local_results.py": {
+      "lines": 61,
+      "sha256": "89f4a8ac260f085b442e98a7e05be4bb3b6e2025eede02a6add15a802df68f80",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "summarize",
+          "line": 21,
+          "end": 58,
+          "cc": 10,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "video_pipeline/batch_persons.py": {
+      "lines": 148,
+      "sha256": "ea961e2bad9d3772f32a6485ac3eff3bdfa030a619b0eac903be035d4189e16a",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [],
+      "functions": [
+        {
+          "name": "load_config",
+          "line": 14,
+          "end": 24,
+          "cc": 4,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "get_person_list",
+          "line": 26,
+          "end": 38,
+          "cc": 9,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "batch_process",
+          "line": 40,
+          "end": 145,
+          "cc": 28,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "video_pipeline/processor.py": {
+      "lines": 199,
+      "sha256": "5bbe9eeaa15342ce7c9f6ce12739a2548ef35eb550a8c56fc9aa4384ea136fb7",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [
+        {
+          "name": "FaceTracker",
+          "line": 20,
+          "end": 58,
+          "bases": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "load_config",
+          "line": 14,
+          "end": 17,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "process_video",
+          "line": 60,
+          "end": 194,
+          "cc": 16,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "FaceTracker.__init__",
+          "line": 21,
+          "end": 25,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "FaceTracker.iou",
+          "line": 26,
+          "end": 32,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "FaceTracker.update",
+          "line": 33,
+          "end": 58,
+          "cc": 10,
+          "observed_in_pytest": null
+        }
+      ]
+    },
+    "video_pipeline/processor_aligned.py": {
+      "lines": 263,
+      "sha256": "2b47a7608dc931ee41b271afd2adac75ed1fd88245dbda6c4e842720571b2326",
+      "role": "histórico o auxiliar",
+      "test": false,
+      "classes": [
+        {
+          "name": "FaceTrackerKalman",
+          "line": 50,
+          "end": 104,
+          "bases": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "load_config",
+          "line": 17,
+          "end": 31,
+          "cc": 5,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "get_template",
+          "line": 42,
+          "end": 43,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "estimate_transform",
+          "line": 45,
+          "end": 48,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "process_video_aligned",
+          "line": 106,
+          "end": 258,
+          "cc": 28,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "FaceTrackerKalman.__init__",
+          "line": 52,
+          "end": 56,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "FaceTrackerKalman.iou",
+          "line": 58,
+          "end": 64,
+          "cc": 1,
+          "observed_in_pytest": null
+        },
+        {
+          "name": "FaceTrackerKalman.update",
+          "line": 66,
+          "end": 104,
+          "cc": 9,
+          "observed_in_pytest": null
+        }
+      ]
+    }
+  },
+  "top_cc": [
+    [
+      57,
+      "model3/review_video.py",
+      279,
+      "evaluate"
+    ],
+    [
+      49,
+      "e8/evaluate_forward.py",
+      307,
+      "evaluate_reverse"
+    ],
+    [
+      49,
+      "e7/evaluate_fidelity.py",
+      307,
+      "evaluate_reverse"
+    ],
+    [
+      49,
+      "e6/evaluate_refine.py",
+      307,
+      "evaluate_reverse"
+    ],
+    [
+      49,
+      "e5/evaluate_final.py",
+      307,
+      "evaluate_reverse"
+    ],
+    [
+      48,
+      "e4/train_e4.py",
+      401,
+      "main"
+    ],
+    [
+      39,
+      "e7/train_fidelity.py",
+      111,
+      "main"
+    ],
+    [
+      38,
+      "resultados/rwyek7agno1aai/c2_pareado/c2_experiment.py",
+      123,
+      "main"
+    ],
+    [
+      38,
+      "model4/c2_experiment.py",
+      123,
+      "main"
+    ],
+    [
+      38,
+      "model3/train_hybrid.py",
+      382,
+      "main"
+    ],
+    [
+      38,
+      "e6/train_refine.py",
+      110,
+      "main"
+    ],
+    [
+      38,
+      "e4/c2_experiment.py",
+      123,
+      "main"
+    ],
+    [
+      37,
+      "e8/evaluate_forward.py",
+      140,
+      "evaluate_song"
+    ],
+    [
+      37,
+      "e7/evaluate_fidelity.py",
+      140,
+      "evaluate_song"
+    ],
+    [
+      37,
+      "e6/evaluate_refine.py",
+      140,
+      "evaluate_song"
+    ],
+    [
+      37,
+      "e5/evaluate_final.py",
+      140,
+      "evaluate_song"
+    ],
+    [
+      36,
+      "e5/train_joint.py",
+      217,
+      "main"
+    ],
+    [
+      35,
+      "e4/evaluate.py",
+      101,
+      "evaluate"
+    ],
+    [
+      33,
+      "model/review_video.py",
+      56,
+      "evaluate"
+    ],
+    [
+      33,
+      "e8/train_forward.py",
+      85,
+      "main"
+    ],
+    [
+      32,
+      "resultados/rwyek7agno1aai/c2/c2_experiment.py",
+      122,
+      "main"
+    ],
+    [
+      30,
+      "model/train_with_video.py",
+      71,
+      "train_with_video"
+    ],
+    [
+      29,
+      "runpod/runpod_faceswap.py",
+      189,
+      "main"
+    ],
+    [
+      28,
+      "video_pipeline/processor_aligned.py",
+      106,
+      "process_video_aligned"
+    ],
+    [
+      28,
+      "video_pipeline/batch_persons.py",
+      40,
+      "batch_process"
+    ]
+  ],
+  "duplicate_functions": [
+    [
+      [
+        "e4/architecture22.py",
+        "hinge_discriminator_loss",
+        223
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "hinge_discriminator_loss",
+        219
+      ]
+    ],
+    [
+      [
+        "e4/architecture22.py",
+        "feature_matching_loss",
+        237
+      ],
+      [
+        "model/hybrid_faceswap.py",
+        "feature_matching_loss",
+        219
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "feature_matching_loss",
+        233
+      ]
+    ],
+    [
+      [
+        "e4/architecture22.py",
+        "ConvAct.__init__",
+        20
+      ],
+      [
+        "model/hybrid_faceswap.py",
+        "ConvAct.__init__",
+        20
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "ConvAct.__init__",
+        20
+      ]
+    ],
+    [
+      [
+        "e4/architecture22.py",
+        "IdentityEncoder.__init__",
+        31
+      ],
+      [
+        "model/hybrid_faceswap.py",
+        "IdentityEncoder.__init__",
+        31
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "IdentityEncoder.__init__",
+        31
+      ]
+    ],
+    [
+      [
+        "e4/architecture22.py",
+        "FiLMBlock.__init__",
+        59
+      ],
+      [
+        "model/hybrid_faceswap.py",
+        "FiLMBlock.__init__",
+        59
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "FiLMBlock.__init__",
+        59
+      ]
+    ],
+    [
+      [
+        "e4/architecture22.py",
+        "SpatialIdentityAttention.__init__",
+        79
+      ],
+      [
+        "model/hybrid_faceswap.py",
+        "SpatialIdentityAttention.__init__",
+        79
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "SpatialIdentityAttention.__init__",
+        79
+      ]
+    ],
+    [
+      [
+        "e4/architecture22.py",
+        "Generator.__init__",
+        107
+      ],
+      [
+        "model/hybrid_faceswap.py",
+        "Generator.__init__",
+        105
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "Generator.__init__",
+        107
+      ]
+    ],
+    [
+      [
+        "e4/architecture22.py",
+        "Generator.forward",
+        141
+      ],
+      [
+        "model/hybrid_faceswap.py",
+        "Generator.forward",
+        139
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "Generator.forward",
+        141
+      ]
+    ],
+    [
+      [
+        "e4/architecture22.py",
+        "PatchDiscriminator.__init__",
+        159
+      ],
+      [
+        "model/hybrid_faceswap.py",
+        "PatchDiscriminator.__init__",
+        155
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "PatchDiscriminator.__init__",
+        159
+      ]
+    ],
+    [
+      [
+        "e4/architecture22.py",
+        "PatchDiscriminator.forward",
+        169
+      ],
+      [
+        "model/hybrid_faceswap.py",
+        "PatchDiscriminator.forward",
+        165
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "PatchDiscriminator.forward",
+        169
+      ]
+    ],
+    [
+      [
+        "e4/architecture22.py",
+        "MultiScaleDiscriminator.forward",
+        188
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "MultiScaleDiscriminator.forward",
+        188
+      ]
+    ],
+    [
+      [
+        "e4/c2_experiment.py",
+        "semantic_mask_mode",
+        39
+      ],
+      [
+        "model4/c2_experiment.py",
+        "semantic_mask_mode",
+        39
+      ]
+    ],
+    [
+      [
+        "e4/c2_experiment.py",
+        "compose_lab_mode",
+        52
+      ],
+      [
+        "model4/c2_experiment.py",
+        "compose_lab_mode",
+        52
+      ]
+    ],
+    [
+      [
+        "e4/c2_experiment.py",
+        "mouth_ratio",
+        92
+      ],
+      [
+        "model4/c2_experiment.py",
+        "mouth_ratio",
+        92
+      ]
+    ],
+    [
+      [
+        "e4/c2_experiment.py",
+        "stats_for_variant",
+        104
+      ],
+      [
+        "model4/c2_experiment.py",
+        "stats_for_variant",
+        104
+      ]
+    ],
+    [
+      [
+        "e4/c2_experiment.py",
+        "main",
+        123
+      ],
+      [
+        "model4/c2_experiment.py",
+        "main",
+        123
+      ]
+    ],
+    [
+      [
+        "e4/evaluate.py",
+        "temporal",
+        25
+      ],
+      [
+        "e5/evaluate_final.py",
+        "temporal",
+        87
+      ],
+      [
+        "e6/evaluate_refine.py",
+        "temporal",
+        87
+      ],
+      [
+        "e7/evaluate_fidelity.py",
+        "temporal",
+        87
+      ],
+      [
+        "e8/evaluate_forward.py",
+        "temporal",
+        87
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "load_folder",
+        148
+      ],
+      [
+        "model3/train_hybrid.py",
+        "load_folder",
+        149
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "split_tensors",
+        162
+      ],
+      [
+        "model/train_hybrid.py",
+        "split_tensors",
+        121
+      ],
+      [
+        "model3/train_hybrid.py",
+        "split_tensors",
+        163
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "identity_view",
+        188
+      ],
+      [
+        "model/train_hybrid.py",
+        "identity_view",
+        147
+      ],
+      [
+        "model3/train_hybrid.py",
+        "identity_view",
+        189
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "to_uint8",
+        204
+      ],
+      [
+        "model3/train_hybrid.py",
+        "to_uint8",
+        205
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "save_grid",
+        215
+      ],
+      [
+        "model/train_hybrid.py",
+        "save_grid",
+        168
+      ],
+      [
+        "model3/train_hybrid.py",
+        "save_grid",
+        216
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "partition",
+        229
+      ],
+      [
+        "model3/train_hybrid.py",
+        "partition",
+        230
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "metadata",
+        237
+      ],
+      [
+        "model3/train_hybrid.py",
+        "metadata",
+        238
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "batches",
+        247
+      ],
+      [
+        "model3/train_hybrid.py",
+        "batches",
+        248
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "identity_embedding",
+        266
+      ],
+      [
+        "model3/train_hybrid.py",
+        "identity_embedding",
+        267
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "augment",
+        283
+      ],
+      [
+        "model3/train_hybrid.py",
+        "augment",
+        284
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "masked_mean",
+        291
+      ],
+      [
+        "model3/train_hybrid.py",
+        "masked_mean",
+        292
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "update_ema",
+        324
+      ],
+      [
+        "model3/train_hybrid.py",
+        "update_ema",
+        305
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "diagnose",
+        332
+      ],
+      [
+        "model3/train_hybrid.py",
+        "diagnose",
+        313
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "arc_features",
+        351
+      ],
+      [
+        "model3/train_hybrid.py",
+        "arc_features",
+        332
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "validate",
+        360
+      ],
+      [
+        "model3/train_hybrid.py",
+        "validate",
+        341
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "AdaFaceTeacher.__init__",
+        55
+      ],
+      [
+        "model3/train_hybrid.py",
+        "AdaFaceTeacher.__init__",
+        56
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "AdaFaceTeacher.forward",
+        87
+      ],
+      [
+        "model3/train_hybrid.py",
+        "AdaFaceTeacher.forward",
+        88
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "DinoTeacher.__init__",
+        109
+      ],
+      [
+        "model3/train_hybrid.py",
+        "DinoTeacher.__init__",
+        110
+      ]
+    ],
+    [
+      [
+        "e4/train_e4.py",
+        "DinoTeacher.forward",
+        127
+      ],
+      [
+        "model3/train_hybrid.py",
+        "DinoTeacher.forward",
+        128
+      ]
+    ],
+    [
+      [
+        "e5/evaluate_final.py",
+        "media",
+        37
+      ],
+      [
+        "e6/evaluate_refine.py",
+        "media",
+        37
+      ],
+      [
+        "e7/evaluate_fidelity.py",
+        "media",
+        37
+      ],
+      [
+        "e8/evaluate_forward.py",
+        "media",
+        37
+      ]
+    ],
+    [
+      [
+        "e5/evaluate_final.py",
+        "verify_manifest",
+        65
+      ],
+      [
+        "e6/evaluate_refine.py",
+        "verify_manifest",
+        65
+      ],
+      [
+        "e7/evaluate_fidelity.py",
+        "verify_manifest",
+        65
+      ],
+      [
+        "e8/evaluate_forward.py",
+        "verify_manifest",
+        65
+      ]
+    ],
+    [
+      [
+        "e5/evaluate_final.py",
+        "main",
+        521
+      ],
+      [
+        "e6/evaluate_refine.py",
+        "main",
+        515
+      ],
+      [
+        "e7/evaluate_fidelity.py",
+        "main",
+        515
+      ],
+      [
+        "e8/evaluate_forward.py",
+        "main",
+        515
+      ]
+    ],
+    [
+      [
+        "e5/render_final.py",
+        "video_start",
+        62
+      ],
+      [
+        "e6/render_refine.py",
+        "video_start",
+        62
+      ],
+      [
+        "e7/render_fidelity.py",
+        "video_start",
+        62
+      ],
+      [
+        "e8/render_forward.py",
+        "video_start",
+        62
+      ]
+    ],
+    [
+      [
+        "e5/render_final.py",
+        "encoder_command",
+        70
+      ],
+      [
+        "e6/render_refine.py",
+        "encoder_command",
+        70
+      ],
+      [
+        "e7/render_fidelity.py",
+        "encoder_command",
+        70
+      ],
+      [
+        "e8/render_forward.py",
+        "encoder_command",
+        70
+      ]
+    ],
+    [
+      [
+        "e5/render_final.py",
+        "render_reverse",
+        171
+      ],
+      [
+        "e6/render_refine.py",
+        "render_reverse",
+        152
+      ],
+      [
+        "e7/render_fidelity.py",
+        "render_reverse",
+        152
+      ],
+      [
+        "e8/render_forward.py",
+        "render_reverse",
+        152
+      ]
+    ],
+    [
+      [
+        "e6/render_refine.py",
+        "render_song",
+        85
+      ],
+      [
+        "e7/render_fidelity.py",
+        "render_song",
+        85
+      ],
+      [
+        "e8/render_forward.py",
+        "render_song",
+        85
+      ]
+    ],
+    [
+      [
+        "e6/render_refine.py",
+        "main",
+        275
+      ],
+      [
+        "e7/render_fidelity.py",
+        "main",
+        275
+      ],
+      [
+        "e8/render_forward.py",
+        "main",
+        275
+      ]
+    ],
+    [
+      [
+        "model/apply_hybrid_swap.py",
+        "semantic_mask",
+        45
+      ],
+      [
+        "model3/apply_hybrid_swap.py",
+        "semantic_mask",
+        57
+      ]
+    ],
+    [
+      [
+        "model/apply_hybrid_swap.py",
+        "compose",
+        59
+      ],
+      [
+        "model3/apply_hybrid_swap.py",
+        "compose",
+        71
+      ]
+    ],
+    [
+      [
+        "model/hybrid_faceswap.py",
+        "SpatialIdentityAttention.forward",
+        91
+      ],
+      [
+        "model3/hybrid_faceswap.py",
+        "SpatialIdentityAttention.forward",
+        93
+      ]
+    ],
+    [
+      [
+        "model/review_video.py",
+        "mouth",
+        47
+      ],
+      [
+        "model3/review_video.py",
+        "mouth",
+        267
+      ]
+    ],
+    [
+      [
+        "model/test_hybrid.py",
+        "HybridTests.test_features_backpropagate_only_to_generated_image",
+        12
+      ],
+      [
+        "model3/test_hybrid.py",
+        "HybridTests.test_features_backpropagate_only_to_generated_image",
+        14
+      ]
+    ],
+    [
+      [
+        "model/test_hybrid.py",
+        "HybridTests.test_discriminator_learns_from_fake_without_training_generator",
+        23
+      ],
+      [
+        "model3/test_hybrid.py",
+        "HybridTests.test_discriminator_learns_from_fake_without_training_generator",
+        25
+      ]
+    ],
+    [
+      [
+        "model/test_hybrid.py",
+        "HybridTests.test_mask_respects_occlusion_and_frame_edges",
+        60
+      ],
+      [
+        "model3/test_hybrid.py",
+        "HybridTests.test_mask_respects_occlusion_and_frame_edges",
+        62
+      ]
+    ],
+    [
+      [
+        "model/test_review.py",
+        "ReviewTests.test_color_rejects_green_despite_equal_brightness",
+        13
+      ],
+      [
+        "model3/test_review.py",
+        "ReviewTests.test_color_rejects_green_despite_equal_brightness",
+        13
+      ]
+    ],
+    [
+      [
+        "model/test_review.py",
+        "ReviewTests.test_motion_detects_freeze_with_moving_target",
+        22
+      ],
+      [
+        "model3/test_review.py",
+        "ReviewTests.test_motion_detects_freeze_with_moving_target",
+        22
+      ]
+    ],
+    [
+      [
+        "video_pipeline/processor.py",
+        "FaceTracker.iou",
+        26
+      ],
+      [
+        "video_pipeline/processor_aligned.py",
+        "FaceTrackerKalman.iou",
+        58
+      ]
+    ]
+  ],
+  "experiments": {
+    "e5": {
+      "steps": 2622,
+      "epochs_run": 38,
+      "elapsed_seconds": 1153.261394739151,
+      "seed": 20261231,
+      "weights": {
+        "l1": 1.853359,
+        "ssim": 0.825,
+        "color": 5.442347,
+        "adv": 0.12,
+        "id": 3.3,
+        "self": 5.0,
+        "dino": 2.25,
+        "lowfreq": 1.094026
+      },
+      "expression_ratio": 0.2,
+      "max_epochs": 60,
+      "min_epochs": 12,
+      "patience": 10,
+      "gradient_records": {
+        "id": 132,
+        "dino": 0
+      },
+      "recomputed_best": [
+        0.7097540758550167,
+        28,
+        "ema"
+      ],
+      "max_abs_error": 0.0,
+      "checks": 76,
+      "dino_steps": 656
+    },
+    "e6": {
+      "steps": 1035,
+      "epochs_run": 15,
+      "elapsed_seconds": 827.0100905895233,
+      "seed": 20261231,
+      "weights": {
+        "l1": 1.853359,
+        "ssim": 0.825,
+        "color": 5.442347,
+        "adv": 0.12,
+        "id": 4.0,
+        "self": 5.0,
+        "dino": 2.4,
+        "lowfreq": 1.094026
+      },
+      "expression_ratio": 0.3,
+      "max_epochs": 35,
+      "min_epochs": 15,
+      "patience": 8,
+      "gradient_records": {
+        "id": 52,
+        "dino": 0
+      },
+      "recomputed_best": [
+        0.7088031743187457,
+        1,
+        "ema"
+      ],
+      "max_abs_error": 0.0,
+      "checks": 30,
+      "dino_steps": 259
+    },
+    "e7": {
+      "steps": 690,
+      "epochs_run": 10,
+      "elapsed_seconds": 551.2650279998779,
+      "seed": 20261231,
+      "weights": {
+        "l1": 1.853359,
+        "ssim": 0.825,
+        "color": 5.442347,
+        "adv": 0.12,
+        "id": 3.6,
+        "self": 5.0,
+        "dino": 2.25,
+        "lowfreq": 1.094026
+      },
+      "expression_ratio": 0.2,
+      "max_epochs": 24,
+      "min_epochs": 10,
+      "patience": 6,
+      "gradient_records": {
+        "id": 35,
+        "dino": 0
+      },
+      "recomputed_best": [
+        0.706071639060974,
+        1,
+        "ema"
+      ],
+      "max_abs_error": 1.1102230246251565e-16,
+      "checks": 20,
+      "dino_steps": 173
+    },
+    "e8": {
+      "steps": 1449,
+      "epochs_run": 21,
+      "elapsed_seconds": 413.0056917667389,
+      "seed": 20261231,
+      "weights": {
+        "l1": 1.853359,
+        "ssim": 0.825,
+        "color": 5.442347,
+        "adv": 0.12,
+        "id": 3.3,
+        "self": 5.0,
+        "dino": 2.25,
+        "lowfreq": 1.094026
+      },
+      "expression_ratio": 0.2,
+      "max_epochs": 24,
+      "min_epochs": 8,
+      "patience": 6,
+      "gradient_records": {
+        "id": 73,
+        "dino": 73
+      },
+      "recomputed_best": [
+        0.7663627844303846,
+        15,
+        "ema"
+      ],
+      "max_abs_error": 0.0,
+      "checks": 42,
+      "dino_steps": 363
+    }
+  },
+  "synthetic": {
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "cudnn": 92600,
+    "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+    "python": "3.12.3",
+    "vram": 25153044480,
+    "host_ram": 134906814464,
+    "cpus": 48,
+    "cpu": "model name\t: AMD EPYC 7443 24-Core Processor",
+    "cgroups": {
+      "cpu.max": "765000 100000",
+      "memory.max": "24000000000"
+    },
+    "models": {
+      "model/faceswap_torch.py": {
+        "AE": 9862403
+      },
+      "model/hybrid_faceswap.py": {
+        "G512": 14256739,
+        "D": 5529474,
+        "ID_default": 1806754
+      },
+      "model3/hybrid_faceswap.py": {
+        "G512": 14256739,
+        "D": 5529474,
+        "ID_default": 1806754
+      },
+      "e4/architecture22.py": {
+        "G512": 14256739,
+        "D": 5529474,
+        "ID_default": 1806754
+      }
+    },
+    "autograd": {
+      "e5": {
+        "line": 426,
+        "loss": 0.6598054766654968,
+        "requires_grad": false,
+        "gradient_norm": null
+      },
+      "e6": {
+        "line": 313,
+        "loss": 0.6555261015892029,
+        "requires_grad": false,
+        "gradient_norm": null
+      },
+      "e7": {
+        "line": 311,
+        "loss": 0.6584348678588867,
+        "requires_grad": false,
+        "gradient_norm": null
+      },
+      "e8": {
+        "line": 241,
+        "loss": 0.6574746966362,
+        "requires_grad": true,
+        "gradient_norm": 0.010648312047123909
+      }
+    },
+    "macs": {
+      "G": {
+        "layers": {
+          "enc64.0": [
+            [
+              1,
+              64,
+              128,
+              128
+            ],
+            50331648
+          ],
+          "enc128.0": [
+            [
+              1,
+              128,
+              64,
+              64
+            ],
+            536870912
+          ],
+          "enc256.0": [
+            [
+              1,
+              256,
+              32,
+              32
+            ],
+            536870912
+          ],
+          "enc512.0": [
+            [
+              1,
+              512,
+              16,
+              16
+            ],
+            536870912
+          ],
+          "attention.identity_token": [
+            [
+              1,
+              512
+            ],
+            262144
+          ],
+          "attention.attention": [
+            [
+              1,
+              257,
+              512
+            ],
+            337118208
+          ],
+          "attention.ffn.0": [
+            [
+              1,
+              256,
+              1024
+            ],
+            134217728
+          ],
+          "attention.ffn.2": [
+            [
+              1,
+              256,
+              512
+            ],
+            134217728
+          ],
+          "up512.1.0": [
+            [
+              1,
+              256,
+              32,
+              32
+            ],
+            1207959552
+          ],
+          "fuse256.gamma": [
+            [
+              1,
+              512
+            ],
+            262144
+          ],
+          "fuse256.beta": [
+            [
+              1,
+              512
+            ],
+            262144
+          ],
+          "fuse256.conv_in": [
+            [
+              1,
+              512,
+              32,
+              32
+            ],
+            2415919104
+          ],
+          "fuse256.conv_out": [
+            [
+              1,
+              512,
+              32,
+              32
+            ],
+            2415919104
+          ],
+          "up256.1.0": [
+            [
+              1,
+              128,
+              64,
+              64
+            ],
+            2415919104
+          ],
+          "fuse128.gamma": [
+            [
+              1,
+              256
+            ],
+            131072
+          ],
+          "fuse128.beta": [
+            [
+              1,
+              256
+            ],
+            131072
+          ],
+          "fuse128.conv_in": [
+            [
+              1,
+              256,
+              64,
+              64
+            ],
+            2415919104
+          ],
+          "fuse128.conv_out": [
+            [
+              1,
+              256,
+              64,
+              64
+            ],
+            2415919104
+          ],
+          "up128.1.0": [
+            [
+              1,
+              64,
+              128,
+              128
+            ],
+            2415919104
+          ],
+          "fuse64.gamma": [
+            [
+              1,
+              128
+            ],
+            65536
+          ],
+          "fuse64.beta": [
+            [
+              1,
+              128
+            ],
+            65536
+          ],
+          "fuse64.conv_in": [
+            [
+              1,
+              128,
+              128,
+              128
+            ],
+            2415919104
+          ],
+          "fuse64.conv_out": [
+            [
+              1,
+              128,
+              128,
+              128
+            ],
+            2415919104
+          ],
+          "up64.1.0": [
+            [
+              1,
+              32,
+              256,
+              256
+            ],
+            2415919104
+          ],
+          "final_film.gamma": [
+            [
+              1,
+              32
+            ],
+            16384
+          ],
+          "final_film.beta": [
+            [
+              1,
+              32
+            ],
+            16384
+          ],
+          "final_film.conv_in": [
+            [
+              1,
+              32,
+              256,
+              256
+            ],
+            603979776
+          ],
+          "final_film.conv_out": [
+            [
+              1,
+              32,
+              256,
+              256
+            ],
+            603979776
+          ],
+          "final_conv.0.0": [
+            [
+              1,
+              32,
+              256,
+              256
+            ],
+            603979776
+          ],
+          "final_conv.1": [
+            [
+              1,
+              3,
+              256,
+              256
+            ],
+            56623104
+          ]
+        },
+        "total": 27087504384
+      },
+      "D": {
+        "layers": {
+          "down.conv0": [
+            [
+              1,
+              64,
+              88,
+              88
+            ],
+            23789568
+          ],
+          "down.conv1": [
+            [
+              1,
+              128,
+              44,
+              44
+            ],
+            253755392
+          ],
+          "down.conv2": [
+            [
+              1,
+              256,
+              22,
+              22
+            ],
+            253755392
+          ],
+          "down.conv3": [
+            [
+              1,
+              512,
+              21,
+              21
+            ],
+            924844032
+          ],
+          "down.head": [
+            [
+              1,
+              1,
+              20,
+              20
+            ],
+            3276800
+          ],
+          "up.conv0": [
+            [
+              1,
+              64,
+              44,
+              44
+            ],
+            5947392
+          ],
+          "up.conv1": [
+            [
+              1,
+              128,
+              22,
+              22
+            ],
+            63438848
+          ],
+          "up.conv2": [
+            [
+              1,
+              256,
+              11,
+              11
+            ],
+            63438848
+          ],
+          "up.conv3": [
+            [
+              1,
+              512,
+              10,
+              10
+            ],
+            209715200
+          ],
+          "up.head": [
+            [
+              1,
+              1,
+              9,
+              9
+            ],
+            663552
+          ]
+        },
+        "total": 1802625024
+      }
+    },
+    "size250": "Sizes of tensors must match except in dimension 1. Expected size 30 but got size 31 for tensor number 1 in the list.",
+    "ssim_self": 1.0,
+    "logits": [
+      [
+        1,
+        1,
+        20,
+        20
+      ],
+      [
+        1,
+        1,
+        9,
+        9
+      ]
+    ],
+    "bench": {
+      "G256_FP32": {
+        "ms": [
+          3.5471803043037653,
+          3.2476026099175215,
+          3.6273526027798653,
+          3.321150690317154,
+          3.3687839983031154,
+          3.3911160193383694,
+          3.4282069886103272,
+          3.402015008032322,
+          3.433309099636972,
+          3.43884308822453,
+          3.430102998390794,
+          3.4641952021047473,
+          3.4373570000752807,
+          3.4384141210466623,
+          3.4613462164998055
+        ],
+        "median": 3.433309099636972,
+        "peak_bytes": 211237376,
+        "extra_bytes": 107217408,
+        "reserved": 289406976,
+        "cpu_pct": 97.1,
+        "rss": 1756696576
+      },
+      "G256_BF16": {
+        "ms": [
+          3.2598826102912426,
+          4.331540409475565,
+          3.8667252054437995,
+          3.4664082108065486,
+          3.683661692775786,
+          3.37432490196079,
+          3.929126402363181,
+          3.5552203888073564,
+          3.3394437981769443,
+          4.2434361996129155,
+          3.7771909963339567,
+          3.2657927135005593,
+          4.001693497411907,
+          3.366269893012941,
+          3.698372794315219
+        ],
+        "median": 3.683661692775786,
+        "peak_bytes": 202849280,
+        "extra_bytes": 98829312,
+        "reserved": 289406976,
+        "cpu_pct": 97.8,
+        "rss": 2005213184
+      },
+      "D176_BF16": {
+        "ms": [
+          1.809600694105029,
+          2.3686863016337156,
+          1.922825095243752,
+          1.858530892059207,
+          1.8314728047698736,
+          1.8371848156675696,
+          2.3193191969767213,
+          2.0755094941705465,
+          1.801610691472888,
+          1.8225278006866574,
+          1.798506802879274,
+          2.25994901265949,
+          2.000582288019359,
+          1.836146879941225,
+          1.8664298811927438
+        ],
+        "median": 1.858530892059207,
+        "peak_bytes": 144492032,
+        "extra_bytes": 40472064,
+        "reserved": 289406976,
+        "cpu_pct": 98.4,
+        "rss": 2059091968
+      },
+      "G512_BF16": {
+        "ms": [
+          9.01163681410253,
+          9.197362302802503,
+          9.2214812990278,
+          9.277319489046931,
+          9.28381159901619,
+          9.283341420814395,
+          9.576435317285359,
+          9.259627503342927,
+          9.298593504354358,
+          9.308905596844852,
+          9.324852586723864,
+          9.330091602168977,
+          9.34189970139414,
+          9.350982680916786,
+          9.351790696382523
+        ],
+        "median": 9.298593504354358,
+        "peak_bytes": 501580800,
+        "extra_bytes": 394415104,
+        "reserved": 620756992,
+        "cpu_pct": 96.8,
+        "rss": 2067267584
+      },
+      "mm2048": {
+        "ms": [
+          0.8897454012185335,
+          0.8922933135181665,
+          0.8897154126316309,
+          0.8911972865462303,
+          0.8855854161083698,
+          0.891704298555851,
+          0.8934484096243978,
+          0.8987182984128594,
+          0.9033222915604711,
+          0.9037903975695372,
+          0.90833839494735,
+          0.9079253999516368,
+          0.9124774020165205,
+          0.9119214024394751,
+          0.9117335081100464
+        ],
+        "median": 0.8987182984128594,
+        "peak_bytes": 174274560,
+        "extra_bytes": 50331648,
+        "reserved": 620756992,
+        "cpu_pct": 103.4,
+        "rss": 2067501056
+      },
+      "mm2048_scalar": {
+        "ms": [
+          1.1991801904514432,
+          0.9321333840489388,
+          0.9275574004277587,
+          0.924573396332562,
+          0.9382603922858834,
+          0.9217174956575036,
+          0.9189893957227468,
+          0.9166924050077796,
+          0.9152323938906193,
+          0.9156475076451898,
+          0.9168884949758649,
+          0.9236793965101242,
+          1.2232542037963867,
+          0.92806750908494,
+          0.9214414050802588
+        ],
+        "median": 0.9236793965101242,
+        "peak_bytes": 174274560,
+        "extra_bytes": 50331648,
+        "reserved": 620756992,
+        "cpu_pct": 96.8,
+        "rss": 2067501056
+      }
+    },
+    "gpu_samples_pct_MiB_W": [
+      [
+        3.0,
+        628.0,
+        23.73
+      ],
+      [
+        3.0,
+        628.0,
+        23.73
+      ],
+      [
+        3.0,
+        628.0,
+        23.73
+      ],
+      [
+        98.0,
+        630.0,
+        74.39
+      ],
+      [
+        98.0,
+        630.0,
+        74.39
+      ],
+      [
+        72.0,
+        630.0,
+        102.26
+      ],
+      [
+        72.0,
+        630.0,
+        102.26
+      ],
+      [
+        72.0,
+        630.0,
+        102.26
+      ],
+      [
+        54.0,
+        630.0,
+        112.64
+      ],
+      [
+        54.0,
+        946.0,
+        112.64
+      ],
+      [
+        54.0,
+        946.0,
+        112.64
+      ],
+      [
+        98.0,
+        946.0,
+        109.3
+      ],
+      [
+        98.0,
+        946.0,
+        109.3
+      ],
+      [
+        96.0,
+        946.0,
+        119.74
+      ],
+      [
+        96.0,
+        946.0,
+        119.74
+      ],
+      [
+        96.0,
+        946.0,
+        119.74
+      ],
+      [
+        99.0,
+        946.0,
+        145.93
+      ],
+      [
+        99.0,
+        946.0,
+        145.93
+      ],
+      [
+        99.0,
+        946.0,
+        145.93
+      ]
+    ],
+    "loaded": {
+      "torch": "2.15.0+cu132",
+      "numpy": "2.5.5",
+      "cv2": "5.1.0",
+      "PIL": "11.3.0",
+      "insightface": "0.7.3",
+      "mediapipe": "1.5.0",
+      "psutil": "7.2.2"
+    },
+    "stage_medians_ms": {
+      "enc64": 0.17467200011014938,
+      "enc128": 0.16873599588871002,
+      "enc256": 0.17272000014781952,
+      "enc512": 0.1629600003361702,
+      "attention": 0.5157919824123383,
+      "up512": 0.5301119983196259,
+      "fuse256": 0.2396320030093193,
+      "up256": 0.1844640001654625,
+      "fuse128": 0.24320000410079956,
+      "up128": 0.20136000216007233,
+      "fuse64": 0.3895999938249588,
+      "up64": 0.29816000163555145,
+      "final_film": 0.2945919930934906,
+      "final_conv": 0.2503359913825989
+    },
+    "scripts": {
+      "bench.py": "import ast, importlib.util, json, statistics, subprocess, sys, time, threading\nfrom pathlib import Path\nimport torch, psutil\nfrom torch import nn\nfrom train_e4 import gram_loss\nimport architecture22 as net\n\ntorch.manual_seed(20261231)\ntorch.set_num_threads(2)\ndevice = \"cuda\"\nreport = dict(torch=torch.__version__, cuda=torch.version.cuda, cudnn=torch.backends.cudnn.version(),\n              gpu=torch.cuda.get_device_name(), python=sys.version.split()[0],\n              vram=torch.cuda.get_device_properties(0).total_memory,\n              host_ram=psutil.virtual_memory().total, cpus=len(psutil.Process().cpu_affinity()),\n              cpu=next(x for x in Path(\"/proc/cpuinfo\").read_text().splitlines() if \"model name\" in x),\n              cgroups={k:Path(\"/sys/fs/cgroup/\"+k).read_text().strip() for k in (\"cpu.max\",\"memory.max\")\n                       if Path(\"/sys/fs/cgroup/\"+k).exists()})\nreport[\"models\"]={}\ndef count(model):\n    return sum(p.numel() for p in model.parameters())\nfor file in [\"model/faceswap_torch.py\",\"model/hybrid_faceswap.py\",\"model3/hybrid_faceswap.py\",\"e4/architecture22.py\"]:\n    spec=importlib.util.spec_from_file_location(\"candidate\",file)\n    m=importlib.util.module_from_spec(spec)\n    spec.loader.exec_module(m)\n    if hasattr(m,\"SimSwapAE\"):\n        report[\"models\"][file]={\"AE\":count(m.SimSwapAE())}\n    else:\n        report[\"models\"][file]={\"G512\":count(m.Generator(embedding_dim=512)),\n                              \"D\":count(m.MultiScaleDiscriminator()),\"ID_default\":count(m.IdentityEncoder())}\n\ndef teacher(x):\n    t=nn.functional.normalize(x.flatten(2).transpose(1,2),dim=-1)\n    return [t @ t.transpose(1,2)]\nreport[\"autograd\"]={}\nfor stage in (\"e5\",\"e6\",\"e7\",\"e8\"):\n    path=next(Path(stage).glob(\"train*.py\"))\n    tree=ast.parse(path.read_text())\n    branch=next(n for n in ast.walk(tree) if isinstance(n,ast.If)\n                and \"global_step % 4 == 0\" == ast.unparse(n.test))\n    # Solo el contexto del profesor y la asignación de la pérdida, sin bucle ni optimizador.\n    assert isinstance(branch.body[0],ast.With) and isinstance(branch.body[1],ast.Assign)\n    x=torch.randn(4,3,8,8,requires_grad=True)\n    env=dict(torch=torch,dino=teacher,parts={},gram_loss=gram_loss,FW=.7,RV=.3,\n             source_image=torch.randn_like(x),target_image=torch.randn_like(x),\n             fake32=x,fake_f32=x,fake_r32=x.flip(-1))\n    exec(compile(ast.Module(body=branch.body[:2],type_ignores=[]),str(path),\"exec\"),env)\n    term=env[\"parts\"][\"dino\"]\n    report[\"autograd\"][stage]=dict(line=branch.lineno,loss=term.item(),requires_grad=term.requires_grad,\n        gradient_norm=torch.autograd.grad(term,x)[0].norm().item() if term.requires_grad else None)\n\ng=net.Generator(embedding_dim=512).to(device).eval()\nd=net.MultiScaleDiscriminator().to(device).eval()\nz=torch.randn(1,512,device=device)\nx=torch.randn(1,3,256,256,device=device)\ndef macs(model,args):\n    entries={}\n    def hook(name):\n        def save(m,inputs,out):\n            if isinstance(m,nn.MultiheadAttention):\n                b,n,c=inputs[0].shape\n                v=b*(4*n*c*c+2*n*n*c)\n                out=out[0]\n            else:\n                v=out.numel()*m.weight[0].numel()\n            entries[name]=[list(out.shape),v]\n        return save\n    hooks=[m.register_forward_hook(hook(k)) for k,m in model.named_modules()\n           if isinstance(m,(nn.Conv2d,nn.Linear,nn.MultiheadAttention))]\n    with torch.inference_mode():\n        model(*args)\n    for h in hooks: h.remove()\n    return dict(layers=entries,total=sum(v for s,v in entries.values()))\nreport[\"macs\"]={\"G\":macs(g,(x,z)),\"D\":macs(d,(x[:,:,56:232,40:216],))}\nwith torch.inference_mode():\n    try: g(x[:,:,:250,:250],z)\n    except RuntimeError as e: report[\"size250\"]=str(e)[:170]\n    report[\"ssim_self\"]=net.stft_ssim(x.tanh(),x.tanh()).item()\n    report[\"logits\"]=[list(t.shape) for t in d(x[:,:,56:232,40:216])[0]]\nsamples=[]\nstop=threading.Event()\ndef sample():\n    while not stop.is_set():\n        vals=subprocess.check_output([\"nvidia-smi\",\"--query-gpu=utilization.gpu,memory.used,power.draw\",\n            \"--format=csv,noheader,nounits\"],text=True).strip()\n        samples.append([float(v) for v in vals.split(\",\")])\n        stop.wait(.15)\nproc=psutil.Process()\nmonitor=threading.Thread(target=sample,daemon=True)\nmonitor.start()\nreport[\"bench\"]={}\n@torch.inference_mode()\ndef run(label,fn,bf16=False):\n    with torch.autocast(\"cuda\",dtype=torch.bfloat16,enabled=bf16):\n        for _ in range(8): fn()\n        torch.cuda.synchronize()\n        torch.cuda.reset_peak_memory_stats()\n        base=torch.cuda.memory_allocated()\n        proc.cpu_percent()\n        times=[]\n        for _ in range(15):\n            t=time.perf_counter()\n            for _ in range(10): fn()\n            torch.cuda.synchronize()\n            times.append((time.perf_counter()-t)*100)\n        report[\"bench\"][label]=dict(ms=times,median=statistics.median(times),\n            peak_bytes=torch.cuda.max_memory_allocated(),extra_bytes=torch.cuda.max_memory_allocated()-base,\n            reserved=torch.cuda.memory_reserved(),cpu_pct=proc.cpu_percent(),rss=proc.memory_info().rss)\nrun(\"G256_FP32\",lambda:g(x,z))\nrun(\"G256_BF16\",lambda:g(x,z),True)\nrun(\"D176_BF16\",lambda:d(x[:,:,56:232,40:216]),True)\nbig=torch.randn(1,3,512,512,device=device)\nrun(\"G512_BF16\",lambda:g(big,z),True)\na=torch.randn(2048,2048,device=device)\nrun(\"mm2048\",lambda:a@a)\nrun(\"mm2048_scalar\",lambda:(a@a)[0,0].item())\nstop.set()\nmonitor.join()\nreport[\"gpu_samples_pct_MiB_W\"]=samples\nreport[\"loaded\"]={k:getattr(sys.modules[k],\"__version__\",None) for k in\n    (\"torch\",\"numpy\",\"cv2\",\"PIL\",\"insightface\",\"transformers\",\"mediapipe\",\"psutil\") if k in sys.modules}\nPath(\"bench.json\").write_text(json.dumps(report,indent=2))\nprint(report[\"autograd\"],report[\"models\"],report.get(\"size250\"),len(samples))\n",
+      "tests.py": "import json,sys,os\nfrom pathlib import Path\nimport pytest\nbase=Path.cwd()\nfolder=sys.argv[1]\ncalls=set()\nprefix=str(base)+\"/\"\ndef observe(frame, event, arg):\n    if event==\"call\" and frame.f_code.co_filename.startswith(prefix):\n        c=frame.f_code\n        calls.add((c.co_filename[len(prefix):],c.co_firstlineno,c.co_name))\nclass Audit:\n    def pytest_runtest_setup(self,item):\n        sys.setprofile(observe)\n    def pytest_runtest_logfinish(self,nodeid,location):\n        sys.setprofile(None)\nargs=[folder,\"-q\",\"-p\",\"no:cacheprovider\",\"--tb=short\",\"--disable-warnings\"]\nresult=pytest.main(args,plugins=[Audit()])\nPath(folder+\".calls\").write_text(json.dumps(sorted(calls)))\nsys.exit(int(result))\n",
+      "events.py": "import json, statistics, torch\nfrom architecture22 import Generator\ntorch.manual_seed(20261231)\ntorch.set_num_threads(2)\ng=Generator(embedding_dim=512).cuda().eval()\nx=torch.randn(1,3,256,256,device=\"cuda\")\nz=torch.randn(1,512,device=\"cuda\")\nwith torch.inference_mode(),torch.autocast(\"cuda\",dtype=torch.bfloat16):\n    for _ in range(12):g(x,z)\n    pairs={name:(torch.cuda.Event(enable_timing=True),torch.cuda.Event(enable_timing=True))\n           for name,_ in g.named_children()}\n    for name,m in g.named_children():\n        a,b=pairs[name]\n        m.register_forward_pre_hook(lambda *args,e=a:e.record())\n        m.register_forward_hook(lambda *args,e=b:e.record())\n    rows=[]\n    for i in range(35):\n        g(x,z)\n        torch.cuda.synchronize()\n        if i>=5:rows.append({k:a.elapsed_time(b) for k,(a,b) in pairs.items()})\nprint(json.dumps({k:statistics.median(r[k] for r in rows) for k in pairs}))\n",
+      "scan.py": "import ast, hashlib, json, sys, re\nfrom collections import defaultdict,Counter\nfrom pathlib import Path\ntemp=Path(__file__).parent\nout=Path(\"auditoria_tecnica\")\ndef read(name):return json.loads((temp/name).read_text())\ndef save(name,data):(out/name).write_text(json.dumps(data,ensure_ascii=False,indent=2,allow_nan=False)+\"\\n\")\ncalls={tuple(r) for f in temp.glob(\"*.calls\") for r in read(f.name)}\nremote={p:s for s,p in (line.split() for line in (temp/\"remote.sha\").read_text().splitlines())}\nfiles=sorted([p for p in Path(\".\").glob(\"*/*.py\") if not p.parts[0].startswith(\".\")]+list(Path(\"resultados\").rglob(\"*.py\")))\nindex=defaultdict(list)\nfor p in files:\n    if p.parts[0]!=\"resultados\":index[p.stem].append(str(p))\nmodules={};deps={};groups=defaultdict(list);tested={\"model\",\"model3\",\"e4\",\"e5\",\"e6\",\"e7\",\"e8\"}\ndef walk(n):\n    for ch in ast.iter_child_nodes(n):\n        if isinstance(ch,(ast.FunctionDef,ast.AsyncFunctionDef,ast.ClassDef,ast.Lambda)):continue\n        yield ch\n        yield from walk(ch)\ndef branch(x):\n    if isinstance(x,ast.BoolOp):return len(x.values)-1\n    if isinstance(x,ast.comprehension):return 1+len(x.ifs)\n    if isinstance(x,ast.Match):return sum(not isinstance(c.pattern,ast.MatchAs) or c.guard is not None for c in x.cases)\n    return int(isinstance(x,(ast.If,ast.IfExp,ast.For,ast.AsyncFor,ast.While,ast.ExceptHandler)))\nfor p in files:\n    k=str(p);raw=p.read_bytes();sha=hashlib.sha256(raw).hexdigest()\n    tree=ast.parse(raw)\n    parents={x:n for n in ast.walk(tree) for x in ast.iter_child_nodes(n)}\n    root=p.parts[0]; test=p.name.startswith(\"test_\")\n    area={\"e5\":\"referencia activa\",\"e4\":\"base compartida\",\"e8\":\"especialista experimental\",\"e6\":\"experimento cerrado\",\"e7\":\"experimento cerrado\",\"model3\":\"control y utilidades compartidas\",\"model4\":\"experimento C2\",\"resultados\":\"archivo\"}.get(root,\"histórico o auxiliar\")\n    functions=[];classes=[];imports=[]\n    for n in ast.walk(tree):\n        if isinstance(n,(ast.ImportFrom,ast.Import)):\n            for name in ([n.module or \".\"] if isinstance(n,ast.ImportFrom) else [a.name for a in n.names]):\n                head=name.split(\".\")[0];candidates=index.get(head,[]) or index.get(name.split(\".\")[-1],[])\n                imports.append(dict(line=n.lineno,module=name,kind=\"internal\" if candidates else \"stdlib\" if head in sys.stdlib_module_names else \"external_or_unresolved\",candidates=candidates))\n        if isinstance(n,ast.ClassDef):\n            classes.append(dict(name=n.name,line=n.lineno,end=n.end_lineno,bases=[ast.unparse(v) for v in n.bases]))\n        if not isinstance(n,(ast.FunctionDef,ast.AsyncFunctionDef)):continue\n        q=n.name;parent=parents[n]\n        while parent in parents:\n            if hasattr(parent,\"name\"):q=parent.name+\".\"+q\n            parent=parents[parent]\n        nodes=list(walk(n));first=min([n.lineno]+[x.lineno for x in n.decorator_list])\n        seen=(k,first,n.name) in calls\n        row=dict(name=q,line=n.lineno,end=n.end_lineno,cc=1+sum(branch(x) for x in nodes),\n                 observed_in_pytest=seen if root in tested else None)\n        if test:\n            row.update(assertions=[x.lineno for x in nodes if isinstance(x,ast.Assert) or\n                (isinstance(x,ast.Call) and isinstance(x.func,ast.Attribute) and x.func.attr.startswith((\"assert\",\"raises\")))])\n        functions.append(row)\n        if n.end_lineno-n.lineno>=5 and root!=\"resultados\":\n            groups[hashlib.sha256(ast.dump(n).encode()).hexdigest()].append([k,q,n.lineno])\n    mods=dict(lines=len(raw.splitlines()),sha256=sha,role=area,test=test,classes=classes,functions=functions)\n    modules[k]=mods\n    deps[k]=dict(imports=imports,pod=\"missing\" if k not in remote else \"equal\" if remote[k]==sha else \"different\",\n                 matching_pod_paths=[f for f,s in remote.items() if s==sha])\nallf=[(v[\"cc\"],k,v[\"line\"],v[\"name\"]) for k,m in modules.items() for v in m[\"functions\"]]\nobs=[v for k,m in modules.items() if not m[\"test\"] for v in m[\"functions\"] if v[\"observed_in_pytest\"] is not None]\ndup=[v for v in groups.values() if len(v)>1]\ntot=dict(modules=len(files),lines=sum(m[\"lines\"] for m in modules.values()),classes=sum(len(m[\"classes\"]) for m in modules.values()),\n         functions=len(allf),cc_gt_10=sum(a>10 for a,*_ in allf),duplicates=len(dup),members=sum(map(len,dup)),tested_scope=len(obs),\n         observed=sum(v[\"observed_in_pytest\"] for v in obs),test_cases=sum(v[\"name\"].split(\".\")[-1].startswith(\"test_\") for m in modules.values() if m[\"test\"] for v in m[\"functions\"]))\nbench=read(\"bench.json\")\nbench[\"stage_medians_ms\"]=read(\"events.json\")\nbench[\"scripts\"]={f:(temp/f).read_text() for f in (\"bench.py\",\"tests.py\",\"events.py\",\"scan.py\")}\nexperimental={}\nfor v in range(5,9):\n    d=json.loads(next(Path(\"resultados\").glob(f\"*/version{v}/metrics.json\")).read_text())\n    experimental[f\"e{v}\"]={k:d[k] for k in (\"steps\",\"epochs_run\",\"elapsed_seconds\",\"seed\",\"weights\",\"expression_ratio\",\"max_epochs\",\"min_epochs\",\"patience\") if k in d}\n    experimental[f\"e{v}\"][\"gradient_records\"]={key:sum(\"grad_norm_w/\"+key in r for r in d[\"diagnostics\"]) for key in (\"id\",\"dino\")}\n    err=[];scores=[]\n    for h in d[\"history\"]:\n        for kind,m in h[\"monitor\"].items():\n            f=m[\"forward_source\"]-.5*(m[\"forward_target\"]+m[\"self_forward\"]+m[\"background_forward\"])\n            r=m[\"reverse_target\"]-.5*(m[\"reverse_source\"]+m[\"self_reverse\"]+m[\"background_reverse\"])\n            calc=[.5*(f+r),.5*(f+r),.7*f+.3*r,f][v-5]\n            stored=m[\"score\"] if v<7 else h[\"combined\" if v==7 else \"forward_score\"][kind]\n            err.append(abs(calc-stored))\n            scores.append((calc,h[\"epoch\"],kind))\n    experimental[f\"e{v}\"].update(recomputed_best=max(scores),max_abs_error=max(err),checks=len(err),dino_steps=sum(h[\"dino_steps\"] for h in d[\"history\"]))\n    print(v, len(err),max(err),max(scores))\nsave(\"CODE_METRICS.json\",dict(schema=1,summary=tot,methods=\"AST: CC base 1 + if/ternaria/bucle/except/operador booleano/comprensión y filtros/casos no comodín; excluye scopes anidados y asserts. Grupos idénticos por AST con nombre, ≥6 líneas; excluye resultados. observed_in_pytest: entrada en función durante pruebas por ruta, línea inicial y nombre; null fuera de alcance.\",modules=modules,top_cc=sorted(allf,reverse=True)[:25],duplicate_functions=dup,experiments=experimental,synthetic=bench))\ndef norm(d):return {re.sub(\"[-_.]+\",\"-\",k):v for k,v in d.items()}\nl,r=read(\"local.json\"),read(\"env.json\")\na,b=norm(l[\"packages\"]),norm(r[\"packages\"])\npackages={p:dict(local=a.get(p),pod=b.get(p),state=\"pod_only\" if p not in a else \"local_only\" if p not in b else \"equal\" if a[p]==b[p] else \"different\") for p in sorted(a.keys()|b.keys())}\nstats=dict(source=Counter(v[\"pod\"] for v in deps.values()),packages=Counter(v[\"state\"] for v in packages.values()))\nsave(\"DEPENDENCY_MATRIX.json\",dict(schema=1,summary=stats,python=dict(local=l[\"python\"],pod=r[\"python\"]),packages=packages,loaded_by_benchmark=bench[\"loaded\"],modules=deps,pod_sha256=remote,pod_only_paths=sorted(remote.keys()-modules.keys()),method=\"Importaciones estáticas, candidatos por nombre, no resolución definitiva. SHA-256 por ruta relativa. Paquetes visibles en .venv y venv2 sin superposiciones temporales; versiones importadas solo en loaded_by_benchmark.\"))\nprint(tot,stats,sorted(allf,reverse=True)[:10])\nprint([(k,v[\"matching_pod_paths\"]) for k,v in deps.items() if v[\"pod\"]==\"different\"])\nprint([(k,sum(bool(v['observed_in_pytest']) for v in m['functions']),len(m['functions'])) for k,m in modules.items() if k.startswith(('e5/','e8/'))])\nprint([g[:2] for g in dup if any(t[0].startswith('e5/') and 'evaluate' in t[0] for t in g)][:5])\n"
+    }
+  }
+}

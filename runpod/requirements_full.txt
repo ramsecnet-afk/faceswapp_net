@@ -1,0 +1,21 @@
+runpod
+onnxruntime-gpu==1.18.0
+insightface==0.7.3
+rembg[gpu]==2.0.50
+gfpgan==1.3.8
+basicsr==1.4.2
+facexlib==0.3.0
+realesrgan==0.3.0
+opencv-python-headless==4.9.0.80
+Pillow>=10.0
+imagehash
+tqdm
+pyyaml
+albumentations==1.4.14
+torchmetrics==1.4.0
+tensorboard==2.16.2
+numpy<2
+setuptools==68.2.2
+# sin torch explicito porque viene de imagen base pytorch, pero asegurar:
+torch==2.2.2
+torchvision==0.17.2

@@ -1,0 +1,50 @@
+{
+  "shapes": {
+    "ratios": [
+      21591,
+      2,
+      5
+    ],
+    "flows": [
+      11601,
+      2
+    ],
+    "arc_frames": [
+      120
+    ],
+    "arc_src": [
+      120,
+      2
+    ],
+    "arc_tgt": [
+      120,
+      2
+    ],
+    "face_frames": [
+      41
+    ],
+    "face_src": [
+      41,
+      2
+    ],
+    "face_tgt": [
+      41,
+      2
+    ]
+  },
+  "valid_landmarks": 11513,
+  "valid_flow_pairs": 11601,
+  "total_rows": 21591,
+  "derived_fields": 17,
+  "missing_from_rows": [
+    "freezes"
+  ],
+  "max_abs_error": {
+    "original": 0,
+    "F_reverse": 0
+  },
+  "sha256": {
+    "reverse_rows.npz": "b2a5bfe530855cfee0a8b8d57d59547ed7dc4205e0add80e9d4e35235b51ee4e",
+    "evaluation_reverse.json": "3e34fcd2f34a4737070cdd550b137e42d5c5ce248d4c7784f45f1993946918eb"
+  }
+}

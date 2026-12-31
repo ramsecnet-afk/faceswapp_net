@@ -1,0 +1,24 @@
+--- models/vit_kprpe/RPE/__init__.py
++++ models/vit_kprpe/RPE/__init__.py
+@@ -9,19 +9,4 @@
+     from .rpe_ops.rpe_index import RPEIndexFunction
+ except ImportError:
+-    try:
+-        # Attempt to install the module from the setup.py script
+-        dirname = os.path.dirname(os.path.abspath(__file__))
+-        cwd = os.getcwd()
+-        os.chdir(os.path.join(dirname, 'rpe_ops'))
+-        subprocess.check_call([sys.executable, 'setup.py', 'install', '--user'])
+-        GREEN_STR = "\033[92m{}\033[00m"
+-        print(GREEN_STR.format("\n[INFO] Successfully installed `rpe_ops`. Restart Application"),)
+-        sys.exit()
+-    except subprocess.CalledProcessError as install_error:
+-        RED_STR = "\033[91m{}\033[00m"
+-        warnings.warn(RED_STR.format("\n[WARNING] Failed to install `rpe_ops`. "
+-                                     "Please check the installation script."),)
+-    except ImportError as import_error:
+-        RED_STR = "\033[91m{}\033[00m"
+-        warnings.warn(RED_STR.format("\n[WARNING] The module `rpe_ops` is not built. "
+-                                     "For better training performance, please build `rpe_ops`."),)
++    RPEIndexFunction = None
++    warnings.warn("Using built-in RPE fallback; no automatic installation.")

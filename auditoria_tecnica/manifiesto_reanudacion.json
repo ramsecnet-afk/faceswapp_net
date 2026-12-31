@@ -1,0 +1,57 @@
+{
+  "fecha": "2026-12-31",
+  "runpod": {
+    "accion": "terminate",
+    "pods_activos": 0,
+    "endpoints": 0,
+    "clusters": 0
+  },
+  "datos": {
+    "source": {
+      "archivos": 550,
+      "bytes": 9683256,
+      "sha256_arbol": "2ea674ee9324e224c45d51fe23b20ac920960b7990057323613ee3b49dc7ff6c"
+    },
+    "target": {
+      "archivos": 379,
+      "bytes": 5947134,
+      "sha256_arbol": "3ae8f55b385b4f9e051f3fef479352a276934d46849aa0944b5985468c801381"
+    },
+    "fuente_video": {
+      "ruta": "inputs/source.mp4",
+      "bytes": 152813092,
+      "sha256": "877eeb3ca45995ce70a1df19a4afef4cff0579098cb9f26a25360541205f89f1"
+    },
+    "destino_video": {
+      "ruta": "inputs/target.mp4",
+      "bytes": 27166329,
+      "sha256": "31da842aae875be7d15e0fe0a9fb551775e61294230ff57d041d75e2fcd8fba5"
+    }
+  },
+  "artefactos": {
+    "resultados/rwyek7agno1aai/version5/best.pt": {
+      "bytes": 57057373,
+      "sha256": "581bb73030d5e621dd80c8bd46797d88c26785c126c869cd450819dfd40bdfe3"
+    },
+    "resultados/rwyek7agno1aai/version8/best.pt": {
+      "bytes": 57057373,
+      "sha256": "5f8046712e25f9fe7f55ab2ad6b8ce9bbd74cb5acd20de9085714d6a4506252e"
+    },
+    "resultados/rwyek7agno1aai/version8/latest.pt": {
+      "bytes": 294761699,
+      "sha256": "5d8b11b12b9749a589098dab08974493d949c6071d257e68f164ab3d31cf3584"
+    },
+    "resultados/rwyek7agno1aai/version4/E4/checkpoints/best.pt": {
+      "bytes": 57057373,
+      "sha256": "8ea8dfca0408a55e9a66bbf022351f1e7be16cbadec889718e331be125a921c2"
+    },
+    "resultados/rwyek7agno1aai/controlled/E3/checkpoints/best.pt": {
+      "bytes": 57057373,
+      "sha256": "00fd2df4ecd76bcac93bf07ae398eb79c77d1eb2955f56623acea9acf2e5a434"
+    },
+    "resultados/rwyek7agno1aai/version5/reverse_rows.npz": {
+      "bytes": 611725,
+      "sha256": "b2a5bfe530855cfee0a8b8d57d59547ed7dc4205e0add80e9d4e35235b51ee4e"
+    }
+  }
+}

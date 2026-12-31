@@ -1,0 +1,92 @@
+project: faceswapp_net
+base_paths:
+  people_dir: "./inputs/people"
+  video_input: "./inputs/video.mp4"
+  output_root: "./outputs"
+  dataset_root: "./outputs/dataset"
+  weights_dir: "./outputs/weights"
+
+dataset:
+  target_per_person: 200
+  min_face_size: 80
+  detection_model: "buffalo_l" # insightface
+  expand:
+    enabled: false  # true si quieres usar playwright para buscar más imágenes
+    search_engine: "duckduckgo" # evita bloqueos vs google
+    max_new_per_person: 150
+
+augmentation:
+  enabled: true
+  albumentations:
+    rotate_limit: 15
+    brightness_contrast: 0.2
+    horizontal_flip: 0.5
+    color_jitter: 0.2
+    perspective: 0.2
+    blur_limit: 3
+
+bg_removal:
+  enabled: true
+  model: "u2net" # rembg models: u2net, isnet-general-use
+  output_format: "png"
+  size: 512
+
+faceswap_model:
+  type: "simswap_pytorch" # opciones: insightface_inswapper | simswap_pytorch | custom_ae
+  use_pretrained: true
+  inswapper_url: "https://huggingface.co/ezioruan/inswapper_128.onnx/resolve/main/inswapper_128.onnx"
+  # Modelo PyTorch propio (entrenable)
+  ae:
+    img_size: 128
+    latent_dim: 512
+    id_dim: 512
+    attr_dim: 256
+    lr: 0.0002
+    batch_size: 8
+    epochs: 20
+
+video:
+  fps: 30
+  target_faces: "all" # all | largest | 1
+  face_selector: "largest_confidence"
+  tracking: true # SORT-like smoothing
+  swap_strength: 0.85
+  blend:
+    type: "poisson_or_alpha"
+    feather: 12
+    use_face_parsing: true
+  enhancement:
+    gfpgan: true
+    codeformer: false # más pesado, calidad extra
+    upsample: 1
+
+runpod:
+  max_budget_dollars: 2.0
+  gpu_preferences:
+    - "NVIDIA GeForce RTX 4090"
+    - "NVIDIA RTX A4000"
+    - "NVIDIA A100"
+  estimator:
+    seconds_per_frame: 0.12  # medido con inswapper+gfpgan
+    frames: 4620 # 154s * 30fps
+  serverless:
+    handler: "runpod/handler.py"
+    dockerfile: "runpod/Dockerfile"
+    volume_mount: "/runpod-volume"
+
+tensorboard:
+  log_dir: "./outputs/tb_logs"
+  metrics:
+    - "loss/id"
+    - "loss/attr"
+    - "loss/recon"
+    - "metrics/id_similarity"
+    - "metrics/temporal_consistency"
+    - "metrics/face_confidence"
+
+playwright:
+  headless: true
+  stealth: true
+  timeout: 30000
+  user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+  block_resources: ["stylesheet", "font"] # acelera

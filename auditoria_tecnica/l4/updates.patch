@@ -1,0 +1,53 @@
+--- trainer.py
++++ trainer.py
+@@ -1 +1 @@
+-"""Entrenador de diagnóstico: solo datos sintéticos y derivadas, sin optimización."""
++"""Reinicio E9 con actualizaciones de Adam y EMA exclusivamente sintéticas."""
+@@ -60,5 +60,2 @@
+-            opt = torch.optim.Adam(model.parameters(), lr=0.0002)
+-            # Estado artificial no vacío para comprobar la ruta de restauración.
+-            p = next(model.parameters())
+-            opt.state[p] = dict(step=torch.tensor(7.), exp_avg=torch.ones_like(p),
+-                                exp_avg_sq=torch.full_like(p, 2.))
++            lr = 2e-4 if name == "opt_g" else 8e-5
++            opt = torch.optim.Adam(model.parameters(), lr=lr, betas=(0.5, 0.999))
+@@ -68,7 +65,16 @@
+-        result = {name: digest(model) for name, model in self.models.items()}
++        result: dict = {name: digest(model) for name, model in self.models.items()}
++        result["counts"] = []
+         for key in ("opt_g", "opt_d"):
+             opt = self.components[key]
+-            slot = opt.state[opt.param_groups[0]["params"][0]]
+-            assert slot["exp_avg"].eq(1).all() and slot["exp_avg_sq"].eq(2).all()
+-            result[key] = str((slot["step"].item(), opt.param_groups[0]["lr"]))
++            state = opt.state_dict()
++            h = hashlib.sha256(json.dumps(state["param_groups"], sort_keys=True).encode())
++            counts = set()
++            for index, slot in sorted(state["state"].items()):
++                counts.add(int(slot["step"].item()))
++                for field, value in sorted(slot.items()):
++                    h.update(f"{index}:{field}:{value.shape}:{value.dtype}".encode())
++                    h.update(value.detach().cpu().contiguous().numpy().tobytes())
++            assert len(counts) == 1
++            result["counts"].append(counts.pop())
++            result[key] = h.hexdigest()
+         return result
+@@ -119 +126,2 @@
++        self.components["opt_d"].step()
+         self.d.zero_grad(set_to_none=True)
+@@ -150 +158,3 @@
++        self.components["opt_g"].step()
++        joint.update_ema(self.ema, self.g, step)
+         self.g.zero_grad(set_to_none=True)
+@@ -175 +185 @@
+-    meta = {"step": 200, "seed": args.seed, "batch": args.batch, "optimizer_steps": 0}
++    meta = {"step": 200, "seed": args.seed, "batch": args.batch, "optimizer_steps": 3}
+@@ -178 +188,2 @@
+-        trainer.step(199)
++        for i in range(meta["step"] - meta["optimizer_steps"], meta["step"]):
++            trainer.step(i)
+@@ -186 +197,3 @@
+-              "rows": [trainer.step(i) for i in (200, 201)]}
++              "rows": []}
++    for i in range(meta["step"], meta["step"] + 5):
++        record["rows"].append(trainer.step(i) | {"after": trainer.state()})

@@ -1,0 +1,3 @@
+04b4bee1de7cefa9e97900f8449fca906d8afbab2029bd39cc5049d33e927ed9  adaface/pretrained_model/model.pt
+1c926b9a26915e5d66b8c2f86a09479368559fcf72d11c212a328b9de7f97d58  adaface/models/vit_kprpe/RPE/__init__.py
+399fba97a95f22c36834418bc69373364a99af3a1153da1c0fb31db567c92e23  dinov2-large/model.safetensors

@@ -1,0 +1,86 @@
+{
+  "dimensions": [
+    160,
+    120
+  ],
+  "frames": 90,
+  "fps": 30,
+  "events": {
+    "occluded": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "tracking_lost": [
+      60,
+      61,
+      62,
+      63,
+      64
+    ]
+  },
+  "processing": {
+    "processed": 80,
+    "skipped": 10,
+    "errors": 0
+  },
+  "source": {
+    "video": {
+      "width": 160,
+      "height": 120,
+      "frame_count": 90,
+      "fps": 30.0,
+      "start_time": 0.2,
+      "duration": 3.0,
+      "codec": "h264"
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate": 48000,
+      "channels": 1,
+      "start_time": 0.0,
+      "duration": 3.2
+    }
+  },
+  "output": {
+    "video": {
+      "width": 160,
+      "height": 120,
+      "frame_count": 90,
+      "fps": 30.0,
+      "start_time": 0.2,
+      "duration": 3.0,
+      "codec": "h264"
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate": 48000,
+      "channels": 1,
+      "start_time": 0.0,
+      "duration": 3.2
+    }
+  },
+  "frames_written": 90,
+  "audio": {
+    "source_sha256": "cf3664722a4e01d954c03aeb2bb8897d17df73913224f59467446424feb4b5b8",
+    "output_sha256": "cf3664722a4e01d954c03aeb2bb8897d17df73913224f59467446424feb4b5b8",
+    "packet_stream_identical": true
+  },
+  "timestamps": {
+    "source_start": 0.2,
+    "output_start": 0.2,
+    "max_abs_difference_seconds": 0.0,
+    "strictly_increasing": true
+  },
+  "markers": {
+    "processed_marked": 80,
+    "skipped_unmarked": 10
+  },
+  "offset_experiment": {
+    "legacy_itsoffset_video_start": 0.0,
+    "current_setpts_video_start": 0.2,
+    "source_video_start": 0.2
+  }
+}

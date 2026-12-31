@@ -1,0 +1,239 @@
+{
+  "fp32": {
+    "seed": 20261231,
+    "torch": "2.15.0+cu132",
+    "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+    "dtype": "torch.float32",
+    "batch_per_direction": 2,
+    "optimizer_steps": 0,
+    "conv_precision": "ieee",
+    "generator_output": "torch.float32",
+    "autocast_bf16": false,
+    "head_fp32": false,
+    "passes_ieee_limits": true,
+    "cold_adversarial_gradient_norm": 67557993.73946244,
+    "spectral_init_forwards": 4,
+    "source_sha256": {
+      "architecture22.py": "43499425386216226b18ad88b3ec28981a0c4d681ebf471dc96cb74adadb432b",
+      "train_e4.py": "af4af302b14f3f191d5bf53095afbad6401a5cea8a9c6ce43dfa4ac936eeb60f",
+      "train_joint.py": "b2f1f595530654ae8e98bda99ecea7afca11f9b132fa3119120d65002b58243b",
+      "contracts.py": "d35165c4509392f0e568a45890e98e7fb99a1833d72a83b6b633a91e59afa537",
+      "continuation.py": "743af619f844ef954b709f8ea7e611aa659d4c7d5682637ddb7e07a8dd429f5f",
+      "probe.py": "a8a2056ca77c866ed658b9babf1d61d91fddb43f99d26d3bcaee3748eae5acc3"
+    },
+    "terms": {
+      "adv": {
+        "loss": -0.037751369178295135,
+        "weight": 0.12,
+        "weighted_gradient_norm": 0.04551604176785986
+      },
+      "l1": {
+        "loss": 0.5467301607131958,
+        "weight": 1.853359,
+        "weighted_gradient_norm": 1.1594679536768457
+      },
+      "ssim": {
+        "loss": 0.9984855651855469,
+        "weight": 0.825,
+        "weighted_gradient_norm": 0.24026066668740179
+      },
+      "color": {
+        "loss": 0.4048815071582794,
+        "weight": 5.442347,
+        "weighted_gradient_norm": 2.77609797122612
+      },
+      "lowfreq": {
+        "loss": 0.18550962209701538,
+        "weight": 1.094026,
+        "weighted_gradient_norm": 3.149936011990428
+      },
+      "id": {
+        "loss": 0.979295551776886,
+        "weight": 3.3,
+        "weighted_gradient_norm": 6.327218276307419
+      },
+      "expression": {
+        "loss": 0.1437973827123642,
+        "weight": 11.3838529586792,
+        "weighted_gradient_norm": 1.265443602344752
+      },
+      "self": {
+        "loss": 0.7454473972320557,
+        "weight": 5.0,
+        "weighted_gradient_norm": 3.215943616532256
+      },
+      "dino": {
+        "loss": 0.06502087414264679,
+        "weight": 2.25,
+        "weighted_gradient_norm": 0.2896686982586054
+      }
+    },
+    "dino_historical_scalar": 0.06502087414264679,
+    "dino_output_norms": [
+      0.003001123623664545,
+      0.002679761812525924
+    ],
+    "relative_sum_error": 4.639649749960439e-07,
+    "relative_ablation_error": 2.1640938559950448e-05,
+    "total_gradient_norm": 12.047904804279009,
+    "frozen_parameters_with_grad": 0
+  },
+  "bf16": {
+    "seed": 20261231,
+    "torch": "2.15.0+cu132",
+    "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+    "dtype": "torch.float32",
+    "batch_per_direction": 2,
+    "optimizer_steps": 0,
+    "conv_precision": "ieee",
+    "generator_output": "torch.bfloat16",
+    "autocast_bf16": true,
+    "head_fp32": false,
+    "passes_ieee_limits": false,
+    "cold_adversarial_gradient_norm": 67840782.86259238,
+    "spectral_init_forwards": 4,
+    "source_sha256": {
+      "architecture22.py": "43499425386216226b18ad88b3ec28981a0c4d681ebf471dc96cb74adadb432b",
+      "train_e4.py": "af4af302b14f3f191d5bf53095afbad6401a5cea8a9c6ce43dfa4ac936eeb60f",
+      "train_joint.py": "b2f1f595530654ae8e98bda99ecea7afca11f9b132fa3119120d65002b58243b",
+      "contracts.py": "d35165c4509392f0e568a45890e98e7fb99a1833d72a83b6b633a91e59afa537",
+      "continuation.py": "743af619f844ef954b709f8ea7e611aa659d4c7d5682637ddb7e07a8dd429f5f",
+      "probe.py": "a8a2056ca77c866ed658b9babf1d61d91fddb43f99d26d3bcaee3748eae5acc3"
+    },
+    "terms": {
+      "adv": {
+        "loss": -0.03759765625,
+        "weight": 0.12,
+        "weighted_gradient_norm": 0.045377377755080814
+      },
+      "l1": {
+        "loss": 0.5466365814208984,
+        "weight": 1.853359,
+        "weighted_gradient_norm": 1.1573830910033613
+      },
+      "ssim": {
+        "loss": 0.9985024929046631,
+        "weight": 0.825,
+        "weighted_gradient_norm": 0.24021983347602552
+      },
+      "color": {
+        "loss": 0.40476346015930176,
+        "weight": 5.442347,
+        "weighted_gradient_norm": 2.770765445440396
+      },
+      "lowfreq": {
+        "loss": 0.1853572130203247,
+        "weight": 1.094026,
+        "weighted_gradient_norm": 3.1507376925213437
+      },
+      "id": {
+        "loss": 0.9798310995101929,
+        "weight": 3.3,
+        "weighted_gradient_norm": 6.4199899555284965
+      },
+      "expression": {
+        "loss": 0.14381158351898193,
+        "weight": 11.514130592346191,
+        "weighted_gradient_norm": 1.281414020421873
+      },
+      "self": {
+        "loss": 0.745375394821167,
+        "weight": 5.0,
+        "weighted_gradient_norm": 3.213232803690414
+      },
+      "dino": {
+        "loss": 0.06501786410808563,
+        "weight": 2.25,
+        "weighted_gradient_norm": 0.29024784386565994
+      }
+    },
+    "dino_historical_scalar": 0.06501786410808563,
+    "dino_output_norms": [
+      0.003005066899384277,
+      0.0026792752010426084
+    ],
+    "relative_sum_error": 0.0029919235783262537,
+    "relative_ablation_error": 0.14827414974016687,
+    "total_gradient_norm": 12.067891410912404,
+    "frozen_parameters_with_grad": 0
+  },
+  "bf16_head_fp32": {
+    "seed": 20261231,
+    "torch": "2.15.0+cu132",
+    "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+    "dtype": "torch.float32",
+    "batch_per_direction": 2,
+    "optimizer_steps": 0,
+    "conv_precision": "ieee",
+    "generator_output": "torch.float32",
+    "autocast_bf16": true,
+    "head_fp32": true,
+    "passes_ieee_limits": true,
+    "cold_adversarial_gradient_norm": 67763504.86098386,
+    "spectral_init_forwards": 4,
+    "source_sha256": {
+      "architecture22.py": "43499425386216226b18ad88b3ec28981a0c4d681ebf471dc96cb74adadb432b",
+      "train_e4.py": "af4af302b14f3f191d5bf53095afbad6401a5cea8a9c6ce43dfa4ac936eeb60f",
+      "train_joint.py": "b2f1f595530654ae8e98bda99ecea7afca11f9b132fa3119120d65002b58243b",
+      "contracts.py": "d35165c4509392f0e568a45890e98e7fb99a1833d72a83b6b633a91e59afa537",
+      "continuation.py": "743af619f844ef954b709f8ea7e611aa659d4c7d5682637ddb7e07a8dd429f5f",
+      "probe.py": "a8a2056ca77c866ed658b9babf1d61d91fddb43f99d26d3bcaee3748eae5acc3"
+    },
+    "terms": {
+      "adv": {
+        "loss": -0.03759765625,
+        "weight": 0.12,
+        "weighted_gradient_norm": 0.04536131532826017
+      },
+      "l1": {
+        "loss": 0.5467145442962646,
+        "weight": 1.853359,
+        "weighted_gradient_norm": 1.1599644150691006
+      },
+      "ssim": {
+        "loss": 0.9985119104385376,
+        "weight": 0.825,
+        "weighted_gradient_norm": 0.2402475648343278
+      },
+      "color": {
+        "loss": 0.4048636555671692,
+        "weight": 5.442347,
+        "weighted_gradient_norm": 2.7747627327434308
+      },
+      "lowfreq": {
+        "loss": 0.18550370633602142,
+        "weight": 1.094026,
+        "weighted_gradient_norm": 3.1481863782918
+      },
+      "id": {
+        "loss": 0.9797503352165222,
+        "weight": 3.3,
+        "weighted_gradient_norm": 6.373961194983236
+      },
+      "expression": {
+        "loss": 0.14380186796188354,
+        "weight": 11.445880889892578,
+        "weighted_gradient_norm": 1.2747921050853406
+      },
+      "self": {
+        "loss": 0.7454472780227661,
+        "weight": 5.0,
+        "weighted_gradient_norm": 3.2110100883560615
+      },
+      "dino": {
+        "loss": 0.06501343846321106,
+        "weight": 2.25,
+        "weighted_gradient_norm": 0.2904347678446691
+      }
+    },
+    "dino_historical_scalar": 0.06501343846321106,
+    "dino_output_norms": [
+      0.003005262019934549,
+      0.0026784135224120096
+    ],
+    "relative_sum_error": 5.102503763410792e-07,
+    "relative_ablation_error": 2.2533765764601668e-05,
+    "total_gradient_norm": 12.027946193049832,
+    "frozen_parameters_with_grad": 0
+  }
+}

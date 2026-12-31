@@ -1,0 +1,187 @@
+{
+  "torch": "2.15.0+cu132",
+  "device": "NVIDIA RTX PRO 4000 Blackwell",
+  "threads": 2,
+  "pairs": 12,
+  "warmups_per_mode": 6,
+  "calendario": 200,
+  "optimizer_steps": 0,
+  "median_default_ms": 752.458133,
+  "median_serialized_ms": 736.522562,
+  "median_delta_ms": -7.728385500000002,
+  "rows": [
+    {
+      "serialized": false,
+      "ms": 754.531379,
+      "g_norm": 46.79905700683594,
+      "d_norm": 1.1035383939743042,
+      "pair": 0
+    },
+    {
+      "serialized": true,
+      "ms": 748.063731,
+      "g_norm": 39.15095901489258,
+      "d_norm": 1.12189781665802,
+      "pair": 0
+    },
+    {
+      "serialized": true,
+      "ms": 737.465765,
+      "g_norm": 39.49995422363281,
+      "d_norm": 1.0797170400619507,
+      "pair": 1
+    },
+    {
+      "serialized": false,
+      "ms": 741.494454,
+      "g_norm": 40.37480926513672,
+      "d_norm": 1.1092822551727295,
+      "pair": 1
+    },
+    {
+      "serialized": false,
+      "ms": 728.901112,
+      "g_norm": 56.254703521728516,
+      "d_norm": 1.1194825172424316,
+      "pair": 2
+    },
+    {
+      "serialized": true,
+      "ms": 721.383562,
+      "g_norm": 45.69443130493164,
+      "d_norm": 1.0970045328140259,
+      "pair": 2
+    },
+    {
+      "serialized": true,
+      "ms": 733.032553,
+      "g_norm": 51.199188232421875,
+      "d_norm": 1.1535648107528687,
+      "pair": 3
+    },
+    {
+      "serialized": false,
+      "ms": 752.145412,
+      "g_norm": 47.532798767089844,
+      "d_norm": 1.0907126665115356,
+      "pair": 3
+    },
+    {
+      "serialized": false,
+      "ms": 787.325045,
+      "g_norm": 40.14132308959961,
+      "d_norm": 1.1337674856185913,
+      "pair": 4
+    },
+    {
+      "serialized": true,
+      "ms": 769.810218,
+      "g_norm": 34.0672492980957,
+      "d_norm": 1.097320556640625,
+      "pair": 4
+    },
+    {
+      "serialized": true,
+      "ms": 761.640337,
+      "g_norm": 37.35628890991211,
+      "d_norm": 1.0895087718963623,
+      "pair": 5
+    },
+    {
+      "serialized": false,
+      "ms": 738.796438,
+      "g_norm": 52.64110565185547,
+      "d_norm": 1.1208420991897583,
+      "pair": 5
+    },
+    {
+      "serialized": false,
+      "ms": 739.347659,
+      "g_norm": 50.13386535644531,
+      "d_norm": 1.1184030771255493,
+      "pair": 6
+    },
+    {
+      "serialized": true,
+      "ms": 735.579359,
+      "g_norm": 51.64040756225586,
+      "d_norm": 1.1299506425857544,
+      "pair": 6
+    },
+    {
+      "serialized": true,
+      "ms": 744.831633,
+      "g_norm": 45.04273986816406,
+      "d_norm": 1.1294450759887695,
+      "pair": 7
+    },
+    {
+      "serialized": false,
+      "ms": 752.770854,
+      "g_norm": 44.13562774658203,
+      "d_norm": 1.1248406171798706,
+      "pair": 7
+    },
+    {
+      "serialized": false,
+      "ms": 764.603525,
+      "g_norm": 48.665218353271484,
+      "d_norm": 1.107568383216858,
+      "pair": 8
+    },
+    {
+      "serialized": true,
+      "ms": 735.182258,
+      "g_norm": 43.44196701049805,
+      "d_norm": 1.1333436965942383,
+      "pair": 8
+    },
+    {
+      "serialized": true,
+      "ms": 746.634618,
+      "g_norm": 43.39314270019531,
+      "d_norm": 1.1498967409133911,
+      "pair": 9
+    },
+    {
+      "serialized": false,
+      "ms": 755.424861,
+      "g_norm": 44.18893051147461,
+      "d_norm": 1.0650792121887207,
+      "pair": 9
+    },
+    {
+      "serialized": false,
+      "ms": 719.622037,
+      "g_norm": 49.21220779418945,
+      "d_norm": 1.126795768737793,
+      "pair": 10
+    },
+    {
+      "serialized": true,
+      "ms": 719.427237,
+      "g_norm": 41.92396545410156,
+      "d_norm": 1.1336843967437744,
+      "pair": 10
+    },
+    {
+      "serialized": true,
+      "ms": 731.811329,
+      "g_norm": 41.67460250854492,
+      "d_norm": 1.1280754804611206,
+      "pair": 11
+    },
+    {
+      "serialized": false,
+      "ms": 768.415365,
+      "g_norm": 45.21440505981445,
+      "d_norm": 1.0967024564743042,
+      "pair": 11
+    }
+  ],
+  "source_sha256": {
+    "benchmarks/serialized_autograd.py": "37a7536474f033a72dbf9370a1244bf08de47bd4360c34ed53b84caf22cab446",
+    "p0/trainer.py": "bed03d61007bda075844cf5487738f5cfade337182d5ae842af6cdaa52daac4a",
+    "p0/runtime_p0.py": "46c948e5c6f2cd4898e046cea7c5bfae41ad5c14f742d03de5cc55872e0ab68a"
+  }
+}

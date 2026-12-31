@@ -1,0 +1,7232 @@
+{
+  "schema": 1,
+  "summary": {
+    "source": {
+      "missing": 32,
+      "equal": 41,
+      "different": 5
+    },
+    "packages": {
+      "equal": 17,
+      "pod_only": 183,
+      "local_only": 42,
+      "different": 36
+    }
+  },
+  "python": {
+    "local": "3.14.4",
+    "pod": "3.12.3"
+  },
+  "packages": {
+    "absl-py": {
+      "local": "2.5.1",
+      "pod": "2.5.1",
+      "state": "equal"
+    },
+    "aiofiles": {
+      "local": null,
+      "pod": "24.1.0",
+      "state": "pod_only"
+    },
+    "albucore": {
+      "local": null,
+      "pod": "0.0.24",
+      "state": "pod_only"
+    },
+    "albumentations": {
+      "local": null,
+      "pod": "2.0.8",
+      "state": "pod_only"
+    },
+    "annotated-doc": {
+      "local": null,
+      "pod": "0.0.7",
+      "state": "pod_only"
+    },
+    "annotated-types": {
+      "local": null,
+      "pod": "0.9.0",
+      "state": "pod_only"
+    },
+    "anyio": {
+      "local": null,
+      "pod": "4.16.0",
+      "state": "pod_only"
+    },
+    "aptdaemon": {
+      "local": "2.0.2",
+      "pod": null,
+      "state": "local_only"
+    },
+    "argon2-cffi": {
+      "local": null,
+      "pod": "25.1.0",
+      "state": "pod_only"
+    },
+    "argon2-cffi-bindings": {
+      "local": null,
+      "pod": "26.2.0",
+      "state": "pod_only"
+    },
+    "arrow": {
+      "local": null,
+      "pod": "1.4.0",
+      "state": "pod_only"
+    },
+    "asttokens": {
+      "local": null,
+      "pod": "3.0.2",
+      "state": "pod_only"
+    },
+    "async-lru": {
+      "local": null,
+      "pod": "2.5.0",
+      "state": "pod_only"
+    },
+    "attrs": {
+      "local": "25.4.0",
+      "pod": "26.1.0",
+      "state": "different"
+    },
+    "autocommand": {
+      "local": "2.2.2",
+      "pod": null,
+      "state": "local_only"
+    },
+    "babel": {
+      "local": "2.17.0",
+      "pod": "2.19.0",
+      "state": "different"
+    },
+    "bcc": {
+      "local": "0.35.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "bcrypt": {
+      "local": "5.0.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "beautifulsoup4": {
+      "local": null,
+      "pod": "4.15.0",
+      "state": "pod_only"
+    },
+    "blinker": {
+      "local": "1.9.0",
+      "pod": "1.7.0",
+      "state": "different"
+    },
+    "brlapi": {
+      "local": "0.8.6",
+      "pod": null,
+      "state": "local_only"
+    },
+    "brotli": {
+      "local": null,
+      "pod": "1.2.1",
+      "state": "pod_only"
+    },
+    "certifi": {
+      "local": "2026.1.4",
+      "pod": "2026.10.19",
+      "state": "different"
+    },
+    "cffi": {
+      "local": null,
+      "pod": "2.1.1",
+      "state": "pod_only"
+    },
+    "chardet": {
+      "local": "5.2.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "charset-normalizer": {
+      "local": null,
+      "pod": "3.5.3",
+      "state": "pod_only"
+    },
+    "click": {
+      "local": "8.1.8",
+      "pod": "8.5.1",
+      "state": "different"
+    },
+    "cloudpickle": {
+      "local": null,
+      "pod": "3.1.3",
+      "state": "pod_only"
+    },
+    "comm": {
+      "local": null,
+      "pod": "0.2.3",
+      "state": "pod_only"
+    },
+    "command-not-found": {
+      "local": "0.3",
+      "pod": null,
+      "state": "local_only"
+    },
+    "configobj": {
+      "local": "5.0.9",
+      "pod": null,
+      "state": "local_only"
+    },
+    "contourpy": {
+      "local": null,
+      "pod": "1.4.0",
+      "state": "pod_only"
+    },
+    "cryptography": {
+      "local": "46.0.5",
+      "pod": "41.0.7",
+      "state": "different"
+    },
+    "cuda-bindings": {
+      "local": null,
+      "pod": "13.5.1",
+      "state": "pod_only"
+    },
+    "cuda-pathfinder": {
+      "local": null,
+      "pod": "1.10.0",
+      "state": "pod_only"
+    },
+    "cuda-toolkit": {
+      "local": null,
+      "pod": "13.2.2",
+      "state": "pod_only"
+    },
+    "cupshelpers": {
+      "local": "1.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "cycler": {
+      "local": null,
+      "pod": "0.12.1",
+      "state": "pod_only"
+    },
+    "cython": {
+      "local": null,
+      "pod": "3.3.2",
+      "state": "pod_only"
+    },
+    "dasbus": {
+      "local": "1.7",
+      "pod": null,
+      "state": "local_only"
+    },
+    "dbus-python": {
+      "local": "1.4.0",
+      "pod": "1.3.2",
+      "state": "different"
+    },
+    "debugpy": {
+      "local": null,
+      "pod": "1.8.23",
+      "state": "pod_only"
+    },
+    "defer": {
+      "local": "1.0.6",
+      "pod": null,
+      "state": "local_only"
+    },
+    "defusedxml": {
+      "local": null,
+      "pod": "0.7.1",
+      "state": "pod_only"
+    },
+    "distlib": {
+      "local": null,
+      "pod": "0.4.5",
+      "state": "pod_only"
+    },
+    "distro": {
+      "local": "1.9.0",
+      "pod": "1.9.0",
+      "state": "equal"
+    },
+    "distro-info": {
+      "local": "1.15+ubuntu0.1",
+      "pod": null,
+      "state": "local_only"
+    },
+    "easydict": {
+      "local": null,
+      "pod": "1.15",
+      "state": "pod_only"
+    },
+    "executing": {
+      "local": null,
+      "pod": "2.3.0",
+      "state": "pod_only"
+    },
+    "fastapi": {
+      "local": null,
+      "pod": "0.163.2",
+      "state": "pod_only"
+    },
+    "fastjsonschema": {
+      "local": null,
+      "pod": "2.22.3",
+      "state": "pod_only"
+    },
+    "ffmpy": {
+      "local": null,
+      "pod": "1.0.0",
+      "state": "pod_only"
+    },
+    "filelock": {
+      "local": null,
+      "pod": "4.2.1",
+      "state": "pod_only"
+    },
+    "flatbuffers": {
+      "local": null,
+      "pod": "25.12.19",
+      "state": "pod_only"
+    },
+    "fonttools": {
+      "local": null,
+      "pod": "4.69.1",
+      "state": "pod_only"
+    },
+    "fqdn": {
+      "local": null,
+      "pod": "1.6.0",
+      "state": "pod_only"
+    },
+    "fsspec": {
+      "local": null,
+      "pod": "2026.9.0",
+      "state": "pod_only"
+    },
+    "gradio": {
+      "local": null,
+      "pod": "5.50.0",
+      "state": "pod_only"
+    },
+    "gradio-client": {
+      "local": null,
+      "pod": "1.14.0",
+      "state": "pod_only"
+    },
+    "gradio-rangeslider": {
+      "local": null,
+      "pod": "0.0.8",
+      "state": "pod_only"
+    },
+    "groovy": {
+      "local": null,
+      "pod": "0.1.2",
+      "state": "pod_only"
+    },
+    "grpcio": {
+      "local": "1.86.1",
+      "pod": "1.86.1",
+      "state": "equal"
+    },
+    "h11": {
+      "local": null,
+      "pod": "0.16.0",
+      "state": "pod_only"
+    },
+    "hf-transfer": {
+      "local": null,
+      "pod": "0.1.9",
+      "state": "pod_only"
+    },
+    "hf-xet": {
+      "local": null,
+      "pod": "1.8.2",
+      "state": "pod_only"
+    },
+    "httpcore": {
+      "local": null,
+      "pod": "1.0.9",
+      "state": "pod_only"
+    },
+    "httpcore2": {
+      "local": null,
+      "pod": "2.18.4",
+      "state": "pod_only"
+    },
+    "httplib2": {
+      "local": "0.22.0",
+      "pod": "0.20.4",
+      "state": "different"
+    },
+    "httpx": {
+      "local": null,
+      "pod": "0.29.0",
+      "state": "pod_only"
+    },
+    "httpx2": {
+      "local": null,
+      "pod": "2.18.4",
+      "state": "pod_only"
+    },
+    "huggingface-hub": {
+      "local": null,
+      "pod": "2.9.0",
+      "state": "pod_only"
+    },
+    "idna": {
+      "local": "3.11",
+      "pod": "3.22",
+      "state": "different"
+    },
+    "imageio": {
+      "local": null,
+      "pod": "2.39.0",
+      "state": "pod_only"
+    },
+    "inflect": {
+      "local": "7.5.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "iniconfig": {
+      "local": null,
+      "pod": "2.3.1",
+      "state": "pod_only"
+    },
+    "insightface": {
+      "local": null,
+      "pod": "0.7.3",
+      "state": "pod_only"
+    },
+    "ipykernel": {
+      "local": null,
+      "pod": "7.4.0",
+      "state": "pod_only"
+    },
+    "ipython": {
+      "local": null,
+      "pod": "9.19.1",
+      "state": "pod_only"
+    },
+    "ipython-pygments-lexers": {
+      "local": null,
+      "pod": "1.2.0",
+      "state": "pod_only"
+    },
+    "ipywidgets": {
+      "local": null,
+      "pod": "8.1.8",
+      "state": "pod_only"
+    },
+    "isoduration": {
+      "local": null,
+      "pod": "20.11.0",
+      "state": "pod_only"
+    },
+    "jaraco-context": {
+      "local": "6.0.1",
+      "pod": "6.1.0",
+      "state": "different"
+    },
+    "jaraco-functools": {
+      "local": "4.1.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "jaraco-text": {
+      "local": "4.0.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "jedi": {
+      "local": null,
+      "pod": "0.20.2",
+      "state": "pod_only"
+    },
+    "jinja2": {
+      "local": "3.1.6",
+      "pod": "3.1.6",
+      "state": "equal"
+    },
+    "joblib": {
+      "local": null,
+      "pod": "1.6.0",
+      "state": "pod_only"
+    },
+    "json5": {
+      "local": null,
+      "pod": "0.17.3",
+      "state": "pod_only"
+    },
+    "jsonpatch": {
+      "local": "1.32",
+      "pod": null,
+      "state": "local_only"
+    },
+    "jsonpointer": {
+      "local": "2.4",
+      "pod": "3.12",
+      "state": "different"
+    },
+    "jsonschema": {
+      "local": "4.19.2",
+      "pod": "4.26.0",
+      "state": "different"
+    },
+    "jsonschema-specifications": {
+      "local": "2023.12.1",
+      "pod": "2025.9.1",
+      "state": "different"
+    },
+    "jupyter-archive": {
+      "local": null,
+      "pod": "3.4.0",
+      "state": "pod_only"
+    },
+    "jupyter-builder": {
+      "local": null,
+      "pod": "1.4.0",
+      "state": "pod_only"
+    },
+    "jupyter-client": {
+      "local": null,
+      "pod": "8.10.0",
+      "state": "pod_only"
+    },
+    "jupyter-core": {
+      "local": null,
+      "pod": "5.9.1",
+      "state": "pod_only"
+    },
+    "jupyter-events": {
+      "local": null,
+      "pod": "0.12.1",
+      "state": "pod_only"
+    },
+    "jupyter-lsp": {
+      "local": null,
+      "pod": "2.3.1",
+      "state": "pod_only"
+    },
+    "jupyter-server": {
+      "local": null,
+      "pod": "2.21.3",
+      "state": "pod_only"
+    },
+    "jupyter-server-terminals": {
+      "local": null,
+      "pod": "0.5.4",
+      "state": "pod_only"
+    },
+    "jupyterlab": {
+      "local": null,
+      "pod": "4.6.4",
+      "state": "pod_only"
+    },
+    "jupyterlab-pygments": {
+      "local": null,
+      "pod": "0.3.0",
+      "state": "pod_only"
+    },
+    "jupyterlab-server": {
+      "local": null,
+      "pod": "2.29.0",
+      "state": "pod_only"
+    },
+    "jupyterlab-widgets": {
+      "local": null,
+      "pod": "3.0.17",
+      "state": "pod_only"
+    },
+    "kernels": {
+      "local": null,
+      "pod": "0.19.3",
+      "state": "pod_only"
+    },
+    "kiwisolver": {
+      "local": null,
+      "pod": "1.5.1",
+      "state": "pod_only"
+    },
+    "language-selector": {
+      "local": "0.1",
+      "pod": null,
+      "state": "local_only"
+    },
+    "lark": {
+      "local": null,
+      "pod": "1.3.1",
+      "state": "pod_only"
+    },
+    "launchpadlib": {
+      "local": "2.1.0",
+      "pod": "1.11.0",
+      "state": "different"
+    },
+    "lazr-restfulclient": {
+      "local": "0.14.6",
+      "pod": "0.14.6",
+      "state": "equal"
+    },
+    "lazr-uri": {
+      "local": "1.0.6",
+      "pod": "1.0.6",
+      "state": "equal"
+    },
+    "lazy-loader": {
+      "local": null,
+      "pod": "0.6",
+      "state": "pod_only"
+    },
+    "libpass": {
+      "local": "1.9.3",
+      "pod": null,
+      "state": "local_only"
+    },
+    "linkify-it-py": {
+      "local": "2.0.3",
+      "pod": null,
+      "state": "local_only"
+    },
+    "louis": {
+      "local": "3.36.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "mako": {
+      "local": "1.3.10.dev0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "markdown": {
+      "local": "3.11.5",
+      "pod": "3.11.5",
+      "state": "equal"
+    },
+    "markdown-it-py": {
+      "local": "3.0.0",
+      "pod": "4.4.0",
+      "state": "different"
+    },
+    "markupsafe": {
+      "local": "3.0.4",
+      "pod": "3.0.4",
+      "state": "equal"
+    },
+    "matplotlib": {
+      "local": null,
+      "pod": "3.11.2",
+      "state": "pod_only"
+    },
+    "matplotlib-inline": {
+      "local": null,
+      "pod": "0.2.2",
+      "state": "pod_only"
+    },
+    "mdurl": {
+      "local": "0.1.2",
+      "pod": "0.1.2",
+      "state": "equal"
+    },
+    "mediapipe": {
+      "local": null,
+      "pod": "1.5.0",
+      "state": "pod_only"
+    },
+    "mistune": {
+      "local": null,
+      "pod": "3.4.0",
+      "state": "pod_only"
+    },
+    "ml-dtypes": {
+      "local": null,
+      "pod": "0.7.0",
+      "state": "pod_only"
+    },
+    "more-itertools": {
+      "local": "10.8.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "mpmath": {
+      "local": null,
+      "pod": "1.3.0",
+      "state": "pod_only"
+    },
+    "narwhals": {
+      "local": null,
+      "pod": "2.31.0",
+      "state": "pod_only"
+    },
+    "nbclient": {
+      "local": null,
+      "pod": "0.11.0",
+      "state": "pod_only"
+    },
+    "nbconvert": {
+      "local": null,
+      "pod": "7.18.0",
+      "state": "pod_only"
+    },
+    "nbformat": {
+      "local": null,
+      "pod": "5.11.1",
+      "state": "pod_only"
+    },
+    "nest-asyncio2": {
+      "local": null,
+      "pod": "1.7.4",
+      "state": "pod_only"
+    },
+    "netaddr": {
+      "local": "1.3.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "networkx": {
+      "local": null,
+      "pod": "3.7",
+      "state": "pod_only"
+    },
+    "nixl": {
+      "local": null,
+      "pod": "1.5.2",
+      "state": "pod_only"
+    },
+    "nixl-cu13": {
+      "local": null,
+      "pod": "1.5.2",
+      "state": "pod_only"
+    },
+    "nodeenv": {
+      "local": null,
+      "pod": "1.12.0",
+      "state": "pod_only"
+    },
+    "notebook": {
+      "local": null,
+      "pod": "7.6.3",
+      "state": "pod_only"
+    },
+    "notebook-shim": {
+      "local": null,
+      "pod": "0.2.4",
+      "state": "pod_only"
+    },
+    "numpy": {
+      "local": "1.26.4",
+      "pod": "2.5.5",
+      "state": "different"
+    },
+    "nvidia-cublas": {
+      "local": null,
+      "pod": "13.4.1.3",
+      "state": "pod_only"
+    },
+    "nvidia-cuda-cccl": {
+      "local": null,
+      "pod": "13.3.5.0.6",
+      "state": "pod_only"
+    },
+    "nvidia-cuda-cupti": {
+      "local": null,
+      "pod": "13.2.86",
+      "state": "pod_only"
+    },
+    "nvidia-cuda-nvrtc": {
+      "local": null,
+      "pod": "13.2.86",
+      "state": "pod_only"
+    },
+    "nvidia-cuda-runtime": {
+      "local": null,
+      "pod": "13.2.86",
+      "state": "pod_only"
+    },
+    "nvidia-cudnn-cu13": {
+      "local": null,
+      "pod": "9.26.0.51",
+      "state": "pod_only"
+    },
+    "nvidia-cufft": {
+      "local": null,
+      "pod": "12.2.0.57",
+      "state": "pod_only"
+    },
+    "nvidia-cufile": {
+      "local": null,
+      "pod": "1.17.1.22",
+      "state": "pod_only"
+    },
+    "nvidia-cusolver": {
+      "local": null,
+      "pod": "12.2.0.11",
+      "state": "pod_only"
+    },
+    "nvidia-cusparse": {
+      "local": null,
+      "pod": "12.7.10.12",
+      "state": "pod_only"
+    },
+    "nvidia-cusparselt-cu13": {
+      "local": null,
+      "pod": "0.8.1",
+      "state": "pod_only"
+    },
+    "nvidia-nccl-cu13": {
+      "local": null,
+      "pod": "2.30.7",
+      "state": "pod_only"
+    },
+    "nvidia-nvjitlink": {
+      "local": null,
+      "pod": "13.5.79",
+      "state": "pod_only"
+    },
+    "nvidia-nvshmem-cu13": {
+      "local": null,
+      "pod": "3.7.2",
+      "state": "pod_only"
+    },
+    "nvidia-nvtx": {
+      "local": null,
+      "pod": "13.2.86",
+      "state": "pod_only"
+    },
+    "oauthlib": {
+      "local": "3.3.1",
+      "pod": "3.2.2",
+      "state": "different"
+    },
+    "olefile": {
+      "local": "0.47",
+      "pod": null,
+      "state": "local_only"
+    },
+    "omegaconf": {
+      "local": null,
+      "pod": "2.4.0",
+      "state": "pod_only"
+    },
+    "onnx": {
+      "local": null,
+      "pod": "1.23.2",
+      "state": "pod_only"
+    },
+    "onnxruntime-gpu": {
+      "local": null,
+      "pod": "1.32.0",
+      "state": "pod_only"
+    },
+    "opencv-contrib-python": {
+      "local": null,
+      "pod": "5.1.0.95",
+      "state": "pod_only"
+    },
+    "opencv-python-headless": {
+      "local": "4.11.0.86",
+      "pod": "5.1.0.95",
+      "state": "different"
+    },
+    "opentelemetry-api": {
+      "local": null,
+      "pod": "1.46.2",
+      "state": "pod_only"
+    },
+    "orjson": {
+      "local": null,
+      "pod": "3.13.0",
+      "state": "pod_only"
+    },
+    "packaging": {
+      "local": "26.4",
+      "pod": "26.4",
+      "state": "equal"
+    },
+    "pandas": {
+      "local": null,
+      "pod": "2.3.3",
+      "state": "pod_only"
+    },
+    "pandocfilters": {
+      "local": null,
+      "pod": "1.5.1",
+      "state": "pod_only"
+    },
+    "parso": {
+      "local": null,
+      "pod": "0.8.8",
+      "state": "pod_only"
+    },
+    "pexpect": {
+      "local": "4.9.0",
+      "pod": "4.9.0",
+      "state": "equal"
+    },
+    "pillow": {
+      "local": "12.1.1",
+      "pod": "11.3.0",
+      "state": "different"
+    },
+    "pip": {
+      "local": "25.1.1",
+      "pod": "24.0",
+      "state": "different"
+    },
+    "platformdirs": {
+      "local": null,
+      "pod": "4.16.0",
+      "state": "pod_only"
+    },
+    "pluggy": {
+      "local": null,
+      "pod": "1.7.0",
+      "state": "pod_only"
+    },
+    "prettytable": {
+      "local": null,
+      "pod": "3.19.0",
+      "state": "pod_only"
+    },
+    "prometheus-client": {
+      "local": null,
+      "pod": "0.27.0",
+      "state": "pod_only"
+    },
+    "prompt-toolkit": {
+      "local": null,
+      "pod": "3.0.53",
+      "state": "pod_only"
+    },
+    "protobuf": {
+      "local": "7.37.1",
+      "pod": "7.37.1",
+      "state": "equal"
+    },
+    "psutil": {
+      "local": "7.1.0",
+      "pod": "7.2.2",
+      "state": "different"
+    },
+    "ptyprocess": {
+      "local": "0.7.0",
+      "pod": "0.7.0",
+      "state": "equal"
+    },
+    "pure-eval": {
+      "local": null,
+      "pod": "0.2.4",
+      "state": "pod_only"
+    },
+    "pycairo": {
+      "local": "1.27.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "pycparser": {
+      "local": null,
+      "pod": "3.12",
+      "state": "pod_only"
+    },
+    "pycups": {
+      "local": "2.0.4",
+      "pod": null,
+      "state": "local_only"
+    },
+    "pydantic": {
+      "local": null,
+      "pod": "2.12.3",
+      "state": "pod_only"
+    },
+    "pydantic-core": {
+      "local": null,
+      "pod": "2.41.4",
+      "state": "pod_only"
+    },
+    "pydub": {
+      "local": null,
+      "pod": "0.25.1",
+      "state": "pod_only"
+    },
+    "pygments": {
+      "local": "2.19.2",
+      "pod": "2.21.0",
+      "state": "different"
+    },
+    "pygobject": {
+      "local": "3.56.2",
+      "pod": "3.48.2",
+      "state": "different"
+    },
+    "pyjwt": {
+      "local": "2.10.1",
+      "pod": "2.7.0",
+      "state": "different"
+    },
+    "pyparsing": {
+      "local": "3.3.2",
+      "pod": "3.1.1",
+      "state": "different"
+    },
+    "pyright": {
+      "local": null,
+      "pod": "1.1.414",
+      "state": "pod_only"
+    },
+    "pyserial": {
+      "local": "3.5",
+      "pod": null,
+      "state": "local_only"
+    },
+    "pytest": {
+      "local": null,
+      "pod": "9.2.0",
+      "state": "pod_only"
+    },
+    "python-apt": {
+      "local": "3.1.0+ubuntu1.1",
+      "pod": "2.7.7+ubuntu5.3",
+      "state": "different"
+    },
+    "python-dateutil": {
+      "local": null,
+      "pod": "4.0.0",
+      "state": "pod_only"
+    },
+    "python-debian": {
+      "local": "1.0.1+ubuntu2",
+      "pod": null,
+      "state": "local_only"
+    },
+    "python-discovery": {
+      "local": null,
+      "pod": "1.9.15",
+      "state": "pod_only"
+    },
+    "python-json-logger": {
+      "local": null,
+      "pod": "4.2.0",
+      "state": "pod_only"
+    },
+    "python-multipart": {
+      "local": null,
+      "pod": "0.0.37",
+      "state": "pod_only"
+    },
+    "pytz": {
+      "local": null,
+      "pod": "2026.6",
+      "state": "pod_only"
+    },
+    "pyxdg": {
+      "local": "0.28",
+      "pod": null,
+      "state": "local_only"
+    },
+    "pyyaml": {
+      "local": "6.0.3",
+      "pod": "6.0.5",
+      "state": "different"
+    },
+    "pyzmq": {
+      "local": null,
+      "pod": "27.3.0",
+      "state": "pod_only"
+    },
+    "qrcode": {
+      "local": "8.2",
+      "pod": null,
+      "state": "local_only"
+    },
+    "referencing": {
+      "local": "0.36.2",
+      "pod": "0.37.0",
+      "state": "different"
+    },
+    "regex": {
+      "local": null,
+      "pod": "2026.12.32",
+      "state": "pod_only"
+    },
+    "requests": {
+      "local": "2.32.5",
+      "pod": "2.34.2",
+      "state": "different"
+    },
+    "rfc3339-validator": {
+      "local": null,
+      "pod": "0.1.4",
+      "state": "pod_only"
+    },
+    "rfc3986-validator": {
+      "local": null,
+      "pod": "0.1.1",
+      "state": "pod_only"
+    },
+    "rfc3987-syntax": {
+      "local": null,
+      "pod": "1.1.0",
+      "state": "pod_only"
+    },
+    "rich": {
+      "local": "13.9.4",
+      "pod": "15.0.0",
+      "state": "different"
+    },
+    "rpds-py": {
+      "local": "0.27.1",
+      "pod": "2026.9.1",
+      "state": "different"
+    },
+    "rpe-index": {
+      "local": null,
+      "pod": "1.2.0",
+      "state": "pod_only"
+    },
+    "ruff": {
+      "local": null,
+      "pod": "0.17.8",
+      "state": "pod_only"
+    },
+    "safehttpx": {
+      "local": null,
+      "pod": "0.1.9",
+      "state": "pod_only"
+    },
+    "safetensors": {
+      "local": null,
+      "pod": "0.8.0",
+      "state": "pod_only"
+    },
+    "scikit-image": {
+      "local": null,
+      "pod": "0.26.0",
+      "state": "pod_only"
+    },
+    "scikit-learn": {
+      "local": null,
+      "pod": "1.10.0",
+      "state": "pod_only"
+    },
+    "scipy": {
+      "local": null,
+      "pod": "1.18.1",
+      "state": "pod_only"
+    },
+    "semantic-version": {
+      "local": null,
+      "pod": "2.10.0",
+      "state": "pod_only"
+    },
+    "send2trash": {
+      "local": null,
+      "pod": "2.2.0",
+      "state": "pod_only"
+    },
+    "setproctitle": {
+      "local": "1.3.7",
+      "pod": null,
+      "state": "local_only"
+    },
+    "setuptools": {
+      "local": "68.2.2",
+      "pod": "81.0.0",
+      "state": "different"
+    },
+    "shellingham": {
+      "local": null,
+      "pod": "1.5.4",
+      "state": "pod_only"
+    },
+    "simsimd": {
+      "local": null,
+      "pod": "6.5.16",
+      "state": "pod_only"
+    },
+    "six": {
+      "local": "1.17.0",
+      "pod": "1.16.0",
+      "state": "different"
+    },
+    "sounddevice": {
+      "local": null,
+      "pod": "0.5.6",
+      "state": "pod_only"
+    },
+    "soupsieve": {
+      "local": null,
+      "pod": "4.1.6",
+      "state": "pod_only"
+    },
+    "stack-data": {
+      "local": null,
+      "pod": "0.6.3",
+      "state": "pod_only"
+    },
+    "starlette": {
+      "local": null,
+      "pod": "0.52.1",
+      "state": "pod_only"
+    },
+    "stringzilla": {
+      "local": null,
+      "pod": "5.3.2",
+      "state": "pod_only"
+    },
+    "sympy": {
+      "local": null,
+      "pod": "1.14.0",
+      "state": "pod_only"
+    },
+    "systemd-python": {
+      "local": "235",
+      "pod": null,
+      "state": "local_only"
+    },
+    "tensorboard": {
+      "local": "2.16.2",
+      "pod": "2.22.0",
+      "state": "different"
+    },
+    "tensorboard-data-server": {
+      "local": "0.7.2",
+      "pod": "0.7.2",
+      "state": "equal"
+    },
+    "terminado": {
+      "local": null,
+      "pod": "0.19.0",
+      "state": "pod_only"
+    },
+    "threadpoolctl": {
+      "local": null,
+      "pod": "3.8.0",
+      "state": "pod_only"
+    },
+    "tifffile": {
+      "local": null,
+      "pod": "2026.12.12",
+      "state": "pod_only"
+    },
+    "timm": {
+      "local": null,
+      "pod": "1.0.32",
+      "state": "pod_only"
+    },
+    "tokenizers": {
+      "local": null,
+      "pod": "0.23.3",
+      "state": "pod_only"
+    },
+    "tomlkit": {
+      "local": null,
+      "pod": "0.13.3",
+      "state": "pod_only"
+    },
+    "torch": {
+      "local": null,
+      "pod": "2.15.0+cu132",
+      "state": "pod_only"
+    },
+    "torchaudio": {
+      "local": null,
+      "pod": "2.11.1+cu132",
+      "state": "pod_only"
+    },
+    "torchcodec": {
+      "local": null,
+      "pod": "0.17.0+cu132",
+      "state": "pod_only"
+    },
+    "torchvision": {
+      "local": null,
+      "pod": "0.29.2+cu132",
+      "state": "pod_only"
+    },
+    "tornado": {
+      "local": null,
+      "pod": "6.5.10",
+      "state": "pod_only"
+    },
+    "tqdm": {
+      "local": null,
+      "pod": "4.70.1",
+      "state": "pod_only"
+    },
+    "traitlets": {
+      "local": null,
+      "pod": "5.16.1",
+      "state": "pod_only"
+    },
+    "transformers": {
+      "local": null,
+      "pod": "5.27.1",
+      "state": "pod_only"
+    },
+    "triton": {
+      "local": null,
+      "pod": "3.9.0",
+      "state": "pod_only"
+    },
+    "truststore": {
+      "local": null,
+      "pod": "0.10.5",
+      "state": "pod_only"
+    },
+    "turbohtml": {
+      "local": null,
+      "pod": "1.17.5",
+      "state": "pod_only"
+    },
+    "typeguard": {
+      "local": "4.4.4",
+      "pod": null,
+      "state": "local_only"
+    },
+    "typer": {
+      "local": null,
+      "pod": "0.34.0",
+      "state": "pod_only"
+    },
+    "typing-extensions": {
+      "local": "4.16.0",
+      "pod": "4.16.0",
+      "state": "equal"
+    },
+    "typing-inspection": {
+      "local": null,
+      "pod": "0.4.5",
+      "state": "pod_only"
+    },
+    "tzdata": {
+      "local": null,
+      "pod": "2026.6",
+      "state": "pod_only"
+    },
+    "ubuntu-drivers-common": {
+      "local": "0.0.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "ubuntu-pro-client": {
+      "local": "8001",
+      "pod": null,
+      "state": "local_only"
+    },
+    "uc-micro-py": {
+      "local": "1.0.3",
+      "pod": null,
+      "state": "local_only"
+    },
+    "ufw": {
+      "local": "0.36.2",
+      "pod": null,
+      "state": "local_only"
+    },
+    "unattended-upgrades": {
+      "local": "0.1",
+      "pod": null,
+      "state": "local_only"
+    },
+    "uri-template": {
+      "local": null,
+      "pod": "1.3.0",
+      "state": "pod_only"
+    },
+    "urllib3": {
+      "local": "2.6.3",
+      "pod": "2.8.1",
+      "state": "different"
+    },
+    "usb-creator": {
+      "local": "0.3.16",
+      "pod": null,
+      "state": "local_only"
+    },
+    "uvicorn": {
+      "local": null,
+      "pod": "0.58.0",
+      "state": "pod_only"
+    },
+    "virtualenv": {
+      "local": null,
+      "pod": "21.14.13",
+      "state": "pod_only"
+    },
+    "wadllib": {
+      "local": "2.0.0",
+      "pod": "1.3.6",
+      "state": "different"
+    },
+    "wcwidth": {
+      "local": null,
+      "pod": "0.9.6",
+      "state": "pod_only"
+    },
+    "webcolors": {
+      "local": null,
+      "pod": "25.10.0",
+      "state": "pod_only"
+    },
+    "websocket-client": {
+      "local": null,
+      "pod": "1.9.2",
+      "state": "pod_only"
+    },
+    "websockets": {
+      "local": null,
+      "pod": "15.0.1",
+      "state": "pod_only"
+    },
+    "werkzeug": {
+      "local": "3.1.9",
+      "pod": "3.1.9",
+      "state": "equal"
+    },
+    "wheel": {
+      "local": "0.48.0",
+      "pod": "0.48.0",
+      "state": "equal"
+    },
+    "widgetsnbextension": {
+      "local": null,
+      "pod": "4.0.16",
+      "state": "pod_only"
+    },
+    "xdg": {
+      "local": "5",
+      "pod": null,
+      "state": "local_only"
+    },
+    "xkit": {
+      "local": "0.0.0",
+      "pod": null,
+      "state": "local_only"
+    },
+    "zipp": {
+      "local": "3.23.0",
+      "pod": null,
+      "state": "local_only"
+    }
+  },
+  "loaded_by_benchmark": {
+    "torch": "2.15.0+cu132",
+    "numpy": "2.5.5",
+    "cv2": "5.1.0",
+    "PIL": "11.3.0",
+    "insightface": "0.7.3",
+    "mediapipe": "1.5.0",
+    "psutil": "7.2.2"
+  },
+  "modules": {
+    "dataset_tools/aligned_augmenter.py": {
+      "imports": [
+        {
+          "line": 7,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "random",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "shutil",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "tqdm",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 110,
+          "module": "rembg",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 111,
+          "module": "PIL",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 156,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "dataset_tools/augmenter.py": {
+      "imports": [
+        {
+          "line": 5,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "random",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "shutil",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "tqdm",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "PIL",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "albumentations",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 85,
+          "module": "rembg",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "dataset_tools/organizer.py": {
+      "imports": [
+        {
+          "line": 10,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "shutil",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "PIL",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "imagehash",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 246,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 137,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 149,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 238,
+          "module": "traceback",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "e4/architecture22.py": {
+      "imports": [
+        {
+          "line": 8,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e4/architecture22.py"
+      ]
+    },
+    "e4/benchmark22.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "statistics",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "architecture22",
+          "kind": "internal",
+          "candidates": [
+            "e4/architecture22.py"
+          ]
+        },
+        {
+          "line": 10,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 11,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        },
+        {
+          "line": 13,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "train_e4",
+          "kind": "internal",
+          "candidates": [
+            "e4/train_e4.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e4/benchmark22.py"
+      ]
+    },
+    "e4/c2_experiment.py": {
+      "imports": [
+        {
+          "line": 10,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 20,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 21,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 22,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 23,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e4/c2_experiment.py"
+      ]
+    },
+    "e4/evaluate.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 10,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        },
+        {
+          "line": 11,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e4/evaluate.py"
+      ]
+    },
+    "e4/expressions.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 57,
+          "module": "train_hybrid",
+          "kind": "internal",
+          "candidates": [
+            "model/train_hybrid.py",
+            "model3/train_hybrid.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e4/expressions.py"
+      ]
+    },
+    "e4/test_scale.py": {
+      "imports": [
+        {
+          "line": 1,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "architecture22",
+          "kind": "internal",
+          "candidates": [
+            "e4/architecture22.py"
+          ]
+        },
+        {
+          "line": 20,
+          "module": "architecture22",
+          "kind": "internal",
+          "candidates": [
+            "e4/architecture22.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e4/test_scale.py"
+      ]
+    },
+    "e4/test_unseen.py": {
+      "imports": [
+        {
+          "line": 1,
+          "module": "pytest",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "unseen",
+          "kind": "internal",
+          "candidates": [
+            "e4/unseen.py"
+          ]
+        },
+        {
+          "line": 15,
+          "module": "unseen",
+          "kind": "internal",
+          "candidates": [
+            "e4/unseen.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e4/test_unseen.py"
+      ]
+    },
+    "e4/test_version.py": {
+      "imports": [
+        {
+          "line": 1,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        },
+        {
+          "line": 17,
+          "module": "tight",
+          "kind": "internal",
+          "candidates": [
+            "e4/tight.py"
+          ]
+        },
+        {
+          "line": 31,
+          "module": "train_e4",
+          "kind": "internal",
+          "candidates": [
+            "e4/train_e4.py"
+          ]
+        },
+        {
+          "line": 38,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 39,
+          "module": "train_e4",
+          "kind": "internal",
+          "candidates": [
+            "e4/train_e4.py"
+          ]
+        },
+        {
+          "line": 56,
+          "module": "evaluate",
+          "kind": "internal",
+          "candidates": [
+            "e4/evaluate.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e4/test_version.py"
+      ]
+    },
+    "e4/tight.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 11,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 12,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        },
+        {
+          "line": 13,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 14,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 15,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e4/tight.py"
+      ]
+    },
+    "e4/train_e4.py": {
+      "imports": [
+        {
+          "line": 8,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "copy",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "random",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "collections.abc",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "itertools",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 21,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 22,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 23,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 24,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 25,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 26,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 27,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 30,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 39,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 40,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 61,
+          "module": "models",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 62,
+          "module": "omegaconf",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 111,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e4/train_e4.py"
+      ]
+    },
+    "e4/unseen.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "math",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 11,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 12,
+          "module": "evaluate",
+          "kind": "internal",
+          "candidates": [
+            "e4/evaluate.py"
+          ]
+        },
+        {
+          "line": 13,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        },
+        {
+          "line": 14,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 15,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 17,
+          "module": "tight",
+          "kind": "internal",
+          "candidates": [
+            "e4/tight.py"
+          ]
+        },
+        {
+          "line": 18,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e4/unseen.py"
+      ]
+    },
+    "e5/evaluate_final.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "math",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 16,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        },
+        {
+          "line": 17,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 328,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e5/evaluate_final.py",
+        "vdetail01/e5/evaluate_final.py"
+      ]
+    },
+    "e5/prepare_all.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 14,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        },
+        {
+          "line": 15,
+          "module": "train_hybrid",
+          "kind": "internal",
+          "candidates": [
+            "model/train_hybrid.py",
+            "model3/train_hybrid.py"
+          ]
+        },
+        {
+          "line": 16,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e5/prepare_all.py"
+      ]
+    },
+    "e5/render_final.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "fractions",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 18,
+          "module": "architecture22",
+          "kind": "internal",
+          "candidates": [
+            "e4/architecture22.py"
+          ]
+        },
+        {
+          "line": 19,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 27,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 28,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 29,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 30,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "different",
+      "matching_pod_paths": [
+        "vdetail01/e5/render_final.py"
+      ]
+    },
+    "e5/review_sheet.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 10,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e5/review_sheet.py"
+      ]
+    },
+    "e5/test_detail.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "render_final",
+          "kind": "internal",
+          "candidates": [
+            "e5/render_final.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "e5/test_joint.py": {
+      "imports": [
+        {
+          "line": 1,
+          "module": "random",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 3,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "train_joint",
+          "kind": "internal",
+          "candidates": [
+            "e5/train_joint.py"
+          ]
+        },
+        {
+          "line": 15,
+          "module": "train_joint",
+          "kind": "internal",
+          "candidates": [
+            "e5/train_joint.py"
+          ]
+        },
+        {
+          "line": 29,
+          "module": "train_joint",
+          "kind": "internal",
+          "candidates": [
+            "e5/train_joint.py"
+          ]
+        },
+        {
+          "line": 44,
+          "module": "train_joint",
+          "kind": "internal",
+          "candidates": [
+            "e5/train_joint.py"
+          ]
+        },
+        {
+          "line": 52,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 53,
+          "module": "render_final",
+          "kind": "internal",
+          "candidates": [
+            "e5/render_final.py"
+          ]
+        },
+        {
+          "line": 66,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 68,
+          "module": "render_final",
+          "kind": "internal",
+          "candidates": [
+            "e5/render_final.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e5/test_joint.py",
+        "vdetail01/e5/test_joint.py"
+      ]
+    },
+    "e5/train_joint.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "copy",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "random",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "architecture22",
+          "kind": "internal",
+          "candidates": [
+            "e4/architecture22.py"
+          ]
+        },
+        {
+          "line": 22,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 23,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 24,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 25,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 26,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 27,
+          "module": "train_e4",
+          "kind": "internal",
+          "candidates": [
+            "e4/train_e4.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e5/train_joint.py"
+      ]
+    },
+    "e6/evaluate_refine.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "math",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 16,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        },
+        {
+          "line": 17,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 328,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e6/evaluate_refine.py"
+      ]
+    },
+    "e6/render_refine.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "fractions",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 18,
+          "module": "architecture22",
+          "kind": "internal",
+          "candidates": [
+            "e4/architecture22.py"
+          ]
+        },
+        {
+          "line": 19,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 27,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 28,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 29,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 30,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e6/render_refine.py"
+      ]
+    },
+    "e6/review_refine.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 10,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e6/review_refine.py"
+      ]
+    },
+    "e6/test_refine.py": {
+      "imports": [
+        {
+          "line": 1,
+          "module": "itertools",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 3,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "train_refine",
+          "kind": "internal",
+          "candidates": [
+            "e6/train_refine.py"
+          ]
+        },
+        {
+          "line": 23,
+          "module": "train_refine",
+          "kind": "internal",
+          "candidates": [
+            "e6/train_refine.py"
+          ]
+        },
+        {
+          "line": 32,
+          "module": "train_refine",
+          "kind": "internal",
+          "candidates": [
+            "e6/train_refine.py"
+          ]
+        },
+        {
+          "line": 50,
+          "module": "train_refine",
+          "kind": "internal",
+          "candidates": [
+            "e6/train_refine.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e6/test_refine.py"
+      ]
+    },
+    "e6/train_refine.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "copy",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "math",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "architecture22",
+          "kind": "internal",
+          "candidates": [
+            "e4/architecture22.py"
+          ]
+        },
+        {
+          "line": 22,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 23,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 24,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 25,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 26,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 27,
+          "module": "train_e4",
+          "kind": "internal",
+          "candidates": [
+            "e4/train_e4.py"
+          ]
+        },
+        {
+          "line": 40,
+          "module": "train_joint",
+          "kind": "internal",
+          "candidates": [
+            "e5/train_joint.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e6/train_refine.py"
+      ]
+    },
+    "e7/evaluate_fidelity.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "math",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 16,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        },
+        {
+          "line": 17,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 328,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e7/evaluate_fidelity.py"
+      ]
+    },
+    "e7/render_fidelity.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "fractions",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 18,
+          "module": "architecture22",
+          "kind": "internal",
+          "candidates": [
+            "e4/architecture22.py"
+          ]
+        },
+        {
+          "line": 19,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 27,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 28,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 29,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 30,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e7/render_fidelity.py"
+      ]
+    },
+    "e7/review_fidelity.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 10,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e7/review_fidelity.py"
+      ]
+    },
+    "e7/test_fidelity.py": {
+      "imports": [
+        {
+          "line": 1,
+          "module": "itertools",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 3,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "train_fidelity",
+          "kind": "internal",
+          "candidates": [
+            "e7/train_fidelity.py"
+          ]
+        },
+        {
+          "line": 26,
+          "module": "train_fidelity",
+          "kind": "internal",
+          "candidates": [
+            "e7/train_fidelity.py"
+          ]
+        },
+        {
+          "line": 38,
+          "module": "train_e4",
+          "kind": "internal",
+          "candidates": [
+            "e4/train_e4.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e7/test_fidelity.py"
+      ]
+    },
+    "e7/train_fidelity.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "copy",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "math",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "architecture22",
+          "kind": "internal",
+          "candidates": [
+            "e4/architecture22.py"
+          ]
+        },
+        {
+          "line": 22,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 23,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 24,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 25,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 26,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 27,
+          "module": "train_e4",
+          "kind": "internal",
+          "candidates": [
+            "e4/train_e4.py"
+          ]
+        },
+        {
+          "line": 41,
+          "module": "train_joint",
+          "kind": "internal",
+          "candidates": [
+            "e5/train_joint.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e7/train_fidelity.py"
+      ]
+    },
+    "e8/evaluate_forward.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "math",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 16,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        },
+        {
+          "line": 17,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 328,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e8/evaluate_forward.py"
+      ]
+    },
+    "e8/render_forward.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "fractions",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 18,
+          "module": "architecture22",
+          "kind": "internal",
+          "candidates": [
+            "e4/architecture22.py"
+          ]
+        },
+        {
+          "line": 19,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 27,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 28,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 29,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 30,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e8/render_forward.py"
+      ]
+    },
+    "e8/review_forward.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "c2_experiment",
+          "kind": "internal",
+          "candidates": [
+            "e4/c2_experiment.py",
+            "model4/c2_experiment.py"
+          ]
+        },
+        {
+          "line": 10,
+          "module": "expressions",
+          "kind": "internal",
+          "candidates": [
+            "e4/expressions.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e8/review_forward.py"
+      ]
+    },
+    "e8/test_forward.py": {
+      "imports": [
+        {
+          "line": 1,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "train_forward",
+          "kind": "internal",
+          "candidates": [
+            "e8/train_forward.py"
+          ]
+        },
+        {
+          "line": 17,
+          "module": "train_forward",
+          "kind": "internal",
+          "candidates": [
+            "e8/train_forward.py"
+          ]
+        },
+        {
+          "line": 26,
+          "module": "train_e4",
+          "kind": "internal",
+          "candidates": [
+            "e4/train_e4.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e8/test_forward.py"
+      ]
+    },
+    "e8/train_forward.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "copy",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "architecture22",
+          "kind": "internal",
+          "candidates": [
+            "e4/architecture22.py"
+          ]
+        },
+        {
+          "line": 21,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 22,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 23,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 24,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 25,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 26,
+          "module": "train_e4",
+          "kind": "internal",
+          "candidates": [
+            "e4/train_e4.py"
+          ]
+        },
+        {
+          "line": 44,
+          "module": "train_joint",
+          "kind": "internal",
+          "candidates": [
+            "e5/train_joint.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "e8/train_forward.py"
+      ]
+    },
+    "model/apply_hybrid_swap.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 14,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 83,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 84,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "different",
+      "matching_pod_paths": [
+        "model2/apply_hybrid_swap.py"
+      ]
+    },
+    "model/compare_checkpoints.py": {
+      "imports": [
+        {
+          "line": 2,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 3,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 8,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 10,
+          "module": "train_hybrid",
+          "kind": "internal",
+          "candidates": [
+            "model/train_hybrid.py",
+            "model3/train_hybrid.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": [
+        "model2/compare_checkpoints.py"
+      ]
+    },
+    "model/extract_swap_faces.py": {
+      "imports": [
+        {
+          "line": 7,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "model/extract_swap_faces.py"
+      ]
+    },
+    "model/faceswap_torch.py": {
+      "imports": [
+        {
+          "line": 14,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "torch.nn.functional",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 113,
+          "module": "insightface",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 114,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 115,
+          "module": "onnxruntime",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 124,
+          "module": "requests",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 133,
+          "module": "gfpgan",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "model/hybrid_faceswap.py": {
+      "imports": [
+        {
+          "line": 8,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "different",
+      "matching_pod_paths": [
+        "model2/hybrid_faceswap.py"
+      ]
+    },
+    "model/review_video.py": {
+      "imports": [
+        {
+          "line": 2,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 3,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": [
+        "model2/review_video.py"
+      ]
+    },
+    "model/test_hybrid.py": {
+      "imports": [
+        {
+          "line": 2,
+          "module": "unittest",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 5,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "train_hybrid",
+          "kind": "internal",
+          "candidates": [
+            "model/train_hybrid.py",
+            "model3/train_hybrid.py"
+          ]
+        },
+        {
+          "line": 8,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": [
+        "model2/test_hybrid.py"
+      ]
+    },
+    "model/test_review.py": {
+      "imports": [
+        {
+          "line": 1,
+          "module": "unittest",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 3,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 14,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 23,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": [
+        "model2/test_review.py",
+        "model3/test_review.py"
+      ]
+    },
+    "model/train.py": {
+      "imports": [
+        {
+          "line": 7,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "random",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "torch.utils.data",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "torchvision",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "faceswap_torch",
+          "kind": "internal",
+          "candidates": [
+            "model/faceswap_torch.py"
+          ]
+        },
+        {
+          "line": 15,
+          "module": "insightface",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "model/train_hybrid.py": {
+      "imports": [
+        {
+          "line": 8,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "random",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 20,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 21,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 22,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 23,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 24,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 27,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 54,
+          "module": "models",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 55,
+          "module": "omegaconf",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 82,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "different",
+      "matching_pod_paths": [
+        "model2/train_hybrid.py"
+      ]
+    },
+    "model/train_with_video.py": {
+      "imports": [
+        {
+          "line": 9,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "random",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "torch.utils.data",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "torchvision",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "PIL",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 88,
+          "module": "faceswap_torch",
+          "kind": "internal",
+          "candidates": [
+            "model/faceswap_torch.py"
+          ]
+        },
+        {
+          "line": 95,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 261,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "model3/apply_hybrid_swap.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 17,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 153,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 154,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "model3/apply_hybrid_swap.py"
+      ]
+    },
+    "model3/hybrid_faceswap.py": {
+      "imports": [
+        {
+          "line": 8,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "model3/hybrid_faceswap.py"
+      ]
+    },
+    "model3/prepare_control.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 11,
+          "module": "train_hybrid",
+          "kind": "internal",
+          "candidates": [
+            "model/train_hybrid.py",
+            "model3/train_hybrid.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "model3/prepare_control.py"
+      ]
+    },
+    "model3/review_video.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "hashlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "statistics",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 186,
+          "module": "facenet_pytorch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "model3/review_video.py"
+      ]
+    },
+    "model3/test_controlled.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "pytest",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 9,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 10,
+          "module": "train_hybrid",
+          "kind": "internal",
+          "candidates": [
+            "model/train_hybrid.py",
+            "model3/train_hybrid.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "model3/test_controlled.py"
+      ]
+    },
+    "model3/test_hybrid.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "unittest",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 9,
+          "module": "train_hybrid",
+          "kind": "internal",
+          "candidates": [
+            "model/train_hybrid.py",
+            "model3/train_hybrid.py"
+          ]
+        },
+        {
+          "line": 10,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "model3/test_hybrid.py"
+      ]
+    },
+    "model3/test_review.py": {
+      "imports": [
+        {
+          "line": 1,
+          "module": "unittest",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 3,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 14,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 23,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "model2/test_review.py",
+        "model3/test_review.py"
+      ]
+    },
+    "model3/train_hybrid.py": {
+      "imports": [
+        {
+          "line": 8,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "copy",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "random",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "collections.abc",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "itertools",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 21,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 22,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 23,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 24,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 25,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 26,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 27,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 30,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 32,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 41,
+          "module": "review_video",
+          "kind": "internal",
+          "candidates": [
+            "model/review_video.py",
+            "model3/review_video.py",
+            "scripts/review_video.py"
+          ]
+        },
+        {
+          "line": 62,
+          "module": "models",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 63,
+          "module": "omegaconf",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 112,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "model3/train_hybrid.py"
+      ]
+    },
+    "model4/c2_experiment.py": {
+      "imports": [
+        {
+          "line": 10,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 20,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 21,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 22,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 23,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "different",
+      "matching_pod_paths": [
+        "e4/c2_experiment.py"
+      ]
+    },
+    "model4/test_c2.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "equal",
+      "matching_pod_paths": [
+        "model4/test_c2.py",
+        "model4_paired/test_c2.py"
+      ]
+    },
+    "resultados/rwyek7agno1aai/c2/c2_experiment.py": {
+      "imports": [
+        {
+          "line": 9,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 20,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 24,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 25,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": [
+        "model4/c2_experiment.py"
+      ]
+    },
+    "resultados/rwyek7agno1aai/c2_pareado/c2_experiment.py": {
+      "imports": [
+        {
+          "line": 10,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "mediapipe",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 20,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 22,
+          "module": "apply_hybrid_swap",
+          "kind": "internal",
+          "candidates": [
+            "model/apply_hybrid_swap.py",
+            "model3/apply_hybrid_swap.py"
+          ]
+        },
+        {
+          "line": 23,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": [
+        "model4_paired/c2_experiment.py"
+      ]
+    },
+    "resultados/rwyek7agno1aai/c2_pareado/test_c2.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": [
+        "model4/test_c2.py",
+        "model4_paired/test_c2.py"
+      ]
+    },
+    "resultados/rwyek7agno1aai/v1/apply_hybrid_swap.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "insightface.utils.face_align",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": [
+        "model/apply_hybrid_swap.py"
+      ]
+    },
+    "resultados/rwyek7agno1aai/v1/hybrid_faceswap.py": {
+      "imports": [
+        {
+          "line": 8,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": [
+        "model/hybrid_faceswap.py"
+      ]
+    },
+    "resultados/rwyek7agno1aai/v1/train_hybrid.py": {
+      "imports": [
+        {
+          "line": 8,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "argparse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "random",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 20,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 21,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 22,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 23,
+          "module": "torch.nn",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 24,
+          "module": "torch.utils.data",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 25,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 29,
+          "module": "hybrid_faceswap",
+          "kind": "internal",
+          "candidates": [
+            "model/hybrid_faceswap.py",
+            "model3/hybrid_faceswap.py"
+          ]
+        },
+        {
+          "line": 54,
+          "module": "models",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 55,
+          "module": "omegaconf",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 79,
+          "module": "transformers",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": [
+        "model/train_hybrid.py"
+      ]
+    },
+    "runpod/cost_estimator.py": {
+      "imports": [],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "runpod/handler.py": {
+      "imports": [
+        {
+          "line": 9,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "runpod",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 50,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 52,
+          "module": "dataset_tools.augmenter",
+          "kind": "internal",
+          "candidates": [
+            "dataset_tools/augmenter.py"
+          ]
+        },
+        {
+          "line": 76,
+          "module": "video_pipeline.processor",
+          "kind": "internal",
+          "candidates": [
+            "video_pipeline/processor.py"
+          ]
+        },
+        {
+          "line": 81,
+          "module": "model.train",
+          "kind": "internal",
+          "candidates": [
+            "model/train.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "runpod/handler_full.py": {
+      "imports": [
+        {
+          "line": 22,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 23,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 24,
+          "module": "shutil",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 26,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 27,
+          "module": "runpod",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 28,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 67,
+          "module": "dataset_tools.organizer",
+          "kind": "internal",
+          "candidates": [
+            "dataset_tools/organizer.py"
+          ]
+        },
+        {
+          "line": 71,
+          "module": "dataset_tools.aligned_augmenter",
+          "kind": "internal",
+          "candidates": [
+            "dataset_tools/aligned_augmenter.py"
+          ]
+        },
+        {
+          "line": 87,
+          "module": "model.train_with_video",
+          "kind": "internal",
+          "candidates": [
+            "model/train_with_video.py"
+          ]
+        },
+        {
+          "line": 99,
+          "module": "video_pipeline.processor_aligned",
+          "kind": "internal",
+          "candidates": [
+            "video_pipeline/processor_aligned.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "runpod/runpod_faceswap.py": {
+      "imports": [
+        {
+          "line": 13,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 14,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "shutil",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "subprocess",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 17,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "threading",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 19,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 20,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "runpod/safe_io.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "ipaddress",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "socket",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "stat",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "tempfile",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "urllib.parse",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "zipfile",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "runpod/test_safe_io.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "__future__",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "socket",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "stat",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "tempfile",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "unittest",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "zipfile",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "unittest.mock",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "runpod.safe_io",
+          "kind": "internal",
+          "candidates": [
+            "runpod/safe_io.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "runpod/test_suspension.py": {
+      "imports": [
+        {
+          "line": 3,
+          "module": "ast",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "runpy",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "unittest",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 7,
+          "module": "unittest.mock",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "scripts/generate_dummy_training_videos.py": {
+      "imports": [
+        {
+          "line": 6,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "random",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 6,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 87,
+          "module": "shutil",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "scripts/prepare_dataset.py": {
+      "imports": [
+        {
+          "line": 5,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 5,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "dataset_tools.organizer",
+          "kind": "internal",
+          "candidates": [
+            "dataset_tools/organizer.py"
+          ]
+        },
+        {
+          "line": 9,
+          "module": "dataset_tools.augmenter",
+          "kind": "internal",
+          "candidates": [
+            "dataset_tools/augmenter.py"
+          ]
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "scripts/process_video.py": {
+      "imports": [
+        {
+          "line": 2,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 2,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 4,
+          "module": "video_pipeline.processor",
+          "kind": "internal",
+          "candidates": [
+            "video_pipeline/processor.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "scripts/review_video.py": {
+      "imports": [
+        {
+          "line": 9,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 27,
+          "module": "insightface",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 28,
+          "module": "insightface.app",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "scripts/runpod_process_local_results.py": {
+      "imports": [
+        {
+          "line": 16,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 16,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "video_pipeline/batch_persons.py": {
+      "imports": [
+        {
+          "line": 8,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "tqdm",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 55,
+          "module": "video_pipeline.processor_aligned",
+          "kind": "internal",
+          "candidates": [
+            "video_pipeline/processor_aligned.py"
+          ]
+        },
+        {
+          "line": 60,
+          "module": "traceback",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 64,
+          "module": "video_pipeline.processor",
+          "kind": "internal",
+          "candidates": [
+            "video_pipeline/processor.py"
+          ]
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "video_pipeline/processor.py": {
+      "imports": [
+        {
+          "line": 8,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "tqdm",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 8,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 9,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "collections",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 15,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 67,
+          "module": "dataset_tools.organizer",
+          "kind": "internal",
+          "candidates": [
+            "dataset_tools/organizer.py"
+          ]
+        },
+        {
+          "line": 69,
+          "module": "model.faceswap_torch",
+          "kind": "internal",
+          "candidates": [
+            "model/faceswap_torch.py"
+          ]
+        },
+        {
+          "line": 106,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 110,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 179,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 197,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    },
+    "video_pipeline/processor_aligned.py": {
+      "imports": [
+        {
+          "line": 10,
+          "module": "cv2",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "pathlib",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "numpy",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "time",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "yaml",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 10,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 11,
+          "module": "tqdm",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 12,
+          "module": "torch",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        },
+        {
+          "line": 13,
+          "module": "collections",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 18,
+          "module": "os",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 113,
+          "module": "model.faceswap_torch",
+          "kind": "internal",
+          "candidates": [
+            "model/faceswap_torch.py"
+          ]
+        },
+        {
+          "line": 252,
+          "module": "json",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 261,
+          "module": "sys",
+          "kind": "stdlib",
+          "candidates": []
+        },
+        {
+          "line": 168,
+          "module": "torch.utils.tensorboard",
+          "kind": "external_or_unresolved",
+          "candidates": []
+        }
+      ],
+      "pod": "missing",
+      "matching_pod_paths": []
+    }
+  },
+  "pod_sha256": {
+    "model/apply_hybrid_swap.py": "856573ac26ae56b6b6cb0d2d7d89e93e0166203e4163ed31e6aa22c82f620a7e",
+    "model/extract_swap_faces.py": "8a911c842712bcaeebd5f10d353893c0a6af7c7c17937000d3cc37a36adc2fb4",
+    "model/hybrid_faceswap.py": "4f7b7a3c4fd9da867a9681b7d1e787ee424cc842517d81b11d343954749c8a16",
+    "model/train_hybrid.py": "f919fe770cd97baec4a5f5df9ca81f70c6ed9f34b95c3766a64ec40918a8989e",
+    "model2/apply_hybrid_swap.py": "dbb5fe04e6658fd9bb1d29121639fe5524358386fe6b5c81f89e232d23edc1a2",
+    "model2/compare_checkpoints.py": "fd0f08cc1ddfb348df92d7f5eea96deb0bf5a480a73e293833552813dfaa4a4b",
+    "model2/hybrid_faceswap.py": "1a6ca60cac72d0c360553c0cea888fdc6c847f9633f71cb77ad596cc69f7a212",
+    "model2/review_video.py": "2eba0d739ce36ca88de7469be85ddde3d561af5a89a18c5288452bdf93b31875",
+    "model2/test_hybrid.py": "9c03009f3c55abb1dd1418ee285f1b5ec1d0f69ac38eb47de9b0bfd60ae5eddc",
+    "model2/test_review.py": "9b5a6a4ee1619686432a9631d9886c1496650e702fe262607c8f478dc5c97255",
+    "model2/train_hybrid.py": "31a9b55e02db9fbf75d2d70c7922271d6c4e9978e64af811058a0b24137d9401",
+    "model3/apply_hybrid_swap.py": "d6eea50d29056e46b9ee34ff42d3c9fe85400478b8f55f4299825a9ffaa3498f",
+    "model3/hybrid_faceswap.py": "0deb402b6833094f9aa9552e3eebb413691ade1aa9f792898e9c453c6949a5e3",
+    "model3/prepare_control.py": "84fc1a7019800fe7b9ac52117ef7551f3f83bac34aa4d41b69a3d5b4f3c65779",
+    "model3/review_video.py": "7db366285f9d2fbe79da7df93118443c5694f7641fe823f6cab5c0c3c31a2607",
+    "model3/test_controlled.py": "732d23100955c2c1346a6a77ea57de2bd5df6d69183f836630cb9e8fa9216427",
+    "model3/test_hybrid.py": "acede01173ce364b2ecd96429957f81c60cccdac56646ecd270eec75bdf46a39",
+    "model3/test_review.py": "9b5a6a4ee1619686432a9631d9886c1496650e702fe262607c8f478dc5c97255",
+    "model3/train_hybrid.py": "2ba874cfdea7f06993011af71bb2f2c7d9f0bbf60aabb61e63f0cbe5f1ede196",
+    "model4/c2_experiment.py": "7ad9d8646fc66549e02de7b20e451e88b4449bdd9d18861cc93554289eb5ece3",
+    "model4/test_c2.py": "f93aecebd5a859f339b3179ec6d0ded297c5859f905bc3f794279e361d0f9c24",
+    "model4_paired/c2_experiment.py": "8a1870f551c70e2760c134d8e25ca83ea795b4efa2ccfe916e2618d8e39b8621",
+    "model4_paired/test_c2.py": "f93aecebd5a859f339b3179ec6d0ded297c5859f905bc3f794279e361d0f9c24",
+    "e4/architecture22.py": "43499425386216226b18ad88b3ec28981a0c4d681ebf471dc96cb74adadb432b",
+    "e4/benchmark22.py": "5a8b16890484f444c7ab92afe7ef7f6170ca5d5a5e8ada5b268351a2ff1dd80d",
+    "e4/c2_experiment.py": "33989dce59bffcd7b308ec12157704e109dbbedbc183504fc48fbed5c8708ba6",
+    "e4/evaluate.py": "3fbd0d8691064900d59f424bfb0d1d65ab8d77c86e2dc23e10e9004848665e3d",
+    "e4/expressions.py": "c228cd24cfdf93d08a21401f938cde658171cb64334e1b301fce1c588dbfd9eb",
+    "e4/test_scale.py": "d250af65031f4086f76320f6c40b4fdbd701d34a57dd0d700b67ded9534356de",
+    "e4/test_unseen.py": "99848d43924a66242252b44ab88c8fc7421670170e6542d1e339ca0e2b28b8c7",
+    "e4/test_version.py": "52cee1db0004cb597ab736f88221a987082aafa5a15162b67955f3fe8abd74b7",
+    "e4/tight.py": "20c71fde1bd8fc90be907a1b5b44a6e5362d812bc32049516a14c152cf1fb303",
+    "e4/train_e4.py": "af4af302b14f3f191d5bf53095afbad6401a5cea8a9c6ce43dfa4ac936eeb60f",
+    "e4/unseen.py": "6eb11f95446b844f1aca1f9efc8330ca4801e864541ea29d847167051b3ce271",
+    "e5/evaluate_final.py": "653b79e53cbaf00ae51e379e602c0829a78a7d1878c38f11211ebb758b8afa12",
+    "e5/prepare_all.py": "661266f87961f5c2888688d5e16d08cfb29865998f7c6f2a324f84bd3ea3ea4a",
+    "e5/render_final.py": "f00df13ac1b294e25f74997339646126d6a41d155015275e1e733eb5c9b3f243",
+    "e5/review_sheet.py": "73f45e3a4b677eb84c26fc63812a2344fa7535af6bc56c2f73c6e9923034a5f5",
+    "e5/test_joint.py": "7c696a8803ea727f488ff55b1eed995d6cb87f3dc4fbdc77323c5d29f353e0ea",
+    "e5/train_joint.py": "b2f1f595530654ae8e98bda99ecea7afca11f9b132fa3119120d65002b58243b",
+    "e6/evaluate_refine.py": "dec33c42d59b1f41960ab0d7c51ab2b20c884933cf41169904338928114c88b4",
+    "e6/render_refine.py": "497d0d647743584f6690c1c248bc9bfcc78175aab4c8de64b413abda53a71b6b",
+    "e6/review_refine.py": "65c44ea12335d60fd248cda1cbb6cc826549e0a5e7858b0e36eff9ae36a60e99",
+    "e6/test_refine.py": "6858eb3e7d9916a6f4933090bf4543e877dadba487eba0de75b7e8053217e834",
+    "e6/train_refine.py": "81f46dea31bd99c8c8e05da76bcdd56d8f6b191ee1044b2baa19e90c98d02f6e",
+    "e7/evaluate_fidelity.py": "6ab914356998a91fc1b8815f141e145ddb9bcf2e456228d4a580429a5808d797",
+    "e7/render_fidelity.py": "91ab141d2c49376577d2f9a0494f98ccd29babead8ba976c28fa2903eb6e70b6",
+    "e7/review_fidelity.py": "8277ab97bb525180aef4481b13440f1f47b8ddc0ac7abd903c0a8f8da33273c7",
+    "e7/test_fidelity.py": "eb5e4d528a80d6accae90e4fe861942fff166819b18ee7c317969438fe442df3",
+    "e7/train_fidelity.py": "f565f55a2ebd492fff7790c568969e1c4e068beaf8c00570a645d78071e168d8",
+    "e8/evaluate_forward.py": "aa528427a7064427f3c3976eaff6f23d8c5f199352cd028c9d01d2bb2f4c6152",
+    "e8/render_forward.py": "cb244bfdcce9492fcdf328e12bd7ca4c42c26316d750691a20391d8b1eda9a61",
+    "e8/review_forward.py": "6ddb3f11b1cb8aaa7d93fa668d742fae0dddb9d28a4de51f055985e90190ad56",
+    "e8/test_forward.py": "4d12b29bbe3a49b262fcbaec7ca674ff608f7e2e947862a5bb548064da9401b3",
+    "e8/train_forward.py": "dd41acf43aa0e3374ba10d19c50d908c315baf919ffe1e86c1279759d25e00ec",
+    "vdetail01/e5/evaluate_final.py": "653b79e53cbaf00ae51e379e602c0829a78a7d1878c38f11211ebb758b8afa12",
+    "vdetail01/e5/render_final.py": "e12bfd926cb8827125f5b4067950f68618660cd32fd2d5a86ce3ec9b3feeb4e8",
+    "vdetail01/e5/test_detail.py": "60e23d902c143a68402a73d8fba40e68e2a246d5a5234dd5e4f9e2bcab971b0f",
+    "vdetail01/e5/test_joint.py": "7c696a8803ea727f488ff55b1eed995d6cb87f3dc4fbdc77323c5d29f353e0ea"
+  },
+  "pod_only_paths": [
+    "model2/apply_hybrid_swap.py",
+    "model2/compare_checkpoints.py",
+    "model2/hybrid_faceswap.py",
+    "model2/review_video.py",
+    "model2/test_hybrid.py",
+    "model2/test_review.py",
+    "model2/train_hybrid.py",
+    "model4_paired/c2_experiment.py",
+    "model4_paired/test_c2.py",
+    "vdetail01/e5/evaluate_final.py",
+    "vdetail01/e5/render_final.py",
+    "vdetail01/e5/test_detail.py",
+    "vdetail01/e5/test_joint.py"
+  ],
+  "method": "Importaciones estáticas, candidatos por nombre, no resolución definitiva. SHA-256 por ruta relativa. Paquetes visibles en .venv y venv2 sin superposiciones temporales; versiones importadas solo en loaded_by_benchmark."
+}

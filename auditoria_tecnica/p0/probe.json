@@ -1,0 +1,73 @@
+{
+  "seed": 20261231,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+  "dtype": "torch.float32",
+  "batch_per_direction": 2,
+  "optimizer_steps": 0,
+  "conv_precision": "ieee",
+  "cold_adversarial_gradient_norm": 67557993.73946244,
+  "spectral_init_forwards": 4,
+  "source_sha256": {
+    "architecture22.py": "43499425386216226b18ad88b3ec28981a0c4d681ebf471dc96cb74adadb432b",
+    "train_e4.py": "af4af302b14f3f191d5bf53095afbad6401a5cea8a9c6ce43dfa4ac936eeb60f",
+    "train_joint.py": "b2f1f595530654ae8e98bda99ecea7afca11f9b132fa3119120d65002b58243b",
+    "contracts.py": "f11ba0830ff0e0a01bf6900b4b2de5b54d753bb2e09ddacb3f25a6d18d5a1f11"
+  },
+  "terms": {
+    "adv": {
+      "loss": -0.037751369178295135,
+      "weight": 0.12,
+      "weighted_gradient_norm": 0.04551604176785986
+    },
+    "l1": {
+      "loss": 0.5467301607131958,
+      "weight": 1.853359,
+      "weighted_gradient_norm": 1.1594679536768457
+    },
+    "ssim": {
+      "loss": 0.9984855651855469,
+      "weight": 0.825,
+      "weighted_gradient_norm": 0.24026066668740179
+    },
+    "color": {
+      "loss": 0.4048815071582794,
+      "weight": 5.442347,
+      "weighted_gradient_norm": 2.77609797122612
+    },
+    "lowfreq": {
+      "loss": 0.18550962209701538,
+      "weight": 1.094026,
+      "weighted_gradient_norm": 3.149936011990428
+    },
+    "id": {
+      "loss": 0.979295551776886,
+      "weight": 3.3,
+      "weighted_gradient_norm": 6.327218300593606
+    },
+    "expression": {
+      "loss": 0.1437973827123642,
+      "weight": 11.3838529586792,
+      "weighted_gradient_norm": 1.265443602344752
+    },
+    "self": {
+      "loss": 0.7454473972320557,
+      "weight": 5.0,
+      "weighted_gradient_norm": 3.215943616532256
+    },
+    "dino": {
+      "loss": 0.06502087414264679,
+      "weight": 2.25,
+      "weighted_gradient_norm": 0.2896686983090833
+    }
+  },
+  "dino_historical_scalar": 0.06502087414264679,
+  "dino_output_norms": [
+    0.003001123623746695,
+    0.0026797618125161266
+  ],
+  "relative_sum_error": 4.6409080039171405e-07,
+  "relative_ablation_error": 2.1611455168305618e-05,
+  "total_gradient_norm": 12.04790483309661,
+  "frozen_parameters_with_grad": 0
+}

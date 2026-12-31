@@ -1,0 +1,30 @@
+# Normalizar finales de línea en texto
+* text=auto eol=lf
+
+*.py text diff=python
+*.md text
+*.json text
+*.yaml text
+*.yml text
+*.toml text
+*.sh text eol=lf
+*.ini text
+*.txt text
+
+# Artefactos binarios (nunca deberían versionarse; ver .gitignore)
+*.mp4 binary
+*.mov binary
+*.mkv binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.pt binary
+*.pth binary
+*.ckpt binary
+*.onnx binary
+*.npz binary
+*.npy binary
+*.tar binary
+*.gz binary
+*.zip binary
